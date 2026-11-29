@@ -26,6 +26,20 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |
 | `draw_04_craton_moho_pressure.py` | `images/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
 
+## Dead-end scripts (draft 11)
+
+These scripts serve material moved to Section 38 (Dead Ends) of the model. They are kept so the results can be reproduced or resurrected, and are not part of the Phase C rebuild unless their Dead End is brought back.
+
+| Script | Dead End | Why |
+|--------|----------|-----|
+| `craton_geotherm.py`, `craton_geotherm_measured.py` | DE-6 | Steady-state geotherm (P1) |
+| `craton_selection.py`, `craton_heatflow.py`, `craton_heatflow_points.py`, `craton_table.py` | DE-6, DE-7 | Moho temperature from surface heat flow through a steady geotherm |
+| `coverage_modes.py` | DE-6 (coverage shares) | Its lower-crust density check (Section 36.3) is still live |
+| `gas_volume.py` | DE-9 | Hydrogen adds at most about 2% |
+| `free_water_layer.py` | DE-10 | Free-water storage not supported |
+| `province_suture_distance.py` | DE-11 | The distance test cannot discriminate |
+| `section_arithmetic.py` (Arrhenius part only) | DE-4 | Borrowed activation energies |
+
 ## Running
 
 ```
