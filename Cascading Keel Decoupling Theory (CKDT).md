@@ -114,7 +114,7 @@ Section 21.1 dismissed sideways flow as "no net subsidence". That is true only i
 A lower-crustal earthquake in cold, dry crust opens fluid pathways; the reaction starts; the layer shrinks, which keeps pathways open (porosity feedback) and loads the neighbouring crust; the next earthquake follows (Section 17.3, my synthesis from the cited findings). Lower-crustal rupture at 30-40 km is observed in cratonic Africa (Section 33), so the physics is available. Today's quiet cratons cannot test a Flood-time trigger (P10). Speed: the only measured analog is days to months of fluid flow through a decimetre-scale shear zone at about 820 °C (Section 17.8); the rate at 500-700 °C over a whole layer is unmeasured (K13).
 
 ### 4.7 Heat of the collapse
-Crust sinking about 0.9 km releases about 1.5×10²⁶ J over all land (about 1.1 B; about 0.9 B for 0.8 km) at about 35 km depth, where conduction takes about 40 million years, so it passes H3 (Section 15.2). This heat is released in the deforming layer and is a candidate part of the heat that starts the next block (O20, Section 37.2).
+Crust sinking about 0.9 km releases about 1.5×10²⁶ J over all land (about 1.1 B; about 0.9 B for 0.8 km) at about 35 km depth, where conduction takes about 40 million years, so it passes H3 (Section 15.2). This heat is released in the deforming layer and is a candidate part of the heat that warms it (O20). For mode G it is at most about 30 K over the whole converting layer, and conduction cannot carry it to the next block within the Flood (Section 39).
 
 ### 4.8 What the collapse must leave today (P4, P10)
 A layer at the crust base that is denser (G) or dehydrated (S) or thinner (X) where the collapse acted, with keels intact. Possible fingerprints: high-velocity lowermost crust (Fennoscandian Shield: Vp 7.3-7.4 km/s over more than 350 km, linked by its authors to 50-70% eclogitization; Section 15.1), reaction fronts or pseudotachylyte at Moho depth, magnetite left by serpentinite breakdown. CRUST1.0 densities are too uniform to test this (Section 36.3). Images: `images/01_collapse_overview`, `02_craton_vs_margin`, `03_cascade_loop`, `04_craton_moho_pressure` (drawn before this pass; image 02's "cold crust only" reading reflects the retired eclogite gate).
@@ -194,7 +194,7 @@ Rows C2-C4 and C13 (drip and peeling) are in DE-1; C6 (block speeds) and C12 (up
 | O16 | **Coverage of the margins.** Warm, stretched margins (18% of Pangea) have thinner lower crust. G may act there (it prefers hot crust), S probably not. Stretching would cover them but was withdrawn as a flood source (DE-2) | A global flood needs all land covered | Sections 16, 34 |
 | O17 | **Fluid at the crust base (35-42 km).** G and S both start only when fluid arrives. No source or path is identified; the slab analog (fluid trapped under the Moho until it breaches) needs a slab | The reaction cannot start or spread without it | Sections 17.3, 17.7 |
 | O19 | **A serpentinized layer and an exit for its water** (mode S). Serpentinite forms where water meets mantle rock (forearcs, rifted margins), not known under cratons | Without it mode S has nothing to collapse | Section 21.4 |
-| O20 | **Heat to start the reaction.** The pre-Flood Moho temperature is not measurable (P10). Mode S needs it below the antigorite limit and then raised across it; G needs enough heat for the reaction to run. Candidate source: the collapse's own released energy (4.7), passed to the next block. Counter-cost for S: dehydration absorbs heat (not yet sourced) | Without heat neither G nor S starts | Sections 21.2, 24.6, 37.2 |
+| O20 | **Heat to start the reaction.** The pre-Flood Moho temperature is not measurable (P10). Mode S needs it below the antigorite limit and then raised across it; G needs enough heat for the reaction to run. Candidate source: the collapse's own released energy (4.7): for mode G at most about 30 K over the converting layer, about 300 K if it all lands in a tenth of it; it cannot reach the next block by conduction (39). Counter-cost for S: dehydration absorbs heat (not yet sourced) | Without heat neither G nor S starts | Sections 21.2, 24.6, 37.2 |
 | O21 | **Heat of water vented from the Moho** (mode S). Water leaving at 400-700 °C carries 1.6-2.6 B per 1.3×10⁸ km³; narrow cracks cool it by 0.08%; steam moves the heat to the atmosphere but does not remove it. Fix: cap Moho water at 6-9×10⁷ km³ and take more subsidence from the collapse. No cooler source found | Without it a deep-water flood overheats the ocean | Sections 26, 27, 32 |
 | O11 | Post-Flood ice age (P8) and the 40-day rain | Not modelled; separate study (27.5) | v2 Phase 9 |
 Moved to DTAT: O1, O2, O12, O13 (DE-14). Retired: O18 as an eclogite gate (DE-5). Removed with the drip in draft 5: old O3, O5-O8, O10 (DE-1).
@@ -1182,7 +1182,7 @@ Option **D constrained by A** was adopted in the draft 11 streamlining pass (202
 | **D. Moho temperature as a requirement (adopted, with A)** | Each mode states the temperature it needs | Uses only checkable data; sets no premise | Gives requirements, not predictions |
 
 ### 37.2 Steps, in order
-1. **Heat balance of the cascade (O20), quick check.** Two numbers are needed, and both are rough estimates of mine from memory, not checked: (a) the collapse's own released energy (about 5-9×10¹¹ J per m² of land for a 0.5-0.9 km drop) would warm a 3 km layer by roughly 60-110 K, or a 10 km layer by roughly 15-30 K, if dissipated there, which is a candidate heat source for the next block; (b) serpentinite dehydration absorbs heat, of order several hundred kJ per kg of rock (not sourced), which may exceed (a) several times for mode S. Source the dehydration enthalpy, write a script, and record the result. This decides whether mode S can propagate on its own heat.
+1. **Heat balance of the cascade (O20). Mode G half done (Section 39):** its own collapse warms the converting layer by at most about 30 K (10% denser). **Remaining, mode S:** serpentinite dehydration absorbs heat, of order several hundred kJ per kg of rock (not sourced). Source the dehydration enthalpy, add it to `scripts/ckdt/heat.py` and the ledger, and record the result. This decides whether mode S can propagate on its own heat.
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
 3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
 4. **Mode G:** source the garnet-granulite transition for gabbro as a curve at 500-900 °C, and the mafic fraction of craton lower crust (Sections 34.7-34.9).
@@ -1917,3 +1917,31 @@ Sections 24, 25 and 29-31 infer Moho temperature from surface heat flow with a s
 - Shallow water nets to about 3×10⁷ km³, not 1.3×10⁸ (Section 35), so most of Pangea must be lowered by up to about 0.5 km (uniform 0.8 km).
 - The map-based coverage numbers are present-day, steady-state results (Section 36).
 - The requirements table (Section 36.4) has one consistent row (keels preserved), a few partly shown, and the rest not shown. None is contradicted by a direct measurement.
+
+---
+
+## 39. Requirements ledger, and mode G's own heat (2026-12-14, FIRST PASS)
+
+**The ledger.** `scripts/ledger.json` lists, for each mode, what is needed, what can be shown, the gap, and the input the gap is most sensitive to, for eight open problems (O4, O9, O15, O16, O17, O19, O20, O21). `scripts/ledger.py` prints it (`python ledger.py G`, or `python ledger.py O20`). Shared calculations are in `scripts/ckdt/`, with tests in `scripts/tests/`; this is the start of the Phase C rebuild. When an entry changes, edit the ledger in the same turn.
+
+**Question.** How much does mode G's own collapse warm the layer that converts (O20)?
+
+**Method.** The layer that converts is tied to the drop: thickness = drop / (d/(1+d)) for a density gain d (Section 4.3). The energy is the gravitational energy of the column sinking above it (2800 kg/m³, Moho 39 km, counted to the middle of the layer). All of it is assumed to stay in the layer (3000 kg/m³, 1000 J/kg/K, assumed).
+
+| Density gain | Whole layer heated | All heat in 30% of it | All heat in 10% of it |
+|---|---|---|---|
+| 10% | 30 K | 101 K | 302 K |
+| 15% | 44 K | 148 K | 443 K |
+| 20% | 57 K | 191 K | 572 K |
+
+(0.5 km drop. For 0.8 and 0.9 km at 10%, the whole-layer value is 29 and 28 K.)
+
+**Findings.**
+1. **The warming hardly depends on the size of the drop.** A bigger drop releases more energy but needs a thicker layer to convert.
+2. **A thin-layer figure does not apply to mode G.** The earlier Section 37 estimate of 60-110 K for a 3 km layer assumed the layer could be chosen separately from the drop; at 10% denser a 3 km layer gives only about 0.27 km of drop.
+3. **Concentration is the lever.** Spread evenly the warming is small; in narrow zones, like the fluid-fed shear zones of Section 17.8, it could reach hundreds of K. Nothing here shows that it concentrates that way.
+4. **Conduction cannot pass the heat on.** It reaches about 3.6 m in 150 days. The next block must be reached by stress or fluid (O4), or make its own heat as it deforms. The same distance means zones only a few metres thick would lose part of their heat sideways during the Flood.
+
+**Limits.** Upper limit: not all the released energy need end up in the converting layer. Reaction enthalpy is not included. The starting temperature is unknown (P10), so whether 30 K is enough cannot be said.
+
+**Verdict: Unresolved.** Mode G supplies a modest amount of its own heat. Whether it is enough depends on the starting temperature and on how concentrated the deformation is. No Section 28 verdict changes.

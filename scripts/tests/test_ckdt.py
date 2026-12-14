@@ -1,0 +1,41 @@
+"""Run from the scripts folder: python -m unittest discover -s tests -t ."""
+import unittest
+
+import ledger
+from ckdt import constants as c
+from ckdt import heat
+
+
+class HeatTests(unittest.TestCase):
+    def test_layer_thickness_matches_section_4_3(self):
+        self.assertAlmostEqual(heat.converting_thickness(500, 0.10), 5500)
+        self.assertAlmostEqual(heat.converting_thickness(800, 0.10), 8800)
+
+    def test_energy_balance(self):
+        layer = heat.converting_thickness(500, 0.10)
+        stored = c.RHO_LOWER * layer * c.CP_ROCK * heat.temperature_rise(500, 0.10)
+        self.assertAlmostEqual(stored / heat.energy_per_area(500, layer), 1.0)
+
+    def test_concentrating_the_heat_scales_inversely(self):
+        self.assertAlmostEqual(heat.temperature_rise(500, 0.10, 0.1),
+                               10 * heat.temperature_rise(500, 0.10))
+
+    def test_conduction_length(self):
+        self.assertAlmostEqual(heat.conduction_length(c.FLOOD_SECONDS), 3.6, places=1)
+
+
+class LedgerTests(unittest.TestCase):
+    def test_covers_the_eight_problems(self):
+        self.assertEqual({r["problem"] for r in ledger.load()},
+                         {"O4", "O9", "O15", "O16", "O17", "O19", "O20", "O21"})
+
+    def test_rows_are_complete(self):
+        verdicts = {"Supported", "Unsupported", "Contradicted", "Unresolved"}
+        keys = {"mode", "item", "problem", "verdict", "need", "supply", "gap", "lever", "source"}
+        for row in ledger.load():
+            self.assertEqual(set(row), keys)
+            self.assertIn(row["verdict"], verdicts)
+
+
+if __name__ == "__main__":
+    unittest.main()

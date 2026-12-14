@@ -26,6 +26,15 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |
 | `draw_04_craton_moho_pressure.py` | `images/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
 
+## Requirements ledger and shared code (Section 39)
+
+| File | What it is |
+|------|------------|
+| `ledger.json` | Each mode's needs, supply, gap and lever, by open problem |
+| `ledger.py` | Prints the ledger and the mode G heat tables (`python ledger.py [G\|S\|X\|O-number]`); no inputs needed |
+| `ckdt/` | Shared constants and calculations (start of the Phase C rebuild) |
+| `tests/` | `python -m unittest discover -s tests -t .` from `scripts/` |
+
 ## Dead-end scripts (draft 11)
 
 These scripts serve material moved to Section 38 (Dead Ends) of the model. They are kept so the results can be reproduced or resurrected, and are not part of the Phase C rebuild unless their Dead End is brought back.
