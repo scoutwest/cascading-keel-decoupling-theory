@@ -1183,7 +1183,7 @@ Option **D constrained by A** was adopted in the draft 11 streamlining pass (202
 
 ### 37.2 Steps, in order
 1. **Heat balance of the cascade (O20). Mode G half done (Section 39):** its own collapse warms the converting layer by at most about 30 K (10% denser). **Remaining, mode S:** serpentinite dehydration absorbs heat, of order several hundred kJ per kg of rock (not sourced). Source the dehydration enthalpy, add it to `scripts/ckdt/heat.py` and the ledger, and record the result. This decides whether mode S can propagate on its own heat.
-Toy cascade done (Section 40). **Next for O4:** what sets the push between blocks (stress change from a collapsing block, reaching beyond direct neighbours), and what could nudge all of Pangea at once.
+Toy cascade done (Section 40). Push estimated (Section 41): about 100 MPa of pressure on a neighbour, weak for forcing the reaction, possibly strong for cracking. **Next for O4:** what load cracks a primed block and lets fluid in, the free-surface correction, and what could nudge all of Pangea at once.
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
 3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
 4. **Mode G:** source the garnet-granulite transition for gabbro as a curve at 500-900 °C, and the mafic fraction of craton lower crust (Sections 34.7-34.9).
@@ -1978,3 +1978,37 @@ Sections 24, 25 and 29-31 infer Moho temperature from surface heat flow with a s
 **Limits.** Square grid, four neighbours, equal blocks, load passes only to direct neighbours and never fades. Real stress spreads farther, which would likely change the thresholds. Strengths are uncorrelated between neighbours. Nothing ties a step to a length of time.
 
 **Verdict: Unresolved.** The model turns O4 into two requirements: a ready share of at least about 0.75 (nearer 0.95 from a single start), and either a strong push or a nudge applied widely. No Section 28 verdict changes.
+
+---
+
+## 41. How much push one collapsing block gives its neighbour (O4) (2026-12-14, FIRST PASS)
+
+**Question.** Section 40 used an invented push. What does a collapsing block really put on the block beside it?
+
+**Method.** `scripts/ckdt/stress.py`. The block is a flat strip 72 km wide (the toy's block size) that closes by the 0.5 km drop. In an elastic solid with no free surface this is two edge dislocations at its ends, which gives the added compression in the plane of the layer at distance x beyond the edge: G d / (2 pi (1 - nu)) x (1/x - 1/(x + W)). G = 40 GPa and nu = 0.25 are assumed.
+
+| Distance beyond the edge | Added compression |
+|---|---|
+| 5.5 km | about 700 MPa |
+| 18 km | 190 MPa |
+| 36 km (middle of the neighbour) | 80 MPa |
+| 72 km (its far side) | 29 MPa |
+| 144 km (two blocks away) | 10 MPa |
+
+Averaged over the neighbour (from 5.5 km out, half the layer thickness): **about 125 MPa of compression, about 100 MPa of added pressure**. For blocks 36-144 km wide and G of 30-70 GPa the pressure change is 50-270 MPa.
+
+**What that is in the toy's units** depends on what decides when a ready block goes.
+
+| If a block waits on | Spread of "strength" | Push per neighbour | Reading |
+|---|---|---|---|
+| Pressure to run the reaction | about 0.86 GPa, the width of the garnet-granulite transition (34.8, measured at 1,100 °C) | **about 0.12** (0.06-0.31) | Weak. With ready share 0.95 the toy needs a nudge of about 0.45 (some 0.4 GPa) to cover 74% |
+| A fracture that lets fluid in | not known. Earthquake stress changes are a few MPa (from memory) | could be far above 0.5 | Strong, if blocks are already near breaking and water is there |
+
+**Findings.**
+1. **The push is large as a mechanical load** and reaches past the next block, though weakly. It is strongest at the edge, where it could crack rock.
+2. **It is small as a way to force the reaction by pressure alone.**
+3. **So the cascade more likely works through cracking and fluid than through pressure.** This is an inference; the fracture strength of a primed block is unknown.
+
+**Limits.** No free surface (the block is about twice as wide as it is deep, so this is a large error, and probably overstates the push). No fault at the block edge. A strip, not a square block. Elastic rock; hot lower crust would relax some of the stress. The sideways pull from the shrinking layer is not included. The 0.86 GPa spread is at 1,100 °C, hotter than the Moho is likely to have been.
+
+**Verdict: Unresolved.** Section 40's push is now about 0.1 for the pressure route. The fracture route has no number. No Section 28 verdict changes.

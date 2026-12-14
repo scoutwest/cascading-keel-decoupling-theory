@@ -3,7 +3,7 @@ import unittest
 
 import ledger
 from ckdt import constants as c
-from ckdt import cascade, heat
+from ckdt import cascade, heat, stress
 
 
 class HeatTests(unittest.TestCase):
@@ -37,6 +37,18 @@ class CascadeTests(unittest.TestCase):
     def test_history_adds_up_to_coverage(self):
         cover, history = cascade.run(0.95, push=0.5, size=50)
         self.assertEqual(sum(history), round(cover * 2500))
+
+
+class StressTests(unittest.TestCase):
+    def test_average_matches_numerical_integral(self):
+        n, edge, width = 100000, 5.5e3, 72e3
+        total = sum(stress.push_at(edge + (width - edge) * (i + 0.5) / n, 500, width) for i in range(n))
+        self.assertAlmostEqual(total / n / stress.push_average(500, width, edge), 1.0, places=5)
+
+    def test_push_fades_with_distance(self):
+        near, far = stress.push_at(18e3, 500, 72e3), stress.push_at(36e3, 500, 72e3)
+        self.assertGreater(near, far)
+        self.assertGreater(far, 0)
 
 
 class LedgerTests(unittest.TestCase):
