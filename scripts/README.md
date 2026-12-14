@@ -32,6 +32,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 |------|------------|
 | `ledger.json` | Each mode's needs, supply, gap and lever, by open problem |
 | `ledger.py` | Prints the ledger and the mode G heat tables (`python ledger.py [G\|S\|X\|O-number]`); no inputs needed |
+| `cascade.py` | The Section 40 toy cascade sweeps (O4); the model is in `ckdt/cascade.py`; needs `numpy` |
 | `ckdt/` | Shared constants and calculations (start of the Phase C rebuild) |
 | `tests/` | `python -m unittest discover -s tests -t .` from `scripts/` |
 

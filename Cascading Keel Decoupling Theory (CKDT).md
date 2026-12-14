@@ -1183,6 +1183,7 @@ Option **D constrained by A** was adopted in the draft 11 streamlining pass (202
 
 ### 37.2 Steps, in order
 1. **Heat balance of the cascade (O20). Mode G half done (Section 39):** its own collapse warms the converting layer by at most about 30 K (10% denser). **Remaining, mode S:** serpentinite dehydration absorbs heat, of order several hundred kJ per kg of rock (not sourced). Source the dehydration enthalpy, add it to `scripts/ckdt/heat.py` and the ledger, and record the result. This decides whether mode S can propagate on its own heat.
+Toy cascade done (Section 40). **Next for O4:** what sets the push between blocks (stress change from a collapsing block, reaching beyond direct neighbours), and what could nudge all of Pangea at once.
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
 3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
 4. **Mode G:** source the garnet-granulite transition for gabbro as a curve at 500-900 °C, and the mafic fraction of craton lower crust (Sections 34.7-34.9).
@@ -1945,3 +1946,35 @@ Sections 24, 25 and 29-31 infer Moho temperature from surface heat flow with a s
 **Limits.** Upper limit: not all the released energy need end up in the converting layer. Reaction enthalpy is not included. The starting temperature is unknown (P10), so whether 30 K is enough cannot be said.
 
 **Verdict: Unresolved.** Mode G supplies a modest amount of its own heat. Whether it is enough depends on the starting temperature and on how concentrated the deformation is. No Section 28 verdict changes.
+
+---
+
+## 40. Toy cascade: what a chain of collapsing blocks would need (O4) (2026-12-14, TOY MODEL)
+
+**What it is.** A grid of equal blocks (`scripts/ckdt/cascade.py`, run with `python cascade.py`). A share of the blocks is *ready* (has the rock and water to collapse); the rest never collapse. Each ready block has a strength drawn evenly from 0 to 1. It collapses when *nudge* (a load on every block at once) plus *push* (the load from each collapsed neighbour, times their number) reaches its strength. It is not a physical model: none of the three inputs is measured. It shows what they would need to be.
+
+**Results** (share of all blocks collapsed, 200 x 200 grid, mean of 5 random grids, seed 1656):
+
+| Start | Ready share | Push per neighbour | Covered |
+|---|---|---|---|
+| 1 block | 0.85 | 0.5 | 11% |
+| 1 block | 0.95 | 0.5 | 76% |
+| 1 block | 1.00 | 0.4 | 1% |
+| 100 blocks | 0.95 | 0.5 | 95% |
+| Nudge 0.01 everywhere | 1.00 | 0.4 | 82% |
+| Nudge 0.05 everywhere | 0.95 | 0.4 | 85% |
+| Nudge 0.20 everywhere | 0.95 | 0.3 | 88% |
+
+**Findings.**
+1. **The ready share sets the ceiling.** Lowering 74-83% of the land (Section 35) needs at least that share ready, however hard the push.
+2. **It is close to all or nothing.** Below a threshold the chain dies within a few blocks; above it, it crosses most of the grid.
+3. **Slow, fast, slow.** With one starting block at ready 0.95 and push 0.5, four of five grids built up slowly, peaked in the middle and tailed off. The fifth died after 3 steps.
+4. **One start is very demanding:** ready about 0.95 or more, and each collapsed neighbour adding about half the largest strength.
+5. **A nudge everywhere lowers the bar** and finishes in fewer steps: it works as many starting points at once. A larger nudge allows a smaller push.
+6. **Time.** With one start the chain takes about 290 steps on this grid (blocks about 70 km across), so about half a day per step to finish in 150 days. The step count of a single-start chain roughly doubles when the blocks are half as wide; with a nudge it grows little.
+
+**On "everything ready at once".** This is the nudge case, and it is not a dead end. It needs two things that are not shown. (a) Blocks that are close to failing yet stand for the 1,656 years before the Flood: the toy starts with no load and assumes this. (b) A source for the nudge. For mode S, the antigorite breakdown temperature is a mineral property and cannot have been different (P3, P4), but the pre-Flood temperature at the Moho is unknown (P10) and could have been nearer that limit. That would be a stated initial condition, not a result: radiogenic heating over 1,656 years warms the rock by only about 0.01 K, so the state could not have built up in that time.
+
+**Limits.** Square grid, four neighbours, equal blocks, load passes only to direct neighbours and never fades. Real stress spreads farther, which would likely change the thresholds. Strengths are uncorrelated between neighbours. Nothing ties a step to a length of time.
+
+**Verdict: Unresolved.** The model turns O4 into two requirements: a ready share of at least about 0.75 (nearer 0.95 from a single start), and either a strong push or a nudge applied widely. No Section 28 verdict changes.
