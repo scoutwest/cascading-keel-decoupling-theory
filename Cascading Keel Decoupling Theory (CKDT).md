@@ -1145,7 +1145,8 @@ Option **D constrained by A** is adopted. Each mode states the Moho temperature 
 
 ### 37.2 Steps, in order
 1. **Heat and trigger of the cascade (O20, O4).** Done so far: mode G's own collapse warms its converting layer by at most about 30 K (Section 39); mode S's collapse releases only about a third of the heat its dehydration absorbs, so it cannot spread on its own heat (Section 42); the toy cascade (Section 40); the push on a neighbour, about 100 MPa, weak for forcing the reaction, possibly strong for cracking (Section 41).
-   - **Next small step, mode G:** check whether movement and heat can gather into narrow shear zones, about a tenth of the converting layer (which would turn about 30 K into about 300 K). Start with field descriptions such as Holsnøy.
+   - **Shear zones, mode G, checked (Section 44):** concentration does not raise the useful warming. Heating a tenth of the layer to about 300 K serves only that tenth (about 0.05 km of drop). Over the whole layer it stays about 30 K.
+   - **Next for mode G, fluid (O17):** the fluid has to reach rock about every 1 m or closer within 150 days. Pressure-driven flow can (Section 45), if open hairline cracks run through the layer. Still open: whether such cracks form and stay open, porosity feedback (not computed), and a source for 3×10⁶-3×10⁷ km³ of water at 35-42 km.
    - **Next for O4:** what load cracks a primed block and lets fluid in, the free-surface correction to Section 41, and what could nudge all of Pangea at once.
    - **Magma plus snap (O4, O20), heat half checked (Section 43):** for mode S the magma sheet is about 0.3 km (0.16-0.5 km), and its lift leaves only about 0.19 km of the 0.5 km drop; a 0.5 km net drop needs about 5.8 km of serpentinite, and in the high-heat case none is enough. Still open: the snap half (an earthquake cracking primed rock, Section 41), the same check for mode G (which needs warming, not dehydration heat), and the source of the magma (P3).
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
@@ -1827,7 +1828,7 @@ The one idea left that satisfies P9. A layer between the crust and the keel was 
 **Findings.**
 1. **The warming hardly depends on the size of the drop.** A bigger drop releases more energy but needs a thicker layer to convert.
 2. **A thin-layer figure does not apply to mode G.** The earlier Section 37 estimate of 60-110 K for a 3 km layer assumed the layer could be chosen separately from the drop; at 10% denser a 3 km layer gives only about 0.27 km of drop.
-3. **Concentration is the lever.** Spread evenly the warming is small; in narrow zones, like the fluid-fed shear zones of Section 17.8, it could reach hundreds of K. Nothing here shows that it concentrates that way.
+3. **Concentration is the lever.** Spread evenly the warming is small; in narrow zones, like the fluid-fed shear zones of Section 17.8, it could reach hundreds of K. Nothing here shows that it concentrates that way. **Corrected in Section 44:** concentrating the heat warms only the share that holds it, so it does not help the drop.
 4. **Conduction cannot pass the heat on.** It reaches about 3.6 m in 150 days. The next block must be reached by stress or fluid (O4), or make its own heat as it deforms. The same distance means zones only a few metres thick would lose part of their heat sideways during the Flood.
 
 **Limits.** Upper limit: not all the released energy need end up in the converting layer. Reaction enthalpy is not included. The starting temperature is unknown (P10), so whether 30 K is enough cannot be said.
@@ -1955,4 +1956,62 @@ If the layer must first be warmed 100 K to reach breakdown, the central case com
 **Limits.** Magma temperature, heat of crystallization, heat capacity and density are from memory. Hotter or more latent-rich magma (1.35 MJ/kg) thins the central sheet to about 0.27 km and changes no finding. All magma heat is assumed to reach the layer; any lost to the crust above makes the sheet thicker. The water that leaves the layer is not counted against the lift. Where the magma comes from, and how it gets under the land without touching the keel (P9), is not addressed (P3). Mode G is not computed: it absorbs no dehydration heat but needs warming, and the added rock would cost it in the same way.
 
 **Verdict: Unsupported** as a way to make mode S work: the magma that pays the heat lifts the land by about as much as the heat lowers it. Not a Dead End: the central case closes on paper with a thicker layer. No Section 28 verdict changes.
+
+---
+
+## 44. Do shear zones concentrate enough heat for mode G? (O20, O17) (2026-12-15, FIRST PASS)
+
+**Question.** Section 39 found about 30 K of warming over the converting layer, or about 300 K if all the heat lands in a tenth of it. Do narrow shear zones deliver that?
+
+**Source read.** Kaatz et al. (2021), *Tectonics* 40, e2020TC006572 (open access, text read): two mapped outcrops on Holsnøy. Their ages, and the strain rate they borrow to set a fluid diffusivity, are not used (P1). Zertani et al. (2019), the island-wide map, could not be read (access refused), so there is no area-wide converted fraction.
+
+**What is mapped**
+| | Outcrop A (earlier stage) | Outcrop B (later stage) |
+|---|---|---|
+| Unreacted granulite | 69% | 58% |
+| Eclogite in shear zones | 17% | 23% |
+| Eclogite formed without shearing | 14% | 16% |
+| Mean shear zone width | 0.5 m | 1.3 m |
+| Spacing / width | about 4.2 | about 1.6-2.6 |
+
+The zones widen as they deform, and the authors conclude that this needs a continuous or repeated fluid supply. Zones up to a few hundred metres wide and almost fully converted areas exist elsewhere on the island.
+
+**Findings**
+1. **Outcrop-scale zones do not keep their heat.** They are about 2-3 m apart (my arithmetic from the table), and heat conducts about 3.6 m in 150 days. It would even out across the network.
+2. **Wide zones keep it, but energy is conserved.** A tenth of the layer at about 300 K converts hot only that tenth, about 0.05 km of the 0.5 km drop. The average over all converted rock cannot exceed the 30 K of Section 39. A moving front does not carry the heat forward: at metres per day it far outruns conduction.
+3. **At Holsnøy the control is fluid.** Conversion follows the water, and part of it happens with no shearing.
+4. **The fluid must get very close to all the rock.** Distance reached is about sqrt(D t) for t = 150 days (diffusion only). With D = 2×10⁻⁸ m²/s (Li in free fluid, Section 17.8) it is about 0.5 m; with D about 10⁻¹² m²/s (wet grain boundaries, quoted by Kaatz et al.) about 4 mm. So water-carrying cracks must be about 1 m apart, or closer, through a layer 5.5 km thick.
+
+**Limits.** These rocks went to eclogite at about 700 °C and 2 GPa, not to garnet granulite near 1.07 GPa. Two small outcrops of incipient conversion. Pressure-driven flow can be much faster than diffusion and is not computed. Reaction enthalpy is not included. A small hot share could still matter as a trigger.
+
+**Verdict: Unsupported** that shear zones give mode G more useful warming. Mode G is not ruled out: it needs a starting temperature at which fluid alone runs the reaction (not sourced as a curve, P10), and a way to get fluid through the layer (O17). No Section 28 verdict changes.
+
+---
+
+## 45. Can water reach every metre in time? (O17) (2026-12-15, FIRST PASS, ASSUMED INPUTS)
+
+**Question.** Section 44 found, by diffusion alone, that water-carrying cracks must be about 1 m apart. Can pressure-driven flow do it?
+
+**Method.** `scripts/ckdt/flow.py`. A wetting front filling the rock as it goes: distance = sqrt(2 k dp t / (mu phi)), t = 150 days. Water viscosity mu = 1.1×10⁻⁴ Pa s (IAPWS, 1 GPa, 700 °C, computed). Excess water pressure dp = 100 MPa (assumption). Water taken up per volume of rock, phi = 0.003 (pores only, the porosity of Section 17.8), 0.006 (plus about 0.1 wt%) or 0.03 (about 1 wt%). Garnet granulite holds no water in its main minerals, so the low end may apply to mode G (inference).
+
+**1. From a crack into a block: probably yes.**
+| Permeability of the uncracked rock | Distance in 150 days (phi 0.003 / 0.006 / 0.03) |
+|---|---|
+| 8×10⁻²⁴ m² (lab, intact gabbro, low end) | 0.25 / 0.18 / 0.08 m |
+| 2×10⁻²² m² (lab, intact gabbro, high end) | 1.3 / 0.9 / 0.40 m |
+| 8×10⁻²⁰ m² (mean crust curve at 39 km) | 25 / 18 / 8 m |
+
+To cover 0.5 m the rock needs about 3×10⁻²³ to 3×10⁻²² m². That is inside the lab range or just above it, so cracks would be about 0.2-3 m apart on lab values and much farther apart if the rock in bulk is as leaky as the crust curve. The lab values are at up to 25 MPa effective pressure on intact gabbro, not hot granulite.
+
+**2. Down the main cracks through 5.5 km: needs open cracks.** The bulk permeability needed is about 4×10⁻¹⁵ to 4×10⁻¹⁴ m². The crust curves at 39 km give 8×10⁻²⁰ (mean) and 3×10⁻¹⁷ (disturbed), 150 to 500,000 times less. But the need is met by hairline cracks: about 0.04-0.08 mm wide every metre, or 0.2-0.4 mm every 100 m (cubic law). The question is whether such cracks open and stay open at about 1 GPa, which takes water pressure close to the rock pressure. Lower-crustal earthquakes (Section 33) show rock can break there; they do not show a connected network.
+
+**3. The amount of water is a new limit.** The layer under 74% of Pangea is about 8.6×10⁸ km³ of rock. Filling it takes about **3×10⁶ km³** (pores only), 5×10⁶ km³, or **2.6×10⁷ km³** (1 wt%). The net shallow water is only about 3×10⁷ km³ (Section 35), so if the reaction locks up 1 wt% and that water is the source, most of the flood water is gone.
+
+**Porosity feedback** (Section 17.1) helps: the reacted rock shrinks, which opens pores, and closing them can push the same water on into unreacted rock. It is not computed. Pores left open would also mean no drop. The reaction must start before it can help.
+
+**Limits.** One-dimensional flow, constant permeability, no capillary effects, no water consumed beyond phi, no time for the cracks to form. dp could be higher or lower by a factor of 10, which scales distance by about 3. Fracture energy is not computed.
+
+**Verdict: Unresolved.** Transport is no longer ruled out by rate: the last metre is plausible and the main supply needs only hairline cracks. It now rests on three things not shown: a crack network through the layer under most of Pangea, water at near rock pressure at 35-42 km, and a source for 3×10⁶ to 3×10⁷ km³ of it. No Section 28 verdict changes.
+
+**Sources.** Manning & Ingebritsen 1999; Ingebritsen & Manning 2010 (*Geofluids*); Trimmer, Bonner, Heard & Duba 1980 (*JGR* 85, B12). All from search summaries; the papers were not opened.
 

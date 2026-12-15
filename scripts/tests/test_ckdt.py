@@ -3,7 +3,7 @@ import unittest
 
 import ledger
 from ckdt import constants as c
-from ckdt import cascade, heat, stress
+from ckdt import cascade, flow, heat, stress
 
 
 class HeatTests(unittest.TestCase):
@@ -22,6 +22,22 @@ class HeatTests(unittest.TestCase):
 
     def test_conduction_length(self):
         self.assertAlmostEqual(heat.conduction_length(c.FLOOD_SECONDS), 3.6, places=1)
+
+
+    def test_fluid_reach_in_the_flood(self):
+        self.assertAlmostEqual(heat.diffusion_reach(2e-8, c.FLOOD_SECONDS), 0.51, places=2)
+        self.assertLess(heat.diffusion_reach(1e-12, c.FLOOD_SECONDS), 0.005)
+
+
+class FlowTests(unittest.TestCase):
+    def test_reach_and_permeability_are_inverses(self):
+        k = flow.permeability_needed(0.5, 0.006)
+        self.assertAlmostEqual(flow.reach(k, 0.006), 0.5)
+
+    def test_main_cracks_need_more_than_the_crust_curves_but_only_hairlines(self):
+        k = flow.permeability_needed(5500, 0.006)
+        self.assertGreater(k, 100 * flow.crust_permeability(39, disturbed=True))
+        self.assertLess(flow.crack_width(k, 100), 1e-3)
 
 
 class CascadeTests(unittest.TestCase):

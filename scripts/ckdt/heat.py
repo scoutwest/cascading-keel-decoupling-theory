@@ -34,6 +34,10 @@ def conduction_length(seconds):
     """Distance (m) heat conducts in the given time, sqrt(kappa t)."""
     return math.sqrt(c.KAPPA * seconds)
 
+def diffusion_reach(diffusivity, seconds):
+    """Distance (m) a fluid species spreads by diffusion, sqrt(D t) (Section 44)."""
+    return math.sqrt(diffusivity * seconds)
+
 # ---- Mode S: the heat serpentinite soaks up (Section 42) -----------------
 RHO_SERPENTINITE = 2600.0               # kg/m3 (Section 21.3)
 SHRINK = 0.24                           # thickness lost, water escaped (Section 4.3)
