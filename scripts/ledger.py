@@ -14,6 +14,7 @@ def computed():
         "L08": f"{heat.converting_thickness(800, 0.10) / 1e3:.1f}",
         "dT": f"{heat.temperature_rise(500, 0.10):.0f}",
         "dT10": f"{heat.temperature_rise(500, 0.10, 0.1):.0f}",
+        "share": f"{heat.collapse_share_of_sink(500) * 100:.0f}",
         "cond": f"{heat.conduction_length(c.FLOOD_SECONDS):.0f}",
     }
 

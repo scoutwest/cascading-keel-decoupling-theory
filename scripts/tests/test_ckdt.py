@@ -51,6 +51,15 @@ class StressTests(unittest.TestCase):
         self.assertGreater(far, 0)
 
 
+class DehydrationTests(unittest.TestCase):
+    def test_collapse_heat_falls_short_across_the_range(self):
+        for latent in heat.DEHYDRATION:
+            self.assertLess(heat.collapse_share_of_sink(500, latent), 0.6)
+
+    def test_share_hardly_depends_on_drop(self):
+        self.assertAlmostEqual(heat.collapse_share_of_sink(500), heat.collapse_share_of_sink(900), delta=0.02)
+
+
 class LedgerTests(unittest.TestCase):
     def test_covers_the_eight_problems(self):
         self.assertEqual({r["problem"] for r in ledger.load()},

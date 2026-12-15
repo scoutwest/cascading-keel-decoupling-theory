@@ -194,7 +194,7 @@ Rows C2-C4 and C13 (drip and peeling) are in DE-1; C6 (block speeds) and C12 (up
 | O16 | **Coverage of the margins.** Warm, stretched margins (18% of Pangea) have thinner lower crust. G may act there (it prefers hot crust), S probably not. Stretching would cover them but was withdrawn as a flood source (DE-2) | A global flood needs all land covered | Sections 16, 34 |
 | O17 | **Fluid at the crust base (35-42 km).** G and S both start only when fluid arrives. No source or path is identified; the slab analog (fluid trapped under the Moho until it breaches) needs a slab | The reaction cannot start or spread without it | Sections 17.3, 17.7 |
 | O19 | **A serpentinized layer and an exit for its water** (mode S). Serpentinite forms where water meets mantle rock (forearcs, rifted margins), not known under cratons | Without it mode S has nothing to collapse | Section 21.4 |
-| O20 | **Heat to start the reaction.** The pre-Flood Moho temperature is not measurable (P10). Mode S needs it below the antigorite limit and then raised across it; G needs enough heat for the reaction to run. Candidate source: the collapse's own released energy (4.7): for mode G at most about 30 K over the converting layer, about 300 K if it all lands in a tenth of it; it cannot reach the next block by conduction (39). Counter-cost for S: dehydration absorbs heat (not yet sourced) | Without heat neither G nor S starts | Sections 21.2, 24.6, 37.2 |
+| O20 | **Heat to start the reaction.** The pre-Flood Moho temperature is not measurable (P10). Mode S needs it below the antigorite limit and then raised across it; G needs enough heat for the reaction to run. Candidate source: the collapse's own released energy (4.7): for mode G at most about 30 K over the converting layer, about 300 K if it all lands in a tenth of it; it cannot reach the next block by conduction (39). For mode S the collapse pays for only about 23-48% of the dehydration heat (42). Counter-cost for S: dehydration absorbs heat (not yet sourced) | Without heat neither G nor S starts | Sections 21.2, 24.6, 37.2 |
 | O21 | **Heat of water vented from the Moho** (mode S). Water leaving at 400-700 °C carries 1.6-2.6 B per 1.3×10⁸ km³; narrow cracks cool it by 0.08%; steam moves the heat to the atmosphere but does not remove it. Fix: cap Moho water at 6-9×10⁷ km³ and take more subsidence from the collapse. No cooler source found | Without it a deep-water flood overheats the ocean | Sections 26, 27, 32 |
 | O11 | Post-Flood ice age (P8) and the 40-day rain | Not modelled; separate study (27.5) | v2 Phase 9 |
 Moved to DTAT: O1, O2, O12, O13 (DE-14). Retired: O18 as an eclogite gate (DE-5). Removed with the drip in draft 5: old O3, O5-O8, O10 (DE-1).
@@ -1182,7 +1182,7 @@ Option **D constrained by A** was adopted in the draft 11 streamlining pass (202
 | **D. Moho temperature as a requirement (adopted, with A)** | Each mode states the temperature it needs | Uses only checkable data; sets no premise | Gives requirements, not predictions |
 
 ### 37.2 Steps, in order
-1. **Heat balance of the cascade (O20). Mode G half done (Section 39):** its own collapse warms the converting layer by at most about 30 K (10% denser). **Remaining, mode S:** serpentinite dehydration absorbs heat, of order several hundred kJ per kg of rock (not sourced). Source the dehydration enthalpy, add it to `scripts/ckdt/heat.py` and the ledger, and record the result. This decides whether mode S can propagate on its own heat.
+1. **Heat balance of the cascade (O20). Mode G half done (Section 39):** its own collapse warms the converting layer by at most about 30 K (10% denser). **Mode S done (Section 42):** its collapse releases only about a third of the heat that dehydration absorbs, so it cannot propagate on its own heat.
 Toy cascade done (Section 40). Push estimated (Section 41): about 100 MPa of pressure on a neighbour, weak for forcing the reaction, possibly strong for cracking. **Next for O4:** what load cracks a primed block and lets fluid in, the free-surface correction, and what could nudge all of Pangea at once.
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
 3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
@@ -2012,3 +2012,30 @@ Averaged over the neighbour (from 5.5 km out, half the layer thickness): **about
 **Limits.** No free surface (the block is about twice as wide as it is deep, so this is a large error, and probably overstates the push). No fault at the block edge. A strip, not a square block. Elastic rock; hot lower crust would relax some of the stress. The sideways pull from the shrinking layer is not included. The 0.86 GPa spread is at 1,100 °C, hotter than the Moho is likely to have been.
 
 **Verdict: Unresolved.** Section 40's push is now about 0.1 for the pressure route. The fracture route has no number. No Section 28 verdict changes.
+
+---
+
+## 42. Does the collapse pay for serpentinite breakdown? (O20, mode S, and the slip idea) (2026-12-14, FIRST PASS)
+
+**Question.** Could serpentinite keep itself breaking down: blocks slide on the weak layer, the sliding and the drop make heat, the heat releases water, the water helps the next block slide?
+
+**Input.** Heat absorbed by dehydration. Values found: antigorite 87.6 cal/g, about 366 kJ/kg (1965 calorimetry); 420 kJ/kg for Mg-serpentine (Weber and Greer 1965 as used in a Ryugu study); 315.5 kJ/kg for serpentinization, the reverse reaction. All from search summaries; the papers were not opened. These are for low pressure and mostly full dehydration; the CKDT reaction releases 10.7 wt% of about 13, so the range used is **200-420 kJ/kg, central 300**.
+
+**Results** (`scripts/ckdt/heat.py`; 0.5 km drop, 2.1 km layer, 24% shrink):
+
+| Heat absorbed | Share paid by the collapse's own energy |
+|---|---|
+| 200 kJ/kg | 48% |
+| 300 kJ/kg | 32% |
+| 420 kJ/kg | 23% |
+
+**Findings.**
+1. **The collapse does not pay for itself.** Even with every joule delivered to the layer, about a third of it dehydrates (central value). It would take a heat absorption below about 100 kJ/kg to break even. The share hardly changes with the size of the drop.
+2. **The estimate is generous.** The released water has to be pushed up and out, which uses part of the drop's energy and was not subtracted.
+3. **Concentrating the heat does not help the total.** A thin slip band can dehydrate (about 13 m of slip per metre of band at 60 MPa friction stress, from memory, starting at the breakdown temperature), but the subsidence needs the whole layer.
+4. **Stored heat is no way out:** rock much above the breakdown temperature would already have broken down. Conduction is too slow to bring heat in.
+5. **What survives of the slip idea:** a thin wet, sliding surface as a trigger or lubricant. It could move blocks, but it does not by itself thin the layer.
+
+**Limits.** An energy budget only. The enthalpy at about 1 GPa was not sourced. Energy from plate motion (DTAT) or any outside source is not counted.
+
+**Verdict: Unsupported** that mode S propagates on the heat of its own collapse. Mode S as a whole needs another heat source of about two thirds of the absorbed heat. Modes G and X are not affected.
