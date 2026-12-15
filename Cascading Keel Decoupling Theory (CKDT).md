@@ -10,7 +10,7 @@
 
 ## In plain words
 
-The Bible describes a Flood that covered all the land. The best-known scientific model for it moves the continents so fast that the heat would boil the oceans. CKDT tries a gentler route: **lower the land instead of moving it.**
+The Bible describes a Flood that covered the entire earth. The best-known scientific model for it moves the continents so fast that the heat would boil the oceans. CKDT tries a gentler route: **lower the land instead of moving it.**
 
 The continents are a crust of rock about 35-40 km thick. Under the oldest parts sit deep roots of cold rock (keels) reaching 150-250 km down. CKDT proposes that a layer at the bottom of the crust shrank: its rock turned denser, or dried out as water escaped through cracks, or was squeezed out sideways. The crust above settled onto the keels like a floor sagging when the beams beneath it compress, and the keels stayed put. A drop of about half a kilometre over most of the land, plus water released from underground, is enough to cover the low hills of the world before the Flood. One block collapsing could jolt its neighbour and set off a chain (the "cascade"). Because the shrinking happens deep underground, its heat stays there instead of boiling the ocean.
 
