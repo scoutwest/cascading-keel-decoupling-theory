@@ -40,6 +40,14 @@ class FlowTests(unittest.TestCase):
         self.assertLess(flow.crack_width(k, 100), 1e-3)
 
 
+    def test_intact_seal_lasts_until_the_flood(self):
+        years = 1656 * 3.156e7
+        self.assertLess(flow.reach(2e-22, 0.006, seconds=years), 100)
+
+    def test_water_store_is_thinner_than_the_mode_s_layer(self):
+        self.assertLess(flow.serpentinite_holding(0.03), 600)
+
+
 class CascadeTests(unittest.TestCase):
     def test_blocks_that_are_not_ready_never_fall(self):
         cover, _ = cascade.run(0.5, push=1.0, nudge=1.0, starters=0, size=50)

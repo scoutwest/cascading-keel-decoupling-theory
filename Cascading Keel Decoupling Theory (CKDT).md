@@ -633,6 +633,8 @@ Stability (search snippets only): antigorite breaks down to forsterite + enstati
 At most about 2% of the layer volume; it cannot carry the collapse.
 
 ### 21.4 Does the layer exist? (against the idea)
+*Note (2026-12-15): if the layer broke down in the Flood, serpentinite should not be there today (P10). The test is for what it leaves behind: Section 47.*
+
 - **No evidence found under cratons.** Serpentinized mantle is reported at subduction forearcs (Cascadia inverted Moho), rifted margins (Galicia, Porcupine) and in the Alps, where a serpentinite channel may be only a few km thick.
 - **Origin points to the sea floor.** A user-supplied search summary (unsourced) says serpentinization forms at about 100-500 °C where seawater or hydrothermal fluid enters mantle rock through cracks in the ocean floor. Craton mantle below the Moho is cold and dry and has no sea floor above it. The serpentinite would also have to be buried to the crust base with its gas still in it.
 - **Real analog at the right depth, but at forearcs (Blakely, Brocher and Wells 2005, Geology 33:445-448; read in full).** Hydrated mantle at about 40 km depth just below the continental Moho is documented in the Cascadia forearc: an "inverted" Moho (higher-velocity crust over lower-velocity mantle) interpreted as 50-60% serpentinized (Bostock et al. 2002), density falling from above 3,000 to about 2,500 kg/m³, and magnetic susceptibility rising by several orders of magnitude. The water comes from the subducting plate, whose metabasalt turns to eclogite at 40-50 km. The paper's own conclusion is that magnetic mantle "may be common in forearc settings"; it does not examine old crust or cratons. Magnetite loses its magnetization above about 580 °C, so a hot Moho would show no magnetic signal even if serpentinite were present. This supports the Section 21.4 reading: the process exists at the right depth, but where a slab supplies the water, not in craton interiors.
@@ -1146,21 +1148,21 @@ Option **D constrained by A** is adopted. Each mode states the Moho temperature 
 ### 37.2 Steps, in order
 1. **Heat and trigger of the cascade (O20, O4).** Done so far: mode G's own collapse warms its converting layer by at most about 30 K (Section 39); mode S's collapse releases only about a third of the heat its dehydration absorbs, so it cannot spread on its own heat (Section 42); the toy cascade (Section 40); the push on a neighbour, about 100 MPa, weak for forcing the reaction, possibly strong for cracking (Section 41).
    - **Shear zones, mode G, checked (Section 44):** concentration does not raise the useful warming. Heating a tenth of the layer to about 300 K serves only that tenth (about 0.05 km of drop). Over the whole layer it stays about 30 K.
-   - **Next for mode G, fluid (O17):** the fluid has to reach rock about every 1 m or closer within 150 days. Pressure-driven flow can (Section 45), if open hairline cracks run through the layer. Still open: whether such cracks form and stay open, porosity feedback (not computed), and a source for 3×10⁶-3×10⁷ km³ of water at 35-42 km.
+   - **Next for mode G, fluid (O17):** the fluid has to reach rock about every 1 m or closer within 150 days. Pressure-driven flow can (Section 45), if open hairline cracks run through the layer. Still open: whether such cracks form and stay open, porosity feedback (not computed), and a source for 3×10⁶-3×10⁷ km³ of water at 35-42 km. Water sealed below the layer since before the Flood is not adopted (DE-16), so O17 has no source.
    - **Next for O4:** what load cracks a primed block and lets fluid in, the free-surface correction to Section 41, and what could nudge all of Pangea at once.
    - **Magma plus snap (O4, O20), heat half checked (Section 43):** for mode S the magma sheet is about 0.3 km (0.16-0.5 km), and its lift leaves only about 0.19 km of the 0.5 km drop; a 0.5 km net drop needs about 5.8 km of serpentinite, and in the high-heat case none is enough. Still open: the snap half (an earthquake cracking primed rock, Section 41), the same check for mode G (which needs warming, not dehydration heat), and the source of the magma (P3).
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
 3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
 4. **Mode G:** source the garnet-granulite transition for gabbro as a curve at 500-900 °C, and the mafic fraction of craton lower crust (Sections 34.7-34.9).
 5. **DE-2 review (margins, O16):** decide whether stretching comes back as the margin flood source, at its stated cost of 60-147 m more for the interior. Owner's decision.
-6. **Look for a collapse fingerprint** in cratons today: high-velocity or dense lowermost crust, reaction fronts or pseudotachylyte at Moho depth, magnetite from serpentinite breakdown, fractures along province boundaries (Sections 4.8, 22, 33).
+6. **Look for a collapse fingerprint** in cratons today (searched for modes S and G, not found under undisturbed Kaapvaal, Sections 47-48): high-velocity or dense lowermost crust, reaction fronts or pseudotachylyte at Moho depth, magnetite from serpentinite breakdown, fractures along province boundaries (Sections 4.8, 22, 33).
 7. **Check DTAT Section 12** and its Moho-temperature item against DE-6 (DTAT file, not edited so far), and DTAT's acceptance of the items in DE-14.
 8. **Phases C, D and E as in Section 11.**
 9. **Section 1 decision:** when steps 1-4 are done, state whether CKDT is a full answer (a mechanism shown to cover the land) or a partial one (flood geometry and heat analysis with candidate mechanisms).
 Dropped as Dead Ends, do not reopen without meeting their resurrect condition: the eclogite boundary at 500-600 °C (DE-5), the Matsuishi OCR (DE-9). Chlorite and brucite limits for a cooler water source matter only under O21, if mode S is pursued.
 
 ### 37.3 Where the model stands (one line each)
-- One family of mechanism is left that satisfies P9: collapse of the Moho layer, by densification (G), dehydration through fractures (S) or scour (X), triggered by lower-crustal fracture (F). None is shown; none is contradicted by a direct measurement.
+- One family of mechanism is left that satisfies P9: collapse of the Moho layer, by densification (G), dehydration through fractures (S) or scour (X), triggered by lower-crustal fracture (F). None is shown. Seismic results under undisturbed Kaapvaal show no leftover of modes G or S there (Section 48).
 - Net shallow water is about 3×10⁷ km³, so about 0.5 km of drop is needed at the highest ground over 74-83% of Pangea (0.8 km uniform).
 - Mode G is the leading mode: the craton lower crust is thick enough and at the right pressure; it needs a mafic lower crust, a fluid and a trigger. It vents no water, so it carries no ocean heat problem.
 - The thermal state at depth is set by requirement (option D with A); the steady-state maps are Dead End DE-6.
@@ -1190,6 +1192,7 @@ Dropped as Dead Ends, do not reopen without meeting their resurrect condition: t
 | DE-13 | Gross shallow water (1.3×10⁸ km³) and the cases that need it: old Section 5.1, Section 26.1a cases B and C, Section 34.3 route 1 | Sediment pore water nets to zero and oceanic serpentinite to 10-32% (Section 35) | Shown that the sea floor does not settle as the water leaves |
 | DE-14 | Motion, new ocean floor, uplift and peaks inside CKDT (H9, H10, O1, O2, O12, O13, C6, C12, energy-table rows) | **Relocated, not dead:** DTAT's job. Listing them as CKDT failures hid what CKDT itself does | n/a: they live in DTAT, which must still meet them |
 | DE-15 | Original Section 4.8: a 2.4 km layer collapsing 17-27% | More than a phase change can give at about 1 GPa (no pore space); corrected in Section 15 | n/a |
+| DE-16 | Water sealed at the Moho since before the Flood ("fountains of the great deep") as the fill for modes G and S | Needs an unprovable starting presupposition (owner's decision, 2026-12-15) | A mechanism that puts the water there, or evidence checkable today |
 
 ### DE-1 Keel drip and Moho peeling
 
@@ -1805,6 +1808,35 @@ The one idea left that satisfies P9. A layer between the crust and the keel was 
 - **Serpentinite version (candidate B, user's suggestion):** a fragile, serpentinized layer. Dehydration (antigorite = forsterite + talc + water, the reaction below 2 GPa) shrinks the solid 23-25%, so 2-4 km of layer would be enough; trapped hydrogen adds at most about 2%. Subsidence needs the released water to escape through cracks. The layer is not shown to exist under cratons, and the craton Moho is 100-150 °C below the antigorite limit (Sections 21 and 24). Status: unresolved, a candidate, not supported.
 - **Both candidates need heat at the craton Moho** (O1, O2, O20).
 
+### DE-16 Water sealed at the Moho since before the Flood ("fountains of the great deep")
+
+**Why removed.** Owner's decision (2026-12-15): the model will not rest on an unprovable starting presupposition. **Resurrect condition:** a physical mechanism that puts the water there, or evidence that can be checked today that such a store existed under cratons. The text of Genesis 7:11 itself is not the thing rejected.
+
+*Original text, from Section 46:*
+
+**Question.** Genesis 7:11: "the fountains of the great deep" were broken up. Could that be the water modes G and S need at 35-42 km? v2 Phase 4 studied the fountains only as **flood water** and ruled out deep sources as too hot (H5). It did not ask whether water from depth could feed the crust base.
+
+**The text.** The verb (baqa') can be read "burst open" or "cleft"; the nouns mean springs and the watery deep. It fits water held below and let out by breaking. It gives no depth, amount or mechanism, so none of those is taken from it (P3).
+
+**The idea.** Water sealed below the Moho layer since before the Flood. The seal breaks, water at near rock pressure enters the dry layer from below, and some goes on to the surface.
+
+**1. A seal could last (estimate).** Using Section 45's flow with intact-gabbro permeability (8×10⁻²⁴ to 2×10⁻²² m²), a wetting front creeps only **5-80 m** in the 1,656 years before the Flood, against a 5.5 km layer. In the 150 days it creeps under 2 m, so the seal has to be **broken**, not soaked through. Assumes no cracks before the Flood, a constant 100 MPa drive, and lab values from cold rock at low pressure.
+
+**2. Where the water could be held.** The fill needs 16-165 m of water (Section 45).
+| Store | Reading |
+|---|---|
+| Free water layer at the crust base | DE-10: escapes through brittle or fractured rock. Its resurrect condition (a stiff, tight lower crust shown at the craton Moho) is **not met** |
+| Bound in serpentinite below the layer | **49-490 m** would do (13 wt% water), against 2 km for mode S. Releasing it absorbs 0.4-3.8×10¹¹ J/m², less than mode G's drop releases (5×10¹¹), but that energy appears only after the drop starts, in the wrong place, and conduction carries it only metres. No such layer is shown (O19) |
+| Water from a magma sheet | 0.3 km of basalt carries about 27 m (water content from memory), and lifts the land 0.3 km (Section 43) |
+| Mantle transition zone, 410 km | Large, but must cross the whole keel; no analogue for liquid water rising that far (v2 Phase 4) |
+
+**3. Real-world analogues (search summaries only).** Water trapped under a slab Moho until it breaches the lower crust (Section 17.8). A lower-crustal earthquake swarm on the Noto Peninsula read as hot fluid rising from the uppermost mantle (Nakajima 2026, *JGR*). An over-pressured reservoir, 10-30 MPa above normal, driving swarms at Mount Ontake. All are near subduction zones. **No sealed high-pressure water was found under a craton.** Conductive lower crust there may be fluid or graphite.
+
+**4. Fountains as flood water.** Separate from the fill. Section 26.3 allows about 6-9×10⁷ km³ of hot Moho water within the heat budget, two to three times the net shallow water (3×10⁷ km³), and it would reduce the drop needed. It needs a far larger store than the fill (some 450 m of water) and keeps the steam problem of Section 27.
+
+**Limits.** The seal estimate is one-dimensional. The water's presence before the Flood is not explained by any mechanism here; it would be a **stated initial condition**, like the unknown pre-Flood temperature (P10). Whether to adopt that is the owner's decision.
+
+**Verdict: Unresolved, a candidate.** A sealed reservoir broken at the Flood is physically possible on these estimates and fits the wording. It is not shown to have existed, and nothing seen today under cratons indicates it. O17 stays open. No Section 28 verdict changes.
 
 
 ---
@@ -2015,3 +2047,59 @@ To cover 0.5 m the rock needs about 3×10⁻²³ to 3×10⁻²² m². That is in
 
 **Sources.** Manning & Ingebritsen 1999; Ingebritsen & Manning 2010 (*Geofluids*); Trimmer, Bonner, Heard & Duba 1980 (*JGR* 85, B12). All from search summaries; the papers were not opened.
 
+---
+
+## 46. The "fountains of the great deep" as the water at the Moho (moved to Section 38, DE-16)
+
+Not adopted: it needs water sealed below the Moho layer as an unprovable starting condition (owner's decision, 2026-12-15). O17 has no source.
+
+---
+
+## 47. Is mode S's leftover olivine-talc layer there? (O19) (2026-12-15, SEARCH AND ESTIMATE)
+
+**Question.** If a serpentinite layer at the craton Moho broke down in the Flood, the rock left today should be olivine and talc, not serpentinite (P10). Is it known under cratons?
+
+**What should be left.** Antigorite breaks down as Mg48Si34O85(OH)62 → 18 forsterite + 4 talc + 27 H2O. By volume that is about **40% talc and 60% olivine** (molar volumes from memory). A 0.5 km drop leaves a layer about **1.5-1.7 km** thick (Section 4.3). Rough isotropic Vp about **7.7-7.8 km/s** (my average of 8.4 for olivine-rich rock, from memory, and 6.95 for talc schist at 1 GPa, Birch 1960 as quoted). Talc is strongly anisotropic, so real values could differ by several tenths. Above about 650 °C talc and olivine react on to orthopyroxene, and the talc would be gone.
+
+**Search result (four searches, summaries only).**
+| Looked for | Found |
+|---|---|
+| A talc-olivine layer at a craton Moho | Nothing |
+| Talc or once-serpentine olivine in craton xenoliths | Nothing. Reported cases are from arc and ocean-island settings |
+| Low seismic speed just under the craton Moho | Shield Pn is about 8.1±0.2 km/s (Kaapvaal 8.3-8.4), as for dry peridotite. No sub-Moho low-speed layer tied to water |
+
+**Cuts against.** Bernstein et al. (2007, *Geology*) read typical craton spinel peridotites as dry melting residues. Fast shield Pn gives no hint of talc.
+
+**Why this does not settle it.** A layer about 1.6 km thick under the Moho is easy to miss: first-arrival refraction skips a thin slow layer, and receiver functions resolve a few kilometres (my inference, not checked). Few xenoliths would come from so thin a layer. No search found a study that looked for it.
+
+**How it could be tested.** (1) Near-vertical reflection profiles over cratons: a 1.6 km layer of 7.7 km/s between lower crust (about 7) and mantle (8.2) should give a doubled Moho reflection. (2) High-frequency receiver functions. (3) Shallowest craton mantle xenoliths: olivine with the minor elements of metamorphic olivine, talc or its replacement products.
+
+**Verdict: Unresolved.** The leftover layer is not found and not ruled out. O19 stays open, now with a stated thing to look for. No Section 28 verdict changes.
+
+**Sources (search summaries, papers not opened).** Bernstein et al. 2007, *Geology*; Birch 1960 as cited by a 2019 study by Nakatani and others, *JGR*; USGS compilation (Mooney) on continental seismic velocities; Kaapvaal Pn study, *Tectonophysics*.
+
+---
+
+## 48. Reflection and receiver-function search for a double Moho under cratons (O19, O15) (2026-12-15, SEARCH AND TWO PAPERS READ)
+
+**Question.** Section 47: mode S should leave a 1.5-1.7 km layer (Vp about 7.7-7.8 km/s) under the crust, seen as a double Moho.
+
+**Read.** Abbott, Mooney & VanTongeren 2013, *Tectonophysics* 609 (review of Archean craton Mohos) and James 2003, *The Leading Edge* (Kaapvaal project). Their ages are not used (P1); the grouping "undisturbed Archean" is theirs. Kennett & Saygin 2015 (Australia, reflection profiling) could not be read (access refused).
+
+**What they show**
+| Item | Finding |
+|---|---|
+| Kaapvaal near Kimberley | Crust-mantle transition **less than 0.5 km**, Moho flat within 1 km (Niu & James 2002, as given by James 2003) |
+| Central Kaapvaal reflection profiles | Locally flat, sharp Moho; refraction gives a 1-3 km transition (Durrheim & Green 1992, as given by Abbott et al.) |
+| Undisturbed Kaapvaal and Zimbabwe cratons | Sharp Moho, few internal boundaries, **no high-velocity lower crust**; lowermost crust near Kimberley is felsic to intermediate (about 2.86 g/cm³) |
+| Younger Archean crust | About 67-74% has a sharp, flat Moho |
+| Australia | A review reports a double Moho in several Precambrian places, including Yilgarn margins, read with underthrusting (search summary only; spacing unknown) |
+
+**Reading**
+1. **Mode S leftover.** A 1.5 km talc-olivine layer should not fit inside a transition under 0.5 km. Near Kimberley it appears to be absent. The refraction figure of 1-3 km is looser and would not exclude it.
+2. **Mode G leftover.** Converted mafic lower crust should be fast and dense. Where these authors looked, it is absent. This also differs from the CRUST1.0 values of Section 19 (2.9-3.0 g/cm³ over 8-15 km).
+3. **Elsewhere is open.** Disturbed and off-craton areas have diffuse or complex Mohos, the Fennoscandian Shield has high-velocity lower crust (Section 15.1), and the Australian double Mohos are unread.
+
+**Limits.** One well-studied region carries most of the weight. Strong talc anisotropy could raise its speed toward mantle values and hide the lower boundary. The resolution behind "less than 0.5 km" was not checked in Niu & James.
+
+**Verdict: Unsupported** for a leftover layer under undisturbed Kaapvaal, from mode S or mode G. Since the Flood must cover all land, a craton with neither leftover needs another explanation (mode X removes material and would leave a sharp Moho, but is untested). Section 28 verdicts are not changed here; O15 and O19 should be re-judged.
