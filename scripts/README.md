@@ -37,7 +37,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `ckdt/` | Shared constants and calculations (start of the Phase C rebuild) |
 | `tests/` | `python -m unittest discover -s tests -t .` from `scripts/` |
 
-## Dead-end scripts (draft 11)
+## Dead-end scripts
 
 These scripts serve material moved to Section 38 (Dead Ends) of the model. They are kept so the results can be reproduced or resurrected, and are not part of the Phase C rebuild unless their Dead End is brought back.
 
