@@ -1147,7 +1147,7 @@ Option **D constrained by A** is adopted. Each mode states the Moho temperature 
 1. **Heat and trigger of the cascade (O20, O4).** Done so far: mode G's own collapse warms its converting layer by at most about 30 K (Section 39); mode S's collapse releases only about a third of the heat its dehydration absorbs, so it cannot spread on its own heat (Section 42); the toy cascade (Section 40); the push on a neighbour, about 100 MPa, weak for forcing the reaction, possibly strong for cracking (Section 41).
    - **Next small step, mode G:** check whether movement and heat can gather into narrow shear zones, about a tenth of the converting layer (which would turn about 30 K into about 300 K). Start with field descriptions such as Holsnøy.
    - **Next for O4:** what load cracks a primed block and lets fluid in, the free-surface correction to Section 41, and what could nudge all of Pangea at once.
-   - **Idea to test, magma plus snap (O4, O20; not yet calculated by script):** magma stalled at the base of the crust warms and wets a region until it is primed, and an earthquake sets it off. Earthquake stress changes of a few MPa are too small to force the reaction by pressure (Section 41) but might crack primed rock. For mode S, supplying the missing heat of Section 42 would take a magma sheet roughly 400 m thick (rough estimate, inputs from memory). **Catch:** that added rock would raise the land and undo much of the 0.5 km drop. Check the 400 m figure first; the source of the magma and of the snap is not explained (P3).
+   - **Magma plus snap (O4, O20), heat half checked (Section 43):** for mode S the magma sheet is about 0.3 km (0.16-0.5 km), and its lift leaves only about 0.19 km of the 0.5 km drop; a 0.5 km net drop needs about 5.8 km of serpentinite, and in the high-heat case none is enough. Still open: the snap half (an earthquake cracking primed rock, Section 41), the same check for mode G (which needs warming, not dehydration heat), and the source of the magma (P3).
 2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
 3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
 4. **Mode G:** source the garnet-granulite transition for gabbro as a curve at 500-900 °C, and the mafic fraction of craton lower crust (Sections 34.7-34.9).
@@ -1926,3 +1926,33 @@ Averaged over the neighbour (from 5.5 km out, half the layer thickness): **about
 **Limits.** An energy budget only. The enthalpy at about 1 GPa was not sourced. Energy from plate motion (DTAT) or any outside source is not counted.
 
 **Verdict: Unsupported** that mode S propagates on the heat of its own collapse. Mode S as a whole needs another heat source of about two thirds of the absorbed heat. Modes G and X are not affected.
+
+---
+
+## 43. Magma plus snap: can a magma sheet pay mode S's missing heat? (O20) (2026-12-15, FIRST PASS, ASSUMED INPUTS)
+
+**Question.** Section 42 found that mode S's collapse pays only about a third of the heat its dehydration absorbs. The idea in Section 37.2 step 1 is that magma stalled at the base of the crust supplies the rest, and an earthquake (the snap) sets the primed region off. A rough estimate put the sheet at about 400 m. How thick must it be, and what does it do to the drop?
+
+**Method.** `scripts/ckdt/heat.py` (`magma_sheet`, `net_drop`, `gross_drop_for`). Missing heat = heat the serpentinite layer absorbs, less the drop's own energy (as in Section 42). The magma gives its heat of crystallization plus its cooling from 1,200 °C down to the layer's breakdown temperature (550 °C), below which it cannot heat the layer: 400 kJ/kg + 1,200 J/kg/K × 650 K = **1.18 MJ/kg**. Solid sheet density 3,000 kg/m³. All magma inputs are assumptions from memory. Because the keel is fixed (P9), every metre of rock added between the keel and the surface raises the surface by a metre, so the sheet's solid thickness is subtracted from the drop. All the magma's heat is assumed to reach the layer (an upper limit on what it supplies).
+
+**Results** (0.5 km drop, 2.1 km of serpentinite, layer already at its breakdown temperature):
+
+| Heat absorbed by dehydration | Sheet needed | Drop left after the lift | For a 0.5 km net drop: drop, serpentinite, sheet |
+|---|---|---|---|
+| 200 kJ/kg | 0.16 km | 0.34 km | 0.74 km, 3.1 km, 0.24 km |
+| 300 kJ/kg (central) | **0.31 km** | **0.19 km** | **1.38 km, 5.8 km, 0.88 km** |
+| 420 kJ/kg | 0.50 km | 0.005 km | not reachable |
+
+If the layer must first be warmed 100 K to reach breakdown, the central case comes close to the 420 kJ/kg row (sheet 0.47 km, 0.04 km left; a 0.5 km net drop is not reachable).
+
+**Findings.**
+1. **The 400 m estimate was about right:** about 0.3 km in the central case, 0.16-0.5 km across the range.
+2. **The lift cancels most of the drop.** In the central case 60% of the drop is undone; at the high end all of it. Every unit of dehydration heat bought with magma also adds rock under the land.
+3. **A 0.5 km net drop is possible on paper only in the low and central cases,** and it needs a serpentinite layer about 2.8 times thicker (5.8 km in the central case), against a layer that is not shown to exist at 2 km (O19).
+4. **Any preheating makes it worse.** If the pre-Flood Moho was below the breakdown temperature (which mode S needs for the layer to survive, Section 4.4), the magma must also pay for the warming.
+5. **What survives:** the snap half (an earthquake that cracks primed rock, Section 41) is not affected. A heat source for mode S must add no rock under the land, or add it where the land is not to drop.
+
+**Limits.** Magma temperature, heat of crystallization, heat capacity and density are from memory. Hotter or more latent-rich magma (1.35 MJ/kg) thins the central sheet to about 0.27 km and changes no finding. All magma heat is assumed to reach the layer; any lost to the crust above makes the sheet thicker. The water that leaves the layer is not counted against the lift. Where the magma comes from, and how it gets under the land without touching the keel (P9), is not addressed (P3). Mode G is not computed: it absorbs no dehydration heat but needs warming, and the added rock would cost it in the same way.
+
+**Verdict: Unsupported** as a way to make mode S work: the magma that pays the heat lifts the land by about as much as the heat lowers it. Not a Dead End: the central case closes on paper with a thicker layer. No Section 28 verdict changes.
+

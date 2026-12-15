@@ -34,6 +34,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `ledger.py` | Prints the ledger and the mode G heat tables (`python ledger.py [G\|S\|X\|O-number]`); no inputs needed |
 | `cascade.py` | The Section 40 toy cascade sweeps (O4); the model is in `ckdt/cascade.py`; needs `numpy` |
 | `ckdt/stress.py` | The Section 41 stress passed to a neighbouring block (O4) |
+| `ckdt/heat.py` | Mode G's own heat (Section 39), mode S's collapse against its dehydration heat (Section 42), and the magma sheet that would make up the difference (Section 43) |
 | `ckdt/` | Shared constants and calculations (start of the Phase C rebuild) |
 | `tests/` | `python -m unittest discover -s tests -t .` from `scripts/` |
 

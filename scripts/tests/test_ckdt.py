@@ -60,6 +60,23 @@ class DehydrationTests(unittest.TestCase):
         self.assertAlmostEqual(heat.collapse_share_of_sink(500), heat.collapse_share_of_sink(900), delta=0.02)
 
 
+class MagmaTests(unittest.TestCase):
+    def test_sheet_supplies_exactly_the_missing_heat(self):
+        sheet = heat.magma_sheet(500)
+        given = heat.RHO_MAGMA * sheet * heat.magma_heat_per_kg()
+        self.assertAlmostEqual(given / heat.missing_heat(500), 1.0)
+
+    def test_central_sheet_is_about_300_m(self):
+        self.assertTrue(250 < heat.magma_sheet(500) < 350)
+
+    def test_gross_drop_leaves_the_target(self):
+        gross = heat.gross_drop_for(500)
+        self.assertAlmostEqual(heat.net_drop(gross), 500, places=3)
+
+    def test_high_heat_case_never_nets_the_drop(self):
+        self.assertIsNone(heat.gross_drop_for(500, heat.DEHYDRATION[2]))
+
+
 class LedgerTests(unittest.TestCase):
     def test_covers_the_eight_problems(self):
         self.assertEqual({r["problem"] for r in ledger.load()},
