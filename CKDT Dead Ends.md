@@ -676,7 +676,7 @@ The one idea left that satisfies P9. A layer between the crust and the keel was 
 
 ### DE-17 Mode S: a serpentinite layer that dries out and shrinks
 
-**Why removed (2026-12-21).** It was carried beside mode G for a month and gained a new unsolved problem with each test. Dropping it closes O19 and O21 and removes the model's only ocean-heat problem. Its tests follow below as Sections 21, 22, 26, 27, 32, 42, 43 and 47.
+**Why removed (2026-12-21, confirmed by the owner).** It was carried beside mode G for a month and gained a new unsolved problem with each test. Dropping it closes O19 and O21 and removes the model's only ocean-heat problem. Its tests follow below as Sections 21, 22, 26, 27, 32, 42, 43 and 47.
 
 *Original text, from old Section 4.4:*
 

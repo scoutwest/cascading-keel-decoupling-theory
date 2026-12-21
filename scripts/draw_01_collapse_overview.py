@@ -64,7 +64,11 @@ for i, ax in enumerate(axes):
 
     # weak layer between crust and keel
     ax.add_patch(Polygon(np.vstack([np.column_stack([x, crust_bot]), np.column_stack([x[::-1], np.full_like(x, KT)[::-1]])]),
-                         fc=C_LAYER, ec="k", lw=0.8, zorder=3, hatch="////" if i >= 1 else None))
+                         fc=C_LAYER, ec="k", lw=0.8, zorder=3, hatch="////" if i == 2 else None))
+    if i == 1:      # hatching marks rock that has already changed: left of the front only
+        done = x <= 5.0
+        ax.add_patch(Polygon(np.vstack([np.column_stack([x[done], crust_bot[done]]), np.column_stack([x[done][::-1], np.full(done.sum(), KT)])]),
+                             fc="none", ec="k", lw=0.8, zorder=4, hatch="////"))
     # keel (never changes)
     ax.add_patch(Polygon([[1.2, KT], [8.8, KT], [8.2, KB], [1.8, KB]], fc=C_KEEL, ec="k", lw=0.8, zorder=2))
     ax.text(5, (KT + KB) / 2, "KEEL: UNCHANGED" + NL + "150-250 km (93-155 mi)", ha="center", va="center",
@@ -79,7 +83,7 @@ for i, ax in enumerate(axes):
     elif i == 1:
         ax.text(2.4, CR + (L_POST) / 2 + DROP, "collapsed", ha="center", va="center", fontsize=9, fontweight="bold", color="white", zorder=9)
         ax.text(7.9, CR + L_PRE / 2, "still thick", ha="center", va="center", fontsize=9, fontweight="bold", color="white", zorder=9)
-        ax.annotate("", xy=(2.9, 5.9), xytext=(7.4, 5.9), arrowprops=dict(arrowstyle="-|>", color="k", lw=2.5), zorder=9)
+        ax.annotate("", xy=(7.4, 5.9), xytext=(2.9, 5.9), arrowprops=dict(arrowstyle="-|>", color="k", lw=2.5), zorder=9)
         ax.text(5.1, 6.4, "collapse front moves this way", ha="center", va="center", fontsize=9, zorder=9)
     else:
         ax.text(5, CR + DROP + L_POST / 2, "GARNET GRANULITE 5.0 km (3.1 mi)", ha="center", va="center", fontsize=9.5,
@@ -119,7 +123,8 @@ fig.text(0.5, 0.135,
          ha="center", va="center", fontsize=10.5, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
 fig.text(0.5, 0.045,
          "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed." + NL +
-         "Keels exist only under cratons. Land already below about 80-110 m needs no drop.",
+         "Hatching marks rock that has changed to garnet granulite. The land surface is drawn at sea level; its height is not shown. Keels exist only under cratons." + NL +
+         "Lower ground sinks less (image 02), and cold cratons do not convert (image 04).",
          ha="center", va="center", fontsize=9.5)
 
 fig.subplots_adjust(left=0.15, right=0.97, top=0.89, bottom=0.20, wspace=0.35)

@@ -10,7 +10,9 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `flood_fraction_needed.py` | The Section 34.3 share of Pangea that must be lowered, by released water | none |
 | `water_net_effect.py` | The Section 35 net sea-level effect of the shallow water reservoirs and the flood geometry with net water | none |
 | `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
+| `draw_02_high_ground_sinks_most.py` | `images/02_high_ground_sinks_most` (Section 49.6) | none |
 | `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |
+| `draw_04_temperature_test.py` | `images/04_temperature_test` (Sections 19, 24.6, 49) | none |
 
 ## Requirements ledger and shared code (Section 39)
 
@@ -44,8 +46,8 @@ These serve ideas in `CKDT Dead Ends.md`. They still run, so a result can be rep
 | `free_water_layer.py` | The Section 27.1 free-water-layer checks (buoyant crack height, ascent time, density-inversion time) | none |
 | `vent_steam.py` | The Section 27.2-27.3 steam-state and heat calculation (IAPWS-95) | needs `iapws` (`pip install iapws`) |
 | `province_suture_distance.py` | The Section 22 distances from continental crust to province boundaries (`python province_suture_distance.py strict` for different-type boundaries only) | Hasterok provinces (`global_gprv.shp`); needs `scipy` too |
-| `draw_02_craton_vs_margin.py` | `images/02_craton_vs_margin` | none |
-| `draw_04_craton_moho_pressure.py` | `images/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
+| `draw_02_craton_vs_margin.py` | `images/dead_ends/02_craton_vs_margin` | none |
+| `draw_04_craton_moho_pressure.py` | `images/dead_ends/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
 
 **Dead End for each:** geotherm, heat-flow, craton table and selection scripts: DE-6, DE-7. `coverage_modes.py`: DE-6. `gas_volume.py`: DE-9. `free_water_layer.py`: DE-10. `province_suture_distance.py`: DE-11. `serpentinite_volume.py`, `vent_water_heat.py`, `vent_steam.py`: DE-17. `draw_02`, `draw_04`: DE-5 (images in `images/dead_ends/`). In `section_arithmetic.py`, the Arrhenius part is DE-4.
 

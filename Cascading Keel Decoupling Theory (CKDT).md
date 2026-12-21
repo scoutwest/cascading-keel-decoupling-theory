@@ -33,7 +33,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Purpose.** Show one physically possible way Noah's Flood could have covered all the land without Baumgardner's Catastrophic Plate Tectonics (CPT) and its "heat problem" (10²⁸-10²⁹ J into the ocean in about a year, which boils it).
 
-**Goal.** Demonstrate how the whole Earth could flood by collapsing the Moho layer until the land above it, cratons included, is below sea level. The keels (150-250 km today) are not touched (P9). The land drops by the thickness the layer loses.
+**Goal.** Demonstrate how the whole Earth could flood by collapsing the Moho layer until all land, cratons included, is under water. Hot-based land sinks; cold cratons may simply be covered because they stood low (owner's decision, 2026-12-21). The keels (150-250 km today) are not touched (P9). Where the layer collapses, the land drops by the thickness the layer loses.
 
 **The model in one chain**
 1. The lower crust is mafic rock with some hornblende, out of balance at about 1.1 GPa (Section 49.1).
@@ -44,7 +44,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **What it is not.** It makes no ocean floor, moves no continents and builds no peaks. Those are DTAT's.
 
-**Owner's decision wanted.** Cold cratons cannot collapse this way (Section 49.4). The goal says "cratons included": is it enough that a cold craton is **covered** because it stood low, or must it **sink**?
+**What that decision costs.** Cold cratons cannot collapse this way (Section 49.4), so they must have stood below the final sea level: about 35-74 m, or 80-110 m at the very best (Section 49.6). This is a stated requirement. It cannot be checked today, and it is not a result of the model.
 
 ---
 
@@ -119,11 +119,15 @@ Hornblende-bearing mafic rock turns to garnet granulite. A density gain d thins 
 
 The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is room, though the low end takes nearly all of it. Too much hornblende spoils it: more melt, less shrinkage, and a heat bill the collapse cannot pay. **The useful window is about 5-20% hornblende.** (`scripts/simplest_model.py`; Section 49.)
 
+![The Moho layer before, during and after the collapse](images/01_collapse_overview.png)
+
 ### 4.3 Why the drop stays, and why the keel stays
 Nothing leaves the column, so its weight does not change. The keel feels no new load and has no reason to move (P9), and the land has no reason to bounce back. The cost: the later rise of the land is not free, and is DTAT's to explain.
 
 ### 4.4 Trigger and cascade
 Lower-crustal earthquakes at 30-40 km are observed in cratonic Africa (Section 33). One collapsing block presses on its neighbour by about 100 MPa (Section 41). If blocks differ in strength by no more than about 100 MPa, every ready block next to a collapse goes; at about 200 MPa the chain dies unless nearly all the land is ready (Section 49.5).
+
+![The cascade: how one collapse could trigger the next](images/03_cascade_loop.png)
 
 ### 4.5 Heat
 The collapse releases 0.2×10²⁶ J (land sinks only as far as needed, about 0.1 km on average) to 1.7×10²⁶ J (a uniform 0.8 km) at about 35 km depth. Heat takes millions of years to conduct from there, so the ocean never sees it (H3). The water freed from hornblende stays in the deep melt, so no hot water is vented.
@@ -187,7 +191,7 @@ B = 1.4×10²⁶ J. Motion and new ocean floor are DTAT's.
 | **O20** | **Temperature.** The reaction is shown only near 800 °C. Is, and was, the crust base that hot under enough land? | **The main threat.** Checkable today (49.4) |
 | **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-11 km thick, under the land that must sink | Exists in places; extent unknown |
 | **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, and block strengths within about 100 MPa of each other | Has a number to test (49.5) |
-| **O16** | **Land that does not collapse** (warm thin margins 18% of Pangea; cold cratons up to 19%) must have stood low: below 80-110 m at best, 35-66 m in 49.6 | Thin crust does stand low. Margins plus **all** cratons (37%) do not fit |
+| **O16** | **Land that does not collapse** (warm thin margins 18% of Pangea; cold cratons up to 19%) must have stood low: below 80-110 m at best, 35-74 m in 49.6 | Thin crust does stand low. Margins plus **all** cratons (37%) do not fit |
 | O17 | **Fluid at the crust base** | **Eased:** the rock carries its own (49.1). What is left is part of O15 |
 | O9 | **More net water** | Helpful, no longer pressing |
 | O11 | Post-Flood ice age (P8) and the 40-day rain | Separate study |
@@ -231,9 +235,11 @@ B = 1.4×10²⁶ J. Motion and new ocean floor are DTAT's.
 
 **Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Its temperature, its extent and its chain reaction are not.
 
-**Decisions for the owner**
-1. **Cold cratons:** is "covered because it stood low" enough, or must every craton sink (Section 1)? If every craton must sink, this mechanism fails for the cold ones.
-2. **Retired modes:** serpentinite (S, DE-17) and scour (X, DE-18) were moved to Dead Ends on 2026-12-21. Say so if either should come back.
+**Decided by the owner (2026-12-21)**
+1. **Cold cratons:** it is enough that they were covered because they stood low. They need not sink (Section 1 gives the cost).
+2. **Serpentinite (mode S) is retired** (DE-17).
+
+**Still open for the owner:** scour (mode X) was moved to Dead Ends the same day (DE-18) and has not been confirmed.
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
 1. **Temperature (O20).** Collect measured Moho temperatures from xenoliths outside the cold cratons. Rock at that depth has not cooled since the Flood (49.4), so today's values test the model directly. **Fails if** most non-craton crust is below about 750 °C and no cooler garnet-forming reaction is found.
@@ -280,7 +286,9 @@ The authors link the Jijal change to burial, from 0.5 to 1.1 GPa. CKDT needs an 
 ### 49.4 A real test gained: temperature
 Heat has moved only about 370 m through rock in the 4,370 years since the Flood. So under the model's own timeline, a layer kilometres thick that was at 800 °C in the Flood **is still close to 800 °C today**, and a craton that is cold today did not collapse this way. It does not matter when the xenoliths erupted: a cold Moho before the Flood could not start the reaction, and a cold Moho after it did not have it.
 - **Siberia (below 400 °C) and Tanzania (500-600 °C) fail.** Mozambique Belt and Montana (above 650 °C) are not excluded.
-- Cold cratons must therefore have been covered because they stood low. **Which land was low before the Flood cannot be checked, so this is a requirement, not a result.** All cratons (19%) fit in the 13-32% that at best needs no drop only toward the upper end, and the tighter limit in 49.6 leaves less; all cratons plus all margins (37%) do not fit.
+- Cold cratons must therefore have been covered because they stood low. **Which land was low before the Flood cannot be checked, so this is a requirement, not a result** (accepted by the owner, 2026-12-21). All cratons (19%) fit in the 13-32% that at best needs no drop only toward the upper end, and the tighter limit in 49.6 leaves less; all cratons plus all margins (37%) do not fit.
+
+![The reaction conditions against measured Moho pressure and temperature](images/04_temperature_test.png)
 
 ### 49.5 The chain reaction has a number
 Section 41 had no figure for the spread of block strength in the cracking route. Earthquake stress drops give one: 0.3-50 MPa, median 4 (Section 14.1, row 19). Against a push of about 100 MPa (toy model of Section 40):
@@ -298,15 +306,17 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 |---|---|---|---|---|
 | 6% | 0.37-0.47 m | 6.7-8.2 km | 11.7-12.2 km | 73 to 47 m lower |
 | 10% | 0.60-0.75 m | 1.4-2.9 km | 6.4-6.9 km | 8 m lower to 35 m higher |
-| 14% | 0.81-1.00 m | 0-0.6 km | 4.6-5.0 km | 52-66 m higher |
+| 14% | 0.81-1.00 m | 0-0.6 km | 4.6-5.0 km | 52-74 m higher |
 
-(3.35×10⁷ km³ of net water; crust 2.8-2.9, mantle 3.3 g/cm³; smallest layer that covers all land.)
+(3.35×10⁷ km³ of net water; crust 2.8-2.9, mantle 3.3 g/cm³; smallest layer that covers all land. The highest ground ends up sinking a little more than the 0.5 km minimum of 4.1: 0.55-0.61 km in the two cases drawn below.)
 
 - **At about 14% the land levels itself** and almost nothing else is needed. At 10% this does 60-75% of the work. At 6% it is not enough: the layer is thicker than the median lower crust. **The density gain is now the number to measure.**
 - **It predicts something seen today.** The dense, fast basal layer should lie under thick crust and be missing under thin crust. North America shows that pattern: common under 35-50 km crust, commonly missing under 20-35 km crust (Mooney et al. 2002). Standard geology has its own reasons for it.
-- **It costs some of the free land.** The 80-110 m of 49.4 is a best case in which land sinks exactly as far as needed. Here, land that does not sink must have stood below the final sea level, 35-66 m at best, and at gains of 10% or less perhaps none is spared.
+- **It costs some of the free land.** The 80-110 m of 49.4 is a best case in which land sinks exactly as far as needed. Here, land that does not sink must have stood below the final sea level, 35-74 m at best, and at gains of 10% or less perhaps none is spared.
 
 *Limits:* a sharp conversion depth, though the real transition is gradual; local flotation, though strong cratons carry loads sideways; one crust density.
+
+![High ground sinks most because its crust reaches deeper](images/02_high_ground_sinks_most.png)
 
 ### 49.7 Scour (mode X) checked and retired
 Moving rock under the sea floor has one real virtue: it lifts the sea as the land sinks, so the uniform drop falls from about 0.8 km to 0.47 km. But squeezing a 12.5 km channel out from under Pangea in 150 days with 50 MPa of drive needs a viscosity of about 10¹⁰ Pa s. The lowest figure found for weak lower crust, under Tibet, is an upper bound of 10¹⁶. A million times short: DE-18.
