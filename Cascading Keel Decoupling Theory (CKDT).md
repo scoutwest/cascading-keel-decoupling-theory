@@ -250,7 +250,7 @@ B = 1.4×10²⁶ J. Motion and new ocean floor are DTAT's.
 2. **A cooler reaction.** Find the lowest temperature at which hornblende + plagioclase makes garnet at 1.0-1.1 GPa without outside water, and how fast.
 3. **The rock (O15).** Measured densities of a paired hornblende gabbronorite and garnet granulite (Jijal), and how common hornblende is in lower-crust xenoliths. About 14% makes the model nearly self-running (49.6). **Fails if** it is about 6% or less, because the layer would then be thicker than the lower crust.
 4. **The chain (O4).** Stress drops of large lower-crustal earthquakes. **Fails if** typically well above 100 MPa. Then correct Section 41 for the free surface.
-5. **DTAT:** check its Section 12 against DE-6 and DE-14; find it a slip layer to replace serpentinite (DE-17); redo its energy budget, which the smaller average drop may break (Section 50.5).
+5. **DTAT:** find what pays for today's heights, and test whether melt can act as its slip layer (Section 50.5; DTAT Section 15).
 
 **Thermal state (decided 2026-11-29).** Each mode states the Moho temperature it needs, and only measured xenolith values are compared with it. No steady-state geotherm (DE-6) and no assumed starting state.
 
@@ -370,17 +370,16 @@ So the waters "subsiding" (Genesis 8) is mostly land rising, not the sea falling
 - **Cratons still sit mostly on thick keels.** 67-70% of craton area does, against 36-42% by chance. This fits slides of up to a few hundred km, not thousands (DTAT 8.5).
 
 ### 50.4 What DTAT has not shown
-- **The slip layer.** It works only if trapped fluid carries almost all the weight of the rock above. No fluid supply has been modelled (DTAT 8.6).
+- **The slip layer.** It must be extremely weak: sheets of melt, or trapped fluid carrying almost all the weight of the rock above. Neither is shown (DTAT 8.1, 8.6).
+- **The energy for today's heights.** The sinking does not supply enough (50.5).
 - **The paths.** Whether the pieces converge where today's mountains are has not been tested (DTAT D5).
 - **The cratons' return.** No mechanism yet lifts craton interiors back up (DTAT D13).
 - **Separation of the continents.** Moving them about 3,800 km to today's positions, with the new ocean floor that needs, is unsolved. Whether it belongs in the Flood is undecided (DTAT D2, D12).
 
-### 50.5 Where today's CKDT changes leave DTAT behind
-DTAT was last revised before Section 49. Three of its inputs from CKDT have changed:
-1. **Slip layer.** Its candidate was the serpentinite layer, now retired (DE-17). DTAT needs another. Whether water released by the hornblende reaction could serve is not examined.
-2. **Energy.** DTAT takes its energy from the sinking land: 6.4×10²⁵ J for a uniform 0.5 km drop, against 4-10×10²⁵ J needed (DTAT 7.5). In Section 49.6 only the highest ground drops that far. The average drop is about 180 m (rock 14% denser) or 330 m (10%), which gives only about **2.3 or 4.3×10²⁵ J**. That is below the need, or barely at its low end, and less still if cold cratons do not sink. The need may shrink too, since land that sank less has less far to rise. DTAT's budget has to be redone.
-3. **Sideways push.** One of its routes from sinking to sliding was scour, which is retired here but not yet confirmed by the owner (DE-18).
-
-*Basis for item 2:* hand arithmetic. DTAT's energy scaled by average drop, for land averaging 200 m high (Section 4.1), all of it sinking.
+### 50.5 What today's CKDT changes did to DTAT
+DTAT was brought into line on 2026-12-21 (its draft 3):
+1. **Slip layer.** Serpentinite is gone (DE-17). The new candidate is the melt this model's own reaction makes (Section 49.2). Hot land would then slide while cold cratons stay put. That the melt gathers into sheets is not shown (DTAT 8.1).
+2. **Energy.** The sinking releases 3.5-6.7×10²⁵ J, and 2.6-4.4×10²⁵ J is left after melting. That pays for bringing the land back above water if the slip layer resists with less than about 0.4 MPa. It does **not** pay for today's heights, which need 5.5-17×10²⁵ J (DTAT 7.5). The best candidate for the rest is the third of the crust that is under water today, if it sank to its present depth during the Flood. (An earlier version of this item gave 2.3 or 4.3×10²⁵ J; it carried over a mistake from DTAT that took off the weight of seawater.)
+3. **Sideways push.** Scour is retired here, not yet confirmed by the owner (DE-18), and DTAT no longer relies on it.
 
 **Rule.** No CKDT verdict rests on DTAT. If DTAT fails, CKDT can still flood the land, but the pair would have no account of how it came back.
