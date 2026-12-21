@@ -15,7 +15,7 @@ from shapely.strtree import STRtree
 from math import erf, sqrt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..")))
+ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..", "..")))
 bnds = np.loadtxt(ROOT + "/Noah's Pangea v1/data/reference/crust1/crust1.bnds")
 lat = 89.5 - np.arange(180); lon = -179.5 + np.arange(360)
 LAT, LON = np.meshgrid(lat, lon, indexing="ij"); LAT, LON = LAT.ravel(), LON.ravel()
@@ -45,7 +45,7 @@ def wshare(mask): return float(w[mask].sum() / w.sum())
 
 
 import csv
-hf = os.environ.get("HEATFLOW_GRID", os.path.join(HERE, "..", "data", "heatflow", "2019GC008389-sup-0003-Data_Set_SI-S01", "HFgrid14.csv"))
+hf = os.environ.get("HEATFLOW_GRID", os.path.join(HERE, "..", "..", "data", "heatflow", "2019GC008389-sup-0003-Data_Set_SI-S01", "HFgrid14.csv"))
 G = np.full((360, 720), np.nan); O = np.full((360, 720), np.nan)
 with open(hf) as f:
     r = csv.reader(f, delimiter=";"); next(r)

@@ -10,10 +10,10 @@ import os, csv, itertools
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..")))
+ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..", "..")))
 bnds = np.loadtxt(ROOT + "/Noah's Pangea v1/data/reference/crust1/crust1.bnds")
 rho = np.loadtxt(ROOT + "/Noah's Pangea v1/data/reference/crust1/crust1.rho")
-hf = os.environ.get("HEATFLOW_GRID", os.path.join(HERE, "..", "data", "heatflow", "2019GC008389-sup-0003-Data_Set_SI-S01", "HFgrid14.csv"))
+hf = os.environ.get("HEATFLOW_GRID", os.path.join(HERE, "..", "..", "data", "heatflow", "2019GC008389-sup-0003-Data_Set_SI-S01", "HFgrid14.csv"))
 lat = 89.5 - np.arange(180)
 LAT = np.repeat(lat, 360)
 w = np.cos(np.radians(LAT))

@@ -1,20 +1,73 @@
 {
- "note": "What each mode needs, what can be shown, and the gap. Verdicts follow Section 28. {names} are filled by ledger.py.",
+ "note": "What mode G needs, what can be shown, and the gap. {names} are filled by ledger.py. Rows for modes S and X (Dead Ends DE-17, DE-18) are in dead_ends/ledger_modes_s_x.json.",
  "modes": [
-  {"mode": "G", "item": "Layer", "problem": "O15", "verdict": "Unresolved", "need": "Mafic lower crust converting {L05} km (0.5 km drop) or {L08} km (0.8 km)", "supply": "Lower crust median 11.2 km (continental), 12.5 km (craton)", "gap": "Thickness is enough only if the mafic fraction is about half or more; fraction not shown; undisturbed Kaapvaal lower crust is felsic to intermediate", "lever": "Mafic fraction of craton lower crust", "source": "4.3, 19, 34.9, 48"},
-  {"mode": "G", "item": "Temperature and energy", "problem": "O20", "verdict": "Unresolved", "need": "A temperature the reaction runs at (not sourced as a curve; 600-900 C quoted)", "supply": "Own collapse: at most {dT} K over the whole converting layer, {dT10} K in a tenth of it, but then only that tenth is warmed", "gap": "Starting temperature unknown (P10); shear zones add no useful warming (44)", "lever": "A starting temperature at which fluid alone runs the reaction", "source": "4.7, 36.4, 39, 44"},
-  {"mode": "G", "item": "Fluid", "problem": "O17", "verdict": "Unresolved", "need": "Fluid at 35-42 km to start dry granulite reacting", "supply": "Holsnoy analog for conversion once fluid arrives; no source or path", "gap": "No shown source for 3e6-3e7 km3 (a sealed pre-Flood store is not adopted, DE-16); needs open hairline cracks through the layer; last-metre flow plausible", "lever": "A source and a crack network", "source": "17.3, 17.7, 44, 45, DE-16"},
-  {"mode": "G", "item": "Trigger and cascade", "problem": "O4", "verdict": "Unresolved", "need": "At least 74% of land ready, and most of it ready and pushed hard if it starts from few blocks (toy model)", "supply": "Lower-crustal earthquakes at 30-40 km in cratonic Africa", "gap": "No link to a reaction; elastic push about 100 MPa (41), ready share unknown, and what push a block needs unknown; heat cannot carry the cascade (conducts {cond} m in 150 days)", "lever": "Ready share, then a nudge applied everywhere", "source": "17, 33, 39, 40, 41"},
-  {"mode": "S", "item": "Layer", "problem": "O19", "verdict": "Unsupported", "need": "Serpentinite 2.0-2.2 km (0.5 km drop) or 3.2-3.5 km (0.8 km) at the crust base", "supply": "None known under cratons", "gap": "The whole layer; no room for its leftover near Kimberley (transition under 0.5 km)", "lever": "Australian and other double Mohos", "source": "4.3, 21.4, 47, 48"},
-  {"mode": "S", "item": "Temperature and energy", "problem": "O20", "verdict": "Unsupported", "need": "Moho below the antigorite limit (500-550 C long runs), then heated across it", "supply": "Own collapse releases about {share}% of the heat dehydration absorbs (200-420 kJ/kg)", "gap": "About two thirds of the heat has no source; cannot self-propagate. A magma sheet of about 0.3 km would supply it but lifts the land by the same 0.3 km, so a 0.5 km net drop needs about 5.8 km of serpentinite (Section 43)", "lever": "Another heat source that adds no rock under the land", "source": "21.2, 42, 43"},
-  {"mode": "S", "item": "Fluid and exit", "problem": "O17", "verdict": "Unresolved", "need": "Water to make the layer and cracks to let it out", "supply": "Province boundaries within 250 km of 89% of land (geometry only)", "gap": "No source, no shown exit", "lever": "A suture map", "source": "22"},
-  {"mode": "S", "item": "Trigger and cascade", "problem": "O4", "verdict": "Unresolved", "need": "As for G", "supply": "As for G", "gap": "As for G", "lever": "As for G", "source": "4.6"},
-  {"mode": "X", "item": "Layer", "problem": "O15", "verdict": "Unresolved", "need": "A very weak layer; about 1e8 km3 moved out from under the land", "supply": "Lower-crustal channel flow on other timescales", "gap": "Viscosity or fracture state not computed", "lever": "Required viscosity", "source": "4.5"},
-  {"mode": "X", "item": "Temperature and energy", "problem": "O20", "verdict": "Unresolved", "need": "Shear heat stays deep (H3)", "supply": "Not estimated", "gap": "Not computed", "lever": "Shear heat estimate", "source": "4.5, 6"}
+  {
+   "mode": "G",
+   "item": "Layer",
+   "problem": "O15",
+   "verdict": "Unresolved",
+   "need": "About 4-11 km of hornblende-bearing mafic lower crust converting (0.5 km drop, 5-30% hornblende)",
+   "supply": "Lower crust median 11.2 km (continental), 12.5 km (craton); average 3.07 g/cm3, lowermost 3.27 g/cm3 today",
+   "gap": "Mafic share and hornblende share not known region by region; the low-gain cases need nearly the whole lower crust",
+   "lever": "Net density gain of a measured rock pair",
+   "source": "4.2, 19, 49"
+  },
+  {
+   "mode": "G",
+   "item": "Temperature",
+   "problem": "O20",
+   "verdict": "Unresolved",
+   "need": "About 800 C (750-850 C) at the crust base; lower with no lab support",
+   "supply": "Own collapse heat {dT} K at 10% denser, enough to pay for melting at 5-15% hornblende or so",
+   "gap": "Cold cratons fail it: below 400 C (Siberia), 500-600 C (Tanzania), and rock at that depth cannot have cooled since the Flood",
+   "lever": "Moho temperatures outside cratons; a lower-temperature reaction",
+   "source": "24.6, 39, 49"
+  },
+  {
+   "mode": "G",
+   "item": "Fluid",
+   "problem": "O17",
+   "verdict": "Unresolved",
+   "need": "About 0.1 wt% water within a grain or so of all the rock",
+   "supply": "5% hornblende holds it; Jijal front and 1.0 GPa lab runs convert with only the rock's own water",
+   "gap": "Hornblende content of the lower crust before the Flood not shown",
+   "lever": "Hornblende in lower-crust xenoliths",
+   "source": "45, 49"
+  },
+  {
+   "mode": "G",
+   "item": "Trigger and cascade",
+   "problem": "O4",
+   "verdict": "Unresolved",
+   "need": "68-87% of land ready; block strengths spread over less than about 100-200 MPa",
+   "supply": "Push about 100 MPa; crustal stress drops 0.3-50 MPa",
+   "gap": "Lofoten lower-crust faults give local stress drops above 1 GPa, which would stop the chain; ready share unknown",
+   "lever": "Stress drop of large lower-crustal earthquakes",
+   "source": "40, 41, 49"
+  }
  ],
  "shared": [
-  {"mode": "all", "item": "Net water", "problem": "O9", "verdict": "Unsupported", "need": "Water not under the ocean floor, to shrink the drop", "supply": "About 3e7 km3 net", "gap": "74-83% of land still lowered, up to 0.5 km", "lever": "A source whose space is not ocean basin", "source": "35"},
-  {"mode": "all", "item": "Margins", "problem": "O16", "verdict": "Unresolved", "need": "Cover the warm margins (18% of Pangea)", "supply": "G may act in hot crust; stretching covers them but costs the interior 60-147 m (DE-2)", "gap": "Margin lower crust thinner; untested", "lever": "Margin lower-crust thickness", "source": "16.3, 34.1"},
-  {"mode": "S", "item": "Vent heat", "problem": "O21", "verdict": "Unresolved", "need": "Vented Moho water within budget B", "supply": "Cap of 6-9e7 km3", "gap": "Uncapped water carries 1.6-2.6 B per 1.3e8 km3; storage of the rest unchecked", "lever": "A cooler source or more collapse", "source": "26, 27"}
+  {
+   "mode": "all",
+   "item": "Net water",
+   "problem": "O9",
+   "verdict": "Unsupported",
+   "need": "Water not under the ocean floor, to shrink the drop",
+   "supply": "About 3e7 km3 net",
+   "gap": "Up to 0.5 km of drop still needed at the highest ground",
+   "lever": "None pressing: mode G can supply the drop",
+   "source": "35"
+  },
+  {
+   "mode": "all",
+   "item": "Land that does not convert",
+   "problem": "O16",
+   "verdict": "Unresolved",
+   "need": "Unconverted land (margins 18%, cold cratons up to 19% of Pangea) must have stood below about 80-110 m at best, 35-66 m if high ground sinks by isostasy",
+   "supply": "13-32% of land lies that low in the height distributions tried",
+   "gap": "Margins and all cratons together (about 37%) exceed it",
+   "lever": "Which cratons are truly too cold",
+   "source": "35, 49.4, 49.6"
+  }
  ]
 }

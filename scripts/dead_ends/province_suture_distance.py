@@ -12,7 +12,7 @@ from shapely import STRtree
 from scipy.spatial import cKDTree
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..")))
+ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..", "..")))
 R = 6371.0
 import sys
 STRICT = len(sys.argv) > 1 and sys.argv[1] == 'strict'  # only boundaries between provinces of different type

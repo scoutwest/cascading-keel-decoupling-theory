@@ -1,11 +1,36 @@
 # Scripts
 
-Scripts that produce the images and the numbers quoted in `Cascading Keel Decoupling Theory (CKDT).md`. They are the working scripts from draft 6, not the Phase C rebuild; Phase C will replace them with a single tested package (see Section 11 of the model).
+Scripts that produce the images and the numbers quoted in `Cascading Keel Decoupling Theory (CKDT).md`. Shared, tested code is in `ckdt/`.
 
 | Script | Produces | Inputs |
 |--------|----------|--------|
+| `simplest_model.py` | **The Section 49 numbers, the current model:** water in hornblende, net density gain, heat, land that needs no drop, scour, cascade, self-levelling | none |
 | `section_arithmetic.py` | The tables in Sections 14-18 (McKenzie subsidence, water sea-level equivalents, layer thickness, the Section 16 budgets, the Arrhenius scaling, pressure at depth) | none |
 | `craton_moho_stats.py` | The Section 19 statistics (craton Moho depth and pressure, lower-crust thickness) | CRUST1.0 and the Hasterok craton polygons |
+| `flood_fraction_needed.py` | The Section 34.3 share of Pangea that must be lowered, by released water | none |
+| `water_net_effect.py` | The Section 35 net sea-level effect of the shallow water reservoirs and the flood geometry with net water | none |
+| `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
+| `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |
+
+## Requirements ledger and shared code (Section 39)
+
+| File | What it is |
+|------|------------|
+| `ledger.json` | Each mode's needs, supply, gap and lever, by open problem |
+| `ledger.py` | Prints the ledger and the mode G heat tables (`python ledger.py [G\|O-number]`); no inputs needed |
+| `cascade.py` | The Section 40 toy cascade sweeps (O4); the model is in `ckdt/cascade.py`; needs `numpy` |
+| `ckdt/stress.py` | The Section 41 stress passed to a neighbouring block (O4) |
+| `ckdt/heat.py` | Mode G's own heat (Section 39) |
+| `ckdt/selfwater.py`, `ckdt/flood.py` | Water held in the rock, and flood geometry (Section 49) |
+| `ckdt/` | Shared constants and calculations |
+| `tests/` | `python -m unittest discover -s tests -t .` from `scripts/` |
+
+## Dead-end scripts (`dead_ends/`)
+
+These serve ideas in `CKDT Dead Ends.md`. They still run, so a result can be reproduced or an idea revived. `dead_ends/ledger_modes_s_x.json` is the ledger as it stood with modes S and X; `ckdt/mode_s.py` holds the shared mode S code.
+
+| Script | Produces | Inputs |
+|--------|----------|--------|
 | `serpentinite_volume.py` | The Section 21 volume arithmetic for serpentinite breakdown | none |
 | `gas_volume.py` | The Section 21.3 upper bound on hydrogen volume in serpentinite | none |
 | `craton_geotherm.py` | The Section 24 Moho temperature sweep (conductive geotherm; heat production and conductivity assumed) | none |
@@ -15,42 +40,14 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `craton_heatflow_points.py` | The Section 30 comparison of NGHF point heat flow, the grid and the xenolith sites, and the Moho temperature spread | Hasterok craton polygons; `data/heatflow/NGHF.csv` and `HFgrid14.csv` |
 | `craton_table.py` | The Section 31 per-craton Moho temperature table and window classes | Hasterok craton polygons, CRUST1.0, `data/heatflow/` |
 | `coverage_modes.py` | The Section 34 coverage of the serpentinite-window and garnet-granulite modes over continental crust (set `HEAT_PRODUCTION=0.8,0.9,1.0` for the second run) | CRUST1.0 and `data/heatflow/` |
-| `flood_fraction_needed.py` | The Section 34.3 share of Pangea that must be lowered, by released water | none |
-| `water_net_effect.py` | The Section 35 net sea-level effect of the shallow water reservoirs and the flood geometry with net water | none |
 | `vent_water_heat.py` | The Section 26 heat carried by vented water against the heat budget | none |
 | `free_water_layer.py` | The Section 27.1 free-water-layer checks (buoyant crack height, ascent time, density-inversion time) | none |
 | `vent_steam.py` | The Section 27.2-27.3 steam-state and heat calculation (IAPWS-95) | needs `iapws` (`pip install iapws`) |
 | `province_suture_distance.py` | The Section 22 distances from continental crust to province boundaries (`python province_suture_distance.py strict` for different-type boundaries only) | Hasterok provinces (`global_gprv.shp`); needs `scipy` too |
-| `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
 | `draw_02_craton_vs_margin.py` | `images/02_craton_vs_margin` | none |
-| `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |
 | `draw_04_craton_moho_pressure.py` | `images/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
 
-## Requirements ledger and shared code (Section 39)
-
-| File | What it is |
-|------|------------|
-| `ledger.json` | Each mode's needs, supply, gap and lever, by open problem |
-| `ledger.py` | Prints the ledger and the mode G heat tables (`python ledger.py [G\|S\|X\|O-number]`); no inputs needed |
-| `cascade.py` | The Section 40 toy cascade sweeps (O4); the model is in `ckdt/cascade.py`; needs `numpy` |
-| `ckdt/stress.py` | The Section 41 stress passed to a neighbouring block (O4) |
-| `ckdt/heat.py` | Mode G's own heat (Section 39), mode S's collapse against its dehydration heat (Section 42), and the magma sheet that would make up the difference (Section 43) |
-| `ckdt/` | Shared constants and calculations (start of the Phase C rebuild) |
-| `tests/` | `python -m unittest discover -s tests -t .` from `scripts/` |
-
-## Dead-end scripts
-
-These scripts serve material moved to Section 38 (Dead Ends) of the model. They are kept so the results can be reproduced or resurrected, and are not part of the Phase C rebuild unless their Dead End is brought back.
-
-| Script | Dead End | Why |
-|--------|----------|-----|
-| `craton_geotherm.py`, `craton_geotherm_measured.py` | DE-6 | Steady-state geotherm (P1) |
-| `craton_selection.py`, `craton_heatflow.py`, `craton_heatflow_points.py`, `craton_table.py` | DE-6, DE-7 | Moho temperature from surface heat flow through a steady geotherm |
-| `coverage_modes.py` | DE-6 (coverage shares) | Its lower-crust density check (Section 36.3) is still live |
-| `gas_volume.py` | DE-9 | Hydrogen adds at most about 2% |
-| `free_water_layer.py` | DE-10 | Free-water storage not supported |
-| `province_suture_distance.py` | DE-11 | The distance test cannot discriminate |
-| `section_arithmetic.py` (Arrhenius part only) | DE-4 | Borrowed activation energies |
+**Dead End for each:** geotherm, heat-flow, craton table and selection scripts: DE-6, DE-7. `coverage_modes.py`: DE-6. `gas_volume.py`: DE-9. `free_water_layer.py`: DE-10. `province_suture_distance.py`: DE-11. `serpentinite_volume.py`, `vent_water_heat.py`, `vent_steam.py`: DE-17. `draw_02`, `draw_04`: DE-5 (images in `images/dead_ends/`). In `section_arithmetic.py`, the Arrhenius part is DE-4.
 
 ## Running
 

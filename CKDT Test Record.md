@@ -1,0 +1,1029 @@
+# CKDT Test Record
+
+The dated record behind `Cascading Keel Decoupling Theory (CKDT).md`. That file is the model; this one shows how it got there. Section numbers are the originals. Sections on dropped ideas are in `CKDT Dead Ends.md`.
+
+**Read these as history.** Modes: G = densification (now the only mode), S = serpentinite (DE-17), X = scour (DE-18), F = fracture trigger. Section 49 in the main file is the latest test and overrides older statements where they differ. In Sections 14-36, references to Sections 4.3-4.8 and 5.1 mean older front matter kept in the Dead Ends file (4.3-4.4 and 4.7: DE-1; 4.5: DE-2; 4.8: DE-15; 5.1: DE-13).
+
+---
+
+## 8. Conflicts between v1 and v2 (to be resolved in Phase D)
+
+| # | Topic | v1 | v2 | Used in CKDT |
+|---|-------|----|----|--------------------|
+| C1 | Subsidence needed | 3,000-9,000 m | about 910 m (geometry) | v2, now about 0.5-0.8 km with net water (Section 4.2) |
+| C5 | Flood timeline | "Year 692" and Day 0-150 mixed | 150 days prevailing, 371-day total | v2 |
+| C7 | Pangea geometry | GPlates Merdith 2021 anchors at 250 Ma | own fit, 9 blocks, 0.3% overlap, no ages | v2 (v1 anchors rely on a deep-time model, breaks P1) |
+| C8 | Radiometric dates | used to test the plume redirect | rejects deep-time ages as inputs | v2 rule |
+| C9 | Data provenance | mixed local and fetched files | clean-room, traceable to source IDs | v2 |
+| C10 | Province count | 914 provinces, 647 continental | 914 polygons, 893 distinct names (prompt said 899) | 914/893 |
+| C11 | DTAT status | integrated into animation | candidate theory | DTAT is a separate theory with its own document |
+Rows C2-C4 and C13 (drip and peeling) are in DE-1; C6 (block speeds) and C12 (uplift curve) are DTAT's (DE-14).
+
+---
+
+## 10. Obstacle log (merged highlights)
+
+| # | Obstacle | Status |
+|---|----------|--------|
+| 1 | v1 thermal-buoyancy flood mechanism is 150-500× too small (about 19 m by Year 4,600) | Replaced, later struck (DE-1) |
+| 2 | v1 keel-delamination table ignored thermal density; sign contradiction found | Drip struck under P9 (DE-1) |
+| 3 | v2 first hand estimate of failure time used 5 MPa instead of 50 MPa | Fixed by script integrals |
+| 4 | v1 uses GPlates 250 Ma anchors (deep-time model) | Conflicts with P1; v2 Pangea fit used |
+| 5 | v2's 150-day breakup fails basal-drag physics | DTAT's (DE-14) |
+| 6 | No global suture dataset exists; five named sutures and proxies only | Open |
+| 7 | Province count mismatch (899 vs 914/893) | Unresolved |
+| 8 | Shapefile `area` field wrong for four provinces | Geometry areas used |
+| 9 | Hirth and Kohlstedt table garbled on extraction | Drip only (DE-1) |
+| 11 | The keel drip and Moho peeling conflict with today's deep keels (P9) | Both struck (DE-1) |
+| 12 | My first hydrogen estimate was 2-20 times too high | Corrected; hydrogen is DE-9 |
+| 13 | Hacker 2011 and Matsuishi 2003 could not be read | Both no longer needed (DE-5, DE-9) |
+| 14 | A search summary gave Archean-time Moho temperatures | Not used (P1) |
+| 15 | Section 26 first used the shallow-reservoir total as the Moho water volume | Clarified in Section 26.1a |
+| 16 | The steady-state geotherm maps (Sections 24-25, 29-31, 34) contradict P1 and H3 (Section 36.2) | Removed (DE-6); thermal state set by option D constrained by A |
+| 17 | Section 15 used reaction durations of 20 thousand to 4 million years, partly from age-based methods | Removed (DE-3, P1) |
+| 18 | The eclogite pressure boundary was treated as a pass/fail gate although the model needs only garnet granulite | Retired (DE-5) |
+| 19 | Today's xenolith Moho temperatures were read as pre-Flood temperatures | Corrected (DE-7, P10) |
+
+---
+
+## 14. Phase A results: re-verification of scientific attributes (2026-11-24)
+
+**Reading Sections 14-36.** These sections are the dated record. Their references to Sections 4.3-4.8 and 5.1 point to an older front matter, now kept in Section 38: old 4.3-4.4 and 4.7 are DE-1, old 4.5 is DE-2, old 4.8 is DE-15, old 5.1 is DE-13. Where a later review changed a verdict, the change is marked in place.
+
+**Method.** Each input was checked by web search against the primary paper or a reputable summary, and by recomputing where the check is arithmetic. Search snippets are not full papers, so "Verified" means the figure was confirmed in the abstract or summary seen, not that the full paper was read. Codes: **V** verified; **C** verified with a caveat; **X** corrected; **U** still unverified; **F** free parameter or assumption.
+
+**Note.** Rows 11-18 (keel base temperature, thermal expansion, keel temperature deficit, keel chemistry, creep law, water conversion and natural keel water) were checked for the drip, which is now struck. They stay here as a verification record.
+
+### 14.1 Attribute table
+| # | Attribute | Model value | Code | Finding |
+|---|-----------|-------------|------|---------|
+| 1 | Ocean volume | 1.335×10⁹ km³ | V | NOAA/Eakins & Sharman 2010: 1.335×10⁹ km³; Charette & Smith 2010: 1.332×10⁹ (0.2% lower). Mean depth 3,688 m matches the 3.68 km basin case. |
+| 2 | Ocean heat capacity | 5.59×10²⁴ J/K | V | Recomputed (ρ 1030, c_p 3990): 5.49×10²⁴ J/K, 2% lower. B recomputes to 1.37×10²⁶ J vs 1.40×10²⁶ J. |
+| 3 | Ocean temperature cap | 40 °C bulk, 15 °C start | F | Assumption. Sensitivity: 30/40/50 °C gives B = 8.4×10²⁵ / 1.4×10²⁶ / 2.0×10²⁶ J. |
+| 4 | Heat per m² of new oceanic lithosphere | 3.9×10¹⁴ J/m² | C | Furlong & Chapman 2013 exists (Earth total about 47 TW) but the figure was not seen. Independent check: plate model, ρ 3300, c_p 1200, 1,300 K, 100 km, heat released = ρc_pΔT·L/2 = 2.6×10¹⁴ J/m² (sensible heat only), so 3.9×10¹⁴ is within 1.5× once crust and latent heat are added. 3.9×10¹⁴ × 3.6×10¹¹ m² = 1.40×10²⁶ J, so H1 is self-consistent. |
+| 5 | Continental groundwater to 2 km | 2.3×10⁷ km³ | V | Gleeson et al.: 22.6×10⁶ km³. |
+| 6 | Sediment pore water; serpentinite | 6×10⁷; 5×10⁷ km³ | F | Still my parametric guesses, not sourced. |
+| 7 | Transition-zone water | 1.5 wt% (one inclusion); capacity 2.5 wt% | C | Pearson et al. 2014: inclusion about 1.5 wt%; paper concludes the zone is hydrous to about 1 wt% at least locally; capacity up to about 2.5 wt%. One 30-40 µm sample; global hydration is disputed. |
+| 8 | Zealandia | 4.9×10⁶ km², 94% submerged | V | Mortimer et al. 2017 (GSA Today 27:27-35); modal elevation about −1,100 m. The paper explains the submergence with deep-time thinning; only the area and elevation data are used here. |
+| 9 | Province count | 914 polygons, 893 names | U | The search did not reach the 899 figure. Dataset counts stand; the mismatch with the prompt stays open. |
+| 10 | Craton keel thickness | 150-250 km | V | A 2025 surface-wave study gives a mean craton lithosphere base of 228 km. |
+| 11 | Keel base temperature | 1,500-1,650 K used | C | Same study uses 1,290 °C = **1,563 K** as the base. The 1,650 K case is about 90 K hotter than the keel base; the 1,500 K case is inside the range. |
+| 12 | Thermal expansion α | 3.2×10⁻⁵ /K | C | Forsterite α rises from 2.8 to 4.5×10⁻⁵ over 400-2,160 K (Bouhifd et al. 1996). 3.2×10⁻⁵ is inside the range. |
+| 13 | Mean keel temperature deficit | 718 K | U | A linear-geotherm check gives about 675 K, same order. Not sourced. |
+| 14 | Chemical lightness of keel | scanned 0.5-2.5% | V | Kaban et al. 2003: average 1.1-1.5%, maximum 1.7-2.5% (Archean cores). Isopycnic hypothesis (Jordan 1988) says thermal and chemical cancel and is still debated; Debayle & Ricard (2025) argue a compositional density decrease is required. |
+| 15 | Wet dislocation creep law | A = 90, n = 3.5, r = 1.2, E = 480 kJ/mol, V = 11 cm³/mol (constant C_OH) | V | Hirth & Kohlstedt 2003 table and footnote. Recomputed this phase: 2.475×10⁻¹² /s vs the paper's 2.5×10⁻¹². |
+| 16 | Dry dislocation activation volume | 15 cm³/mol (v2 assumed) | U | The table text extracts garbled; not resolved. |
+| 17 | "Wet" = 1,000 H/10⁶ Si | about 60 ppm wt H₂O | C | Standard conversion (about 16 H/10⁶ Si per ppm wt, from memory) agrees with v2's 60 ppm. |
+| 18 | Natural keel water | not in v2 | V | Kaapvaal base olivine <10 ppm at >6 GPa; Siberian (Udachnaya) 6-323 ppm; diamond-hosted olivine <20 ppm. Metasomatism controls water, and xenoliths may be biased to wetter rock. |
+| 19 | Earthquake stress drop | median 4 MPa, 0.3-50 MPa | V | Allmann & Shearer 2009 (about 2,000 events, Mb ≥ 5.5). Values depend on the source model; strike-slip and intraplate events are higher. They describe crustal faults. |
+| 20 | McKenzie initial subsidence | 755/1,511/2,266 m | **X** | v2's code applied (1 − αT_m) twice. Corrected: 722 / 1,445 / 2,167 m for β = 1.2 / 1.5 / 2 (35 km crust, 125 km lithosphere, ρ_m 3330, α 3.28×10⁻⁵, T_m 1333 °C). The formula is the textbook form; the original paper's PDF was unreadable in search, so a direct check against it is still pending. |
+| 21 | Present mean plate speed | 5 cm/yr | **X** | NNR-MORVEL56 map captions: mean 3.7 cm/yr, maximum 19.5 (secondary source). The 150-day speed (0.30 m/s) does not depend on it; "× present rate" multiples rise by 1.35×. |
+| 22 | Ridge push; slab pull | 2.5×10¹²; 3.3×10¹³ N/m | C / U | Ridge push about 2×10¹² N/m (up to 6×10¹² over a hotspot) in lecture notes: same order. Slab pull: sources span orders of magnitude; 3.3×10¹³ not confirmed. |
+| 23 | Mantle solidus | not sourced | U | Search returned no values (Hirschmann 2000, Katz et al. 2003 hold them). Needed for the H10 melting statement. |
+| 24 | Pangea mean elevation; peak | 200 m; 610 m | F | Premise P5. Sensitivity: 100-300 m gives 839-980 m of subsidence. |
+| 25 | Cubit length | 0.457 m (15 cubits = 6.86 m) | F | Assumption, not checked. A different cubit changes the flood depth by only a few metres. |
+| 26 | Water per 10⁸ km³ released | saves about 330 m of subsidence | V | Recomputed: 10⁸ km³ over Earth = 196 m of sea level; ÷ (1 − 0.413) = 334 m. |
+
+### 14.2 What Phase A changes
+1. **Stretching numbers corrected** by −4.6% (row 20). Conclusions unchanged: β of about 1.5-1.6 explains the transitional crust.
+2. **Plate-speed multiples corrected** (row 21): 23,800× for a 4,370-year drift. This makes O2 slightly worse.
+3. *(Items on the keel sign and the fast wet-failure case served the struck drip; moved to DE-1.)*
+4. **Still unverified, passed to later phases:** slab pull, solidus, dry activation volume, mean keel temperature deficit, sediment and serpentinite reservoirs, the 40 °C cap, cubit, McKenzie against the original paper, the province count.
+5. **Deep-time wording to avoid.** Several sources explain their data with deep-time ages (Zealandia thinning, keels "foundering at about 1 km per Gyr"). Only the measured quantities are used; the ages are not.
+
+### 14.3 Sources (Phase A)
+NOAA/Eakins & Sharman 2010 and Charette & Smith 2010 (ocean volume); Gleeson et al. 2016, *Nature Geoscience* 9; Pearson et al. 2014, *Nature* 507; Mortimer et al. 2017, *GSA Today* 27(3); Kaban et al. 2003, *EPSL*; Hirth & Kohlstedt 2003 (local copy in v2 `data/rheology/`); Allmann & Shearer 2009, *JGR*; Bouhifd et al. 1996, *GRL*; McKenzie 1978, *EPSL* 40; Furlong & Chapman 2013, *Annu. Rev. Earth Planet. Sci.* 41; NNR-MORVEL56 map captions (UT Austin); Sydney University lecture notes on plate forces; xenolith-water abstracts (NASA NTRS 20160006653 and Udachnaya FTIR study); 2025 craton LAB study (surface waves).
+
+---
+
+## 15. Phase B step 1: test of the crust-base collapse (2026-11-24)
+
+**Question.** Can a layer at the crust base collapse enough to give 0.48-0.91 km of subsidence, without touching the keel (P9)? **Method.** Web search of abstracts and summaries (not full papers), plus arithmetic I did myself. Codes as in Section 14.
+
+### 15.1 Findings
+| # | Requirement | Finding | Code |
+|---|-------------|---------|------|
+| 1 | Density change from gabbro to eclogite | Eclogite 3.4-3.5 g/cm³ (up to 3.45-3.75 in one review); granulite stage 3.2-3.3. The jump is about 10% (one summary), about 15% (a conference abstract) and up to about 20% where calcic plagioclase breaks down. I did not find a source for a 2.9-3.0 g/cm³ starting density. | C |
+| 2 | Is a metastable mafic layer possible at Moho depth? | Cratonic lower crust at about 500-600 °C and 1.3-1.6 GPa is expected to be in the eclogite field. At 1 GPa (35-40 km) on a cratonic geotherm, granulite has been described persisting metastably inside the eclogite field. Eclogite facies is also quoted at 1.8-2.2 GPa (60-70 km). Granulite and eclogite coexist over 35-75 km in Australian xenoliths. So the transition is set by temperature, composition and kinetics, not one boundary. | C |
+| 3 | Is there a mafic layer thick enough? | Rudnick & Gao: lower crust 17 km thick and 80% mafic. Huang et al. 2013: about 10 km of mafic lower crust. Hacker et al. 2015: the lower crust need not be mafic at all. The field is divided. | C |
+| 4 | Reaction speed | Dry granulites stay metastable until fluid arrives. Eclogitization is fluid-limited and mostly occurs along shear zones. No direct lab rate was found. *(Indirect durations, partly from age-based methods, moved to DE-3.)* | U |
+| 5 | Stability of the product | Eclogite is denser than mantle peridotite (3.45-3.75 vs 3.3-3.47 g/cm³), so it can founder, but Jull & Kelemen (2001) find this needs more than about 700 °C (more than about 500 °C with strain). Cold cratons stay stable. | C |
+| 6 | What it would look like today | Fennoscandian Shield: a thinned high-velocity lowermost crust (Vp 7.3-7.4 km/s) over more than 350 km, which the authors link to 50-70% eclogitization, and a 6-8 km body with Vp 8.5-8.6 km/s below it. The same authors say eclogitization can create a seismic Moho that does not coincide with the petrological crust-mantle boundary. Seen in one craton only, interpreted in the authors' own timeline. | C |
+
+### 15.2 Arithmetic (mine)
+Subsidence equals the thickness the layer loses (mass is conserved and the keel does not move). A phase change that raises density by fraction d shrinks the layer by d/(1+d).
+| Density increase | Thickness loss | Layer needed for 0.91 km | Layer needed for 0.48 km (with shallow water) |
+|------------------|----------------|--------------------------|-----------------------------------------------|
+| 10% | 9.1% | 10.0 km (6.2 mi) | 5.3 km (3.3 mi) |
+| 15% | 13.0% | 7.0 km (4.3 mi) | 3.7 km (2.3 mi) |
+| 20% | 16.7% | 5.5 km (3.4 mi) | 2.9 km (1.8 mi) |
+
+- **Correction to Section 4.8 and the image.** A 27% collapse of a 3.3 km layer is more than a phase change can give. The layer must have been about 3-10 km thick before and about 2.5-9 km thick after. A thickness after collapse of 5-9 km is in the range of the 6-8 km high-velocity bodies reported in the Fennoscandian Shield, but it is thicker than the 0.1-few km Moho transition zone, so "the layer we see today" would be the eclogitized layer, not the thin Moho transition.
+- **Speed gap:** removed (DE-3, P1); Section 17.8 has the only measured analog.
+- **Heat:** sinking the crust 0.91 km releases about 1.5×10²⁶ J over all continental crust (1.1 B), 3.6×10²⁵ J over cratons alone (0.25 B), at about 35 km depth, where conduction takes about 40 million years. It passes H3.
+- **Where the layer is eclogite-stable** *(eclogite gate, retired: DE-5)***:** 35-40 km is 1.0-1.2 GPa. Only a cold lower crust (cratons) reaches the eclogite field there. So the idea would work mainly under cratons, which is where stretching does not act and where P9 forbids removing keel. Warm lower crust (stretched or young regions) would stay granulite. This is my inference and is unchecked.
+
+### 15.3 Verdict
+**Not ruled out, not shown.** It satisfies P9, it targets the keel-bearing interiors that stretching cannot reach, it passes H3, and a similar structure (a partly eclogitized layer 6-8 km thick) has been reported in one craton. It is weakest on three points:
+1. **Speed:** unmeasured (the 4.7-7 orders figure is DE-3). Fluid supply is the controlling factor, and the model's released shallow water is a possible but unexamined source. Revised in Section 17: the best-case literature (weeks) fits the window.
+2. **Thickness:** it needs a 3-10 km mafic layer at the crust base before the Flood, and whether the lower crust is mafic at all is disputed.
+3. **Coverage:** it probably works only where the lower crust is cold. *(This rested on the eclogite gate; see K16.)*
+
+### 15.5 Sources (Phase B step 1)
+Ahrens & Schubert (gabbro-eclogite reaction rate and geophysical significance); JpGU 2006 and EGU 2013 abstracts on eclogitization density; Hacker et al. 2011, 2015; Rudnick & Gao 2003; Huang et al. 2013; Jull & Kelemen 2001, *JGR* 106; Buntin, Artemieva, Thybo et al. 2021, *Nature Communications*; Erambert & Austrheim 1993; Bjørnerud et al. 2002; Kaatz et al. 2021, 2022; Zertani et al. 2019; Athabasca granulite and Fiordland studies; Australian lower-crust xenolith study. Figures are from search summaries, not full-paper reads.
+
+---
+
+## 16. Phase B step 2: how much do stretching and shallow water cover? (2026-11-24)
+
+**Note.** The result below led to stretching being withdrawn as a flood source (DE-2; cases C and D). The water rows use gross water; Section 35 replaces them with net water (DE-13).
+
+**Question.** With stretching of the margins and shallow released water, how much subsidence is still missing in the continental interior, where P9 forbids removing keel? **Method.** Arithmetic only, using the water-budget geometry of Section 4.2 (water volume conserved, ocean floor fixed). No new literature.
+
+### 16.1 Setup
+- Pangea is 2.105×10⁸ km² (fraction f = 0.4127 of Earth's 5.10×10⁸ km²). The transitional (margin) share is w = 0.181 (3.8×10⁷ km²); the rest (82%) is interior.
+- Mean pre-Flood land 200 m; highest peak 610 m; flood depth over the peak 6.86 m (15 cubits at 0.457 m, assumed).
+- When all land is submerged, the final sea level (relative to the old one) is h = V_r/A_Earth + f × (mean land height after subsidence). Water released V_r raises it by 196 m per 10⁸ km³.
+- Stretching: β = 1.5 lowers the margins by 1.445 km (Section 4.5, corrected).
+- Two bounds for the interior: **uniform** (all interior drops by D) and **peaks only** (only the highest ground drops, so the mean barely moves). The truth lies between, and depends on the pre-Flood hypsometry, which is unknown.
+
+### 16.2 Result
+Correction: the first version of this table had "margins stay put" rows that treated the margins (at +200 m mean, peaks to 610 m) as flooded. They are not flooded unless they also drop or sea level reaches their peaks, so those rows were not a valid global flood and have been replaced. The valid cases are below. Numbers are in metres.
+
+| Water released | Sea-level rise from water | A. Collapse only: **all** Pangea drops uniformly (the v2 H6 line) | B. Collapse only: only the **highest ground** drops | C. Margins stretched (β = 1.5), interior drops uniformly | D. Margins stretched, interior highest ground only |
+|---|---|---|---|---|---|
+| none | 0 | 910 | 534 | 970 | 642 |
+| 2.26×10⁷ km³ (groundwater, verified) | 44 | 834 | 490 | 903 | 598 |
+| 1.3×10⁸ km³ (all shallow reservoirs; two of three assumed) | 255 | 476 | 279 | 585 | 387 |
+| 2.3×10⁸ km³ (present-depth requirement, Section 5.1) | 451 | 142 | 83 | 289 | 191 |
+
+Cases A and B are the model as now defined (collapse is the only subsidence). Cases C and D keep the earlier stretching idea for comparison only.
+
+### 16.3 Findings
+1. **Stretching floods the margins but raises what the interior must drop.** In C and D the margins are covered by their own 1.4 km drop, but the water that fills that new space lowers sea level, so the interior needs 60-147 m more when it drops uniformly (970 vs 910 m with no water; 585 vs 476 m with all shallow water) and 108 m more at its highest ground (642 vs 534 m; 387 vs 279 m). Stretching therefore does not help flood the interior. It is withdrawn as a flood source and kept only as a province note (DE-2).
+2. **With collapse as the only subsidence, the budget is A or B.** Everywhere on Pangea, including the margins, must drop 0.48-0.91 km (uniform, with all shallow water to none) or 0.28-0.53 km at the highest ground (peaks only). With only verified groundwater it is 0.84 km uniform or 0.49 km peaks only.
+3. **Released water is the main lever.** Each 10⁸ km³ is 196 m of sea level. The full shallow sum gives 255 m but two of three reservoirs are my assumptions (Section 14, row 6). The 2.3×10⁸ km³ the present-depth ocean requires exceeds the shallow sources (1.3×10⁸ km³).
+4. **What this asks of the collapse (Section 15.2).** Layer thickness before collapse, for a 9-17% thickness loss (10-20% density rise):
+| Drop needed | Layer needed |
+|-------------|--------------|
+| 0.28 km (peaks only, all shallow water) | 1.7-3.1 km |
+| 0.48 km (uniform, all shallow water) | 2.9-5.3 km |
+| 0.84 km (uniform, verified groundwater only) | 5.0-9.2 km |
+| 0.91 km (uniform, no water) | 5.5-10.0 km |
+5. **A coverage problem now appears.** The collapse idea probably acts only where the lower crust is cold (cratons, Section 15.2). The margins (18% of Pangea) are warm and stretched, so the collapse would not cover them, and nothing else in the model does. Either the collapse works there too, or the margins need a different source (stretching was one), or the flood is not global over the margins. This is open (O16).
+
+### 16.4 Limits
+- Pre-Flood hypsometry (the spread of land heights between the 200 m mean and the 610 m peak) is a free parameter. B and D bracket it from below.
+- The water reservoirs are mostly my parametric guesses. Only groundwater is verified.
+- It assumes the ocean floor stays fixed and the shallow-ocean pre-Flood case is excluded (Section 5.1).
+- The margins were assumed to be land with a 200 m mean before the Flood.
+
+### 16.5 Consequence for the model
+The model's burden is water plus collapse subsidence everywhere on Pangea. The more shallow water the model can justify, the smaller the layer the collapse needs. Verifying the sediment and serpentinite water reservoirs (O9) is as important as testing the collapse. Whether the collapse can act under the margins is open (O16).
+
+---
+
+## 17. Phase B step 3: can the collapse reaction be fast enough? (2026-11-24)
+
+**Question.** Section 15 found the gabbro-to-eclogite reaction 4.7-7 orders too slow on indirect numbers. Is there a physical route that closes the gap? **Method.** Web search of abstracts and summaries (not full papers) plus arithmetic. Codes as in Section 14.
+
+### 17.1 Findings
+| # | Finding | Code |
+|---|---------|------|
+| 1 | Ahrens & Schubert (1975): dry solid-state diffusion cannot finish the transformation in "geologically meaningful" time below about 600-800 °C. They propose a water-film mechanism in which the reaction proceeds rapidly if water pressure is at least about 0.5-1 kbar, with ion solubility the rate-limiting step. They say almost no direct rate data existed beyond rough times at two temperatures (Ito & Kennedy 1971). | C |
+| 2 | Natural examples (Bergen Arcs): the transformation stays overstepped until fluid arrives. One study says the reaction was limited by dissolution-precipitation kinetics, not by pressure-temperature. A separate abstract on partially eclogitized slab gabbros (not the Bergen Arcs) gives "a few weeks" (conference abstract) or days to "a few months" (full paper) for fluid flow through a shear zone (see 17.7 and 17.8 for what that does and does not cover). | C |
+| 3 | Lower-crustal earthquakes in dry, strong granulite are described as the first step: faulting and melting produce fine fragments and fluid pathways, and metamorphism and shear zones follow. | C |
+| 4 | A proposed feedback: the volume decrease of the reaction creates porosity that keeps the fluid pathways open until the whole rock is converted. | C |
+| 5 | Laboratory work: deformation speeds the reaction compared with static runs (preliminary); fluid-present runs at 700 °C and 2 GPa reproduce natural textures (durations not seen); an albite-to-jadeite reaction ran quickly at 400-500 °C both with and without water (preliminary). | C |
+| 6 | Heat from the reaction is mentioned as a possible accelerator ("thermal runaway" is cited as one idea, mechanisms unclear). Not quantified. | U |
+| 7 | *(Indirect durations moved to DE-3.)* | n/a |
+
+### 17.2 Arithmetic (mine)
+- 150 days = 1.3×10⁷ s. "Weeks" (2-4 weeks) is 1.2-2.4×10⁶ s, so about 5-10 times faster than the window.
+- The reaction cannot be called too slow, but it has not been shown fast over a whole craton.
+
+### 17.3 What the findings add to the model
+1. **A physical cascade.** Findings 3 and 4 give a loop: a lower-crustal earthquake opens fluid pathways → eclogitization begins → the layer densifies and shrinks (crust drops, and porosity opens) → the stress change loads neighbouring crust → the next earthquake. This is my synthesis from the cited findings, not a result in any one source. It would give the theory's "cascade" a basis, and it addresses the earlier worry (Section 15) that earthquake triggering describes brittle rock. Cold, dry lower crust under cratons is brittle (observed in the Bergen Arcs). It would also supply a candidate trigger for O4.
+2. **Fluid supply is now the controlling unknown (O17).** The reaction needs water in contact with dry granulite at 35-42 km. The shallow water in Section 5.1 is released near the surface, so a source or path to the crust base is not identified. The heat of any deep fluid stays deep (H3), so hot water at that depth is not excluded by the model's own limits. Whether deep mantle water could reach the crust base (Genesis 7:11, "fountains of the great deep") is not examined here. The earlier model (v2) rejected deep water only because it would reach the ocean too hot.
+3. **Coverage is still limited.** The loop works where the lower crust is cold, dry and brittle, so it does not cover the warm margins (O16).
+
+### 17.4 Verdict
+**The speed objection weakens but is not closed.** Best-case literature (about 7-14 days of fluid flow through one shear zone, at 820 °C and 90-110 km, in one study; see 17.8 for its limits) fits the 150-day window. Typical estimates do not. The reaction can be fast where fluid and fracturing are present. Whether that holds across a whole craton depends on fluid supply, which is now the weakest point (O17).
+
+### 17.6 Sources (Phase B step 3)
+Ahrens & Schubert 1975, *Reviews of Geophysics* 13(2); Ito & Kennedy 1971; Austrheim and colleagues on Bergen Arcs earthquakes and pseudotachylyte (2012, 2017, 2018); Malvoisin et al. (EGU 2018) on the porosity feedback; Kaatz et al. 2021; Zertani et al. 2019; a GSA 2020 abstract on shear-zone eclogitization over weeks; Smit & Pogge von Strandmann on fluid-limited overstepping; deformation and fluid-present experiment abstracts. Figures are from search summaries, not full-paper reads.
+
+### 17.7 Addendum: the primary source behind the "weeks" figure (2026-11-24)
+**Source.** Smit, M. A. and Pogge von Strandmann, P., "Rapid reaction-induced breaching of the slab lower crust sparks deep fluid release beneath arcs", GSA Annual Meeting 2020, abstract 109-7 (doi 10.1130/abs/2020AM-357180). The abstract cites a full paper, Smit & Pogge von Strandmann (2020), *Earth and Planetary Science Letters* 534, 116046, which I have not read.
+
+**Exact claim.** "Lithium chronometry indicates that it took only a few weeks for the shear zone network to develop and for the externally derived fluids to traverse this network and drive eclogitization."
+
+**What it covers, and what it does not**
+- It covers the time for a shear-zone network to form and for fluids to cross it and drive the reaction, in gabbros that were **partially** transformed to hydrous ultrahigh-pressure eclogite along shear zones. The degree of conversion is not quantified.
+- It does not give the time to convert a whole 3-10 km layer by 9-17%.
+- The rocks are from a subducting slab, with re-equilibration at about 90 km depth. The CKDT layer is at 35-42 km under a cold craton. The locality is not named in the abstract.
+- The abstract frames its larger conclusion as a hypothesis ("It is possible that...", "Our data suggest that...").
+- The method is named only as "Li chemical and isotope chronometry". The abstract gives no model. Whether it is diffusion-based (a rate, acceptable under P1) or not is not stated; lithium chronometry is usually diffusion-based, but that is my inference.
+
+**Conflicting evidence.** A 2025 study of Holsnøy (Bergen Arcs) garnets reports that diffusion-based estimates for that rock span hundreds of years to millions of years and that the metamorphism lasted longer than 10⁶ years with short, pulsed eclogite episodes. So "a few weeks" describes one stage in particular rocks, not the whole transformation.
+
+**A useful analog for O17.** The same abstract argues that fluids from the slab mantle accumulate beneath the Moho until the lower crust is breached by dynamic fluid vents, after which the delayed transformation starts. That is a fluid-supply-and-breach mechanism at the crust base. Its fluid comes from slab dehydration, which a craton interior does not have, so CKDT would still need its own source.
+
+**Effect on the verdict.** The speed gap is narrower than "4.7 to 7 orders" only for the network-and-fluid-traversal stage. The time to complete the conversion over a craton is still unmeasured. The "weeks" figure is a supporting data point, not a measurement of the collapse.
+
+### 17.8 Addendum 2: the full paper (2026-11-24)
+**Source read.** Smit & Pogge von Strandmann, "Deep fluid release in warm subduction zones from a breached slab seal" (accepted manuscript of *EPSL* 534, 116046, 2020; the open-access PDF's metadata carries a different title but its text matches). I read the abstract, Section 5.2 (duration) and the methods; the figures and the full discussion I did not study.
+
+**What the study is.** Eclogitized gabbros from the Western Gneiss Complex, Norway (the Seiholmen occurrence), exhumed from a Caledonian ultrahigh-pressure setting. Peak conditions about 820 °C and 3.0-3.6 GPa (90-110 km depth). These are subducted slab rocks, not Bergen Arcs rocks and not craton lower crust.
+
+**The timescale, as the paper gives it**
+| Statement | Where |
+|-----------|-------|
+| Duration of diffusive Li exchange (the time dynamic fluid-filled porosity existed across the shear zone): 7.1 (+4.3/-3.9) days from the ⁷Li profile and 13.6 (+6.0/-5.4) days from the Li concentration profile | Section 5.2 |
+| "Shearing, and by extension the associated reactions, occurred on very short timescales of days, perhaps months" | Section 5.2 |
+| "Breached and permeated within a few months" | Abstract |
+| The GSA conference abstract's "a few weeks" is a shorter wording of the same result; the paper itself says days to months | 17.7 vs the paper |
+
+**Method (P1 check).** Fick's-law diffusion modelling of a lithium profile: diffusion length scale 0.11-0.13 m, Li diffusivity in the fluid 1.98×10⁻⁸ m²/s (extrapolated from lab data to 820 °C and 3.0-3.6 GPa), rock-fluid partition coefficient 1.19 (from experiments), porosity 3×10⁻³. It is a rate calculation from laboratory diffusion data, not a radiometric age, so it is acceptable under P1. The authors say their estimate may be a maximum (shear heating and later solid-state diffusion would overestimate it), may miss delays in Li supply, and that true uncertainty may be larger than quoted.
+
+**What it supports, and what it does not**
+- It supports a rapid breach: dry, rigid gabbro stayed metastable, then a permeable shear-zone network developed and sustained fluid flow for days to months. That matches the idea of a metastable layer followed by a rapid, pulsed transformation.
+- It measures how long fluid flowed through a **decimetre-scale** shear zone, not the time to convert a layer kilometres across. The authors note the reaction front outran the lithium diffusion, so the reaction itself was at least that fast in that rock.
+- It was at **820 °C**. A cold craton Moho is about 500-600 °C (Section 15.1), 220-320 °C cooler. Reactions slow strongly with falling temperature, so these rates do not transfer directly. The slowing has not been estimated.
+- The fluid came from the deserpentinizing slab mantle, trapped at very high pore pressure beneath the slab Moho until the lower crust failed. A craton interior has no such reservoir under its Moho (a cold, depleted keel lies there), so the fluid question (O17) is unchanged.
+
+**Effect on the verdict.** The speed objection is weaker still for the breach stage (days to months at 820 °C) but remains open at craton temperature and over a whole layer. The "weeks" wording in earlier sections should be read as "days to a few months".
+
+---
+
+## 18. Phase B step 4: reaction speed at craton temperature (2026-11-24)
+
+**Question.** The best-case timescale (Section 17.8) was measured at about 820 °C. A cold craton Moho is 500-600 °C. How much slower is the reaction there? **Method.** Arrhenius scaling with activation energies from the literature on fluid-mediated mineral reactions, plus arithmetic. Codes as in Section 14.
+
+### 18.1-18.2 Inputs and arithmetic (moved to Section 38, DE-4)
+Arrhenius scaling of the 820 °C time, with activation energies borrowed from feldspar dissolution, gave 12 days to 15 years for a decimetre-scale zone. It spanned the window and decided nothing.
+
+### 18.3 What this does not settle, and a new concern
+1. **The base time was not a reaction time.** The paper says the reaction front outran the lithium, and that lithium diffusion in the pore fluid set the 7-14 days. So at 820 °C the reaction was faster than that, by an unknown amount. If a temperature-sensitive reaction step was the limit at craton temperature, the scaled times are upper bounds. If fluid supply or fracture-network spacing stays the limit, temperature matters little. Either way the table brackets the possibilities and does not give a measured answer.
+2. **The activation energies are borrowed** from feldspar dissolution at much lower temperature. The eclogite reaction may differ by a large factor.
+3. **Scale** is still about 0.1 m, not kilometres (Section 17.8).
+4. **New concern: the driving force at 35-42 km** *(this became the eclogite gate, retired in DE-5)***.** That depth is 1.0-1.25 GPa. Section 15.1 reports cratonic lower crust at 500-600 °C expected to be in the eclogite field at about 1.3-1.6 GPa, and eclogite facies quoted at 1.8-2.2 GPa. At 1.0-1.25 GPa the rock may be near or below the eclogite boundary. If it stops at garnet granulite (3.2-3.3 g/cm³ against a 2.9-3.0 g/cm³ start, about 10% denser), the collapse is at the low end of 9-17%, so the layer must be about 10 km thick for 0.91 km of drop (5.3 km with all shallow water). A deeper layer, or a smaller reaction, is open. This may matter more than the speed.
+
+### 18.4 Verdict
+**Speed at craton temperature is not shown to fail, and not shown to work.** The scaled estimates (12 days to 15 years for a decimetre-scale zone) span the 150-day window and are built on borrowed activation energies. The decisive unknowns were then the driving force at 35-42 km (O18, since retired: DE-5) and the fluid supply (O17). Together with the unshown mafic layer (Section 15), these are the three conditions most likely to decide whether the idea survives.
+
+### 18.6 Sources (Phase B step 4)
+Albite, andesine and anorthite dissolution activation energies from the cited mineral-dissolution studies (a 1995 anorthite study, a review of albite dissolution at 100-300 °C, andesine at 150 °C); a JpGU 2006 abstract on plagioclase breakdown at 400-500 °C; Smit & Pogge von Strandmann 2020 (Section 17.8). Figures from search summaries, not full-paper reads.
+
+---
+
+## 19. Phase B step 5: does the craton Moho lie in the eclogite field? (2026-11-24)
+
+**Question.** Section 18 raised O18: at 35-42 km (1.0-1.25 GPa) a cold craton lower crust may be below the pressure where eclogite is stable. How deep and how high-pressure are real craton Mohos, and how thick is the lower crust? **Method.** I computed it from data already in the project: CRUST1.0 (crustal boundaries and layer densities on a 1° grid; `Noah's Pangea v1/data/reference/crust1/`) and the 114 craton polygons of Hasterok et al. (2022; `Noah's Pangea v2/data/hasterok_2022/cratons.shp`). 5,709 grid cells fall inside the craton polygons. Their cosine-latitude area share is 8.0% of the sphere, matching the 8% in Section 4.1. Everything below is area-weighted. Pressure at the Moho comes from integrating the CRUST1.0 layer densities (g = 9.81 m/s²).
+
+Chart: `images/dead_ends/04_craton_moho_pressure.png` (and `.svg`).
+
+### 19.1 Results
+| Quantity (craton cells) | 5% | 25% | Median | 75% | 95% |
+|--------------------------|----|-----|--------|-----|-----|
+| Moho depth below surface (km) | 31.7 | 36.5 | 39.0 | 41.5 | 46.2 |
+| Pressure at the Moho (GPa) | 0.87 | 1.00 | 1.07 | 1.14 | 1.28 |
+| Lower-crust layer thickness (km) | 8.2 | 11.3 | 12.5 | 13.5 | 15.0 |
+| Lower-crust density (g/cm³) | 2.86 | | 2.92 | | 3.00 |
+
+| Share of craton area with... | Fraction |
+|------------------------------|----------|
+| Moho deeper than 35 / 40 / 45 / 50 km | 0.84 / 0.36 / 0.08 / 0.01 |
+| Moho pressure at least 1.0 / 1.2 / 1.3 / 1.4 / 1.5 GPa | 0.75 / 0.13 / 0.03 / 0.01 / 0.00 |
+| CRUST1.0 lower-crust layer at least 3 / 5.5 / 7 / 10 km thick | 1.00 / 1.00 / 0.97 / 0.88 |
+
+### 19.2 What this means
+*Note: items 2-5 measure the eclogite gate, retired in DE-5. The pressure is within the garnet-granulite range the model now uses (Section 34.8).*
+1. **The layer thickness requirement is met.** The model needs a 2.9-10 km layer (Sections 15.2 and 16.3). CRUST1.0 gives a lower crust 8-15 km thick (median 12.5 km) over essentially all craton area, with a density of about 2.9-3.0 g/cm³, in the gabbro range. That helps the "layer exists" requirement. Caveats: CRUST1.0 is a seismic model with assumed velocity-density relations, and whether the lower crust is mafic is disputed (Section 15.1). The "layer" is therefore the lower part of the lower crust, not a separate thin Moho layer.
+2. **The pressure is mostly too low.** The median Moho pressure is 1.07 GPa, and only 3% of craton area reaches 1.3 GPa. Section 15.1 cites cratonic lower crust at 500-600 °C expected in the eclogite field at about 1.3-1.6 GPa, and eclogite facies quoted at 1.8-2.2 GPa. By that boundary, about 97% of craton area has its Moho below the eclogite field, and the rest of the lower crust is shallower still (its top is about 0.7 GPa for a 12.5 km layer).
+3. **The boundary is uncertain.** One source in Section 15.1 describes conditions at about 1 GPa (35-40 km) as inside the eclogite field on a cratonic geotherm for a particular rock. Composition, temperature and kinetics all move the boundary. The test shows the Moho is mostly near the low-pressure edge, not that eclogite cannot form.
+4. **If eclogite is not reached,** the product is garnet granulite (3.2-3.3 g/cm³, about 10% denser than a 2.9-3.0 starting rock). That is the low end of 9-17%, so the layer must be about 10 km for 0.91 km of drop, or 5.3 km with all shallow water (Section 15.2). The 12.5 km median lower crust fits those thicknesses, but only if essentially all of it converts, which is less likely at these pressures.
+5. **Fluids cannot drive a reaction that is not thermodynamically favoured.** The reaction needs a pressure or temperature overstep. Where the rock sits below the eclogite boundary there is none to drive.
+
+### 19.3 Verdict (revised; the original is in DE-5)
+**The layer is thick enough and the pressure suits garnet granulite.** About 97% of craton area has its Moho below the eclogite field, but the model needs only about a 10% density gain, which garnet granulite gives across about 0.34-1.2 GPa (Section 34.8), and the median craton Moho is at 1.07 GPa. At 10% the layer that must convert is 5.5-8.8 km (Section 4.3) inside a 12.5 km median lower crust, so about half to most of it must be mafic and convert. The original verdict ("O18 is now the main weakness") rested on the eclogite gate and is in DE-5.
+
+### 19.5 Sources (Phase B step 5)
+CRUST1.0 (Laske et al.), local copy from v1; Hasterok et al. (2022) cratons, local copy from v2; eclogite-field pressure ranges from the cited studies in Section 15.1 (unverified in full). Computation is mine (`scripts/craton_moho_stats.py`).
+
+---
+
+## 23. Interface with DTAT (kept separate; 2026-11-24)
+
+CKDT and the Differential Terrane Accretion Theory (DTAT; `..\Differential Terrane Accretion Theory (DTAT)\Differential Terrane Accretion Theory (DTAT).md`, which reorganises `Noah's Pangea v1/Theories.md` and the v1 and v2 DTAT work) depend on each other but are kept as two theories. DTAT Section 12 holds the same table from its side. This section extends the handoff note in Section 5.2. CKDT does not rely on DTAT's mechanism, numbers or conclusions in its verdicts (Sections 1-22 mention DTAT only as a handoff). The table lists the points where the two meet, so each document can state what it takes from the other. None has been tested.
+
+| Direction | Item | Status |
+|-----------|------|--------|
+| CKDT gives DTAT | A cause for the submergence DTAT starts from (crust-base collapse, Sections 4.8, 15-21), replacing the struck keel-loss version that DTAT's text assumes | Unresolved; see Section 19 and 21 verdicts |
+| CKDT gives DTAT | Possible crack lines along province boundaries that could vent water (Section 22) | Geometry only |
+| DTAT gives CKDT | Whether crust that was cracked or fragmented behaves as the venting model needs, and whether later collision closes or re-opens vents | Not examined |
+| DTAT gives CKDT | Recession of the flood (land re-emerging), which CKDT does not address | Outside CKDT; DTAT Section 6 (33.3% of crust is below sea level today) |
+| DTAT gives CKDT | The slip-zone heat if crust slides at the Moho over fixed keels (DTAT Section 8): tens to hundreds of K for slides of hundreds to a few thousand km at 0.2-1 MPa, hand arithmetic | Untested hypothesis; its slip layer could be the serpentinite layer (Section 21), which side of the slip it lies on is open |
+| CKDT gives DTAT | Heat budget B, constraints H1-H5, H9-H11 and the water budget H6 (Section 3) | DTAT cites them and does not copy them |
+| Shared | Any claim of sequence between the two (collapse, fragmentation, collision) | Not decided; listed as D10 in DTAT Section 13 |
+| Shared | The registration test (do craton crust and keel outlines match?), H9 and H10 | Listed in DTAT Section 8.4; not run |
+
+**Rule for this file:** DTAT results are cited here only by pointing to the DTAT document, and nothing in CKDT's verdicts rests on DTAT.
+
+---
+
+## 24. Phase B step 9: craton Moho temperature from a conductive geotherm (2026-11-24, COMPUTED, INPUTS ASSUMED)
+
+**Note:** 24.1-24.5 and 24.7 moved to DE-6 (a steady-state geotherm, which P1 does not allow), 24.8 to DE-7. The measured values in 24.6 stay and are the only Moho temperatures the model uses.
+
+**Question.** Sections 19-21 need the temperature at the craton Moho (about 1.0-1.25 GPa). No source gave a present-day value (Section 21.7). **Method.** `scripts/dead_ends/craton_geotherm.py`: steady-state conduction with exponentially decreasing crustal heat production, T(z) = T0 + q_m z/k + (A0 hr²/k)(1 - e^(-z/hr)), where q_m = q0 - A0 hr. **Inputs from searches:** surface heat flow q0 = 40, 44, 47 mW/m² (Archean mean 41; Kalahari 47 ± 2); Moho depth 35-42 km (35-40 from search, 39 median from Section 19). **Inputs assumed from memory, not sourced:** surface temperature 15 °C, surface heat production A0 = 0.8-1.6 µW/m³, its decay depth hr = 8-12 km, conductivity k = 2.5-3.0 W/m/K. All 162 combinations are valid (reduced heat flow q_m 8-40 mW/m²). Nothing is fitted.
+
+### 24.1-24.5 Steady-state Moho temperatures (moved to Section 38, DE-6)
+
+### 24.6 Measured Moho temperatures from lower-crustal xenoliths (added 2026-11-24)
+**Source read:** Rudnick, Apen and Ringwood (2024), "New insights into the age, composition, and thermal history of the lower crust", 12th International Kimberlite Conference extended abstract 12IKC-177 (text extracted from the PDF). This is a three-page summary. The papers it cites, Apen et al. (2022, Geochem. Geophys. Geosyst. 23: e2022GC010497, Siberia) and Apen et al. (2020, Tanzania), were **not read**: the publisher returned HTTP 403 and no open preprint was found. The data are on Dryad (doi:10.25349/D94K79).
+
+| Region | Moho temperature | Basis (as stated in the abstract) | Crustal heat production |
+|--------|------------------|-----------------------------------|------------------------|
+| Siberian craton (Udachnaya) | **below 400 °C** at the time of kimberlite emplacement | Lower-crustal granulites preserve Archean-Proterozoic events | about 0.3 µW/m³ (from xenolith temperatures plus the Udachnaya garnet-peridotite P-T array) |
+| Tanzanian craton | **500-600 °C** | Apatite and rutile both record pre-eruption dates | about 0.5 µW/m³ (stated for both Tanzanian regions) |
+| Mozambique Belt | **above 650 °C** | Rutile and apatite open to Pb diffusion at eruption | about 0.5 µW/m³ |
+| Montana (Great Falls Tectonic Zone, not a craton interior) | above 650 °C | Rutile open to Pb diffusion; slab-derived fluids present | not given |
+
+- The abstract compares these with the continental average heat production of 0.8-1.0 µW/m³ and Archean regions at 0.56-0.73 µW/m³ (Jaupart and Mareschal 2014). My assumed 0.8-1.6 µW/m³ is therefore too high for cratons, and my sweep should be redone with 0.3-0.6.
+- **Siberian surface heat flow is disputed.** The abstract says the measured values of 19 mW/m² "are impossibly low and suggest they are in error". My formula needs about 27-33 mW/m² at the surface to give 400 °C with 0.3-0.5 µW/m³ (my quick calculation, not saved as a script).
+- **Method point:** the abstract does not describe the thermobarometry argument. A second-hand summary says ordinary thermobarometry overestimates Moho temperature in dry granulites; I could not confirm that from the abstract.
+- **Dates:** the xenolith ages are conventional ages and are not used here (P1). Only the temperature inferences are.
+
+**Consequence.** Measured present-day Moho temperatures span below 400 °C (Siberia) to 500-600 °C (Tanzania), and the craton median in this model (500 °C) is the upper half of that range. A craton Moho at 400 °C is 200-300 °C below the antigorite limit and further below the 600-800 °C that eclogitization needs, so O20 (heat to trigger) is harder at the cold end. The model must say which craton it describes. Heat is needed in every case, and it is least available where the Moho is coldest.
+
+### 24.7 Rerun with measured heat production (moved to Section 38, DE-6)
+
+### 24.8 Effect of the lower antigorite limit (moved to Section 38, DE-7)
+What stays: the antigorite limit near 1.2 GPa is 500-550 °C (long runs) or 570-625 °C (one-week runs). Mode S needs the pre-Flood Moho below it and a heat input to cross it (O20).
+
+---
+
+## 25. Phase B step 10: the craton selection problem (moved to Section 38, DE-6 and DE-7)
+
+---
+
+## 28. Phase B close-out: claim register and the P9 decision (2026-11-25)
+
+Phase B asked for a verdict on each claim and a plain answer to the P9 question. This section gives both from the results in Sections 14-27. It runs no new calculation and adds no new source. Verdict codes: **Supported** (arithmetic or sourced data back it), **Unsupported** (the sourced data point the other way, or nothing backs it), **Contradicted** (a test or premise rules it out), **Unresolved** (not shown either way).
+
+### 28.1 Claim register
+**Later changes to K10, K11, K13, K14, K16-K18, K22 and K23 are in Section 49.8.**
+
+| ID | Claim | Verdict | Basis |
+|----|-------|---------|-------|
+| K1 | Cratons carry keels 150-250 km thick today | **Supported** | Section 14.1 row 10; Section 4.1 |
+| K2 | A flood of Pangea needs about 0.91 km of uniform subsidence, or about 0.48 km with 1.3×10⁸ km³ of released water | **Supported** (arithmetic only) | Sections 4.2, 16. Rests on free parameters: mean land height 200 m, peak 610 m, cubit length, ocean floor fixed |
+| K3 | A dense keel base drips off and lowers the surface | **Contradicted** | Net-dense keel would raise the surface (14.2); the drip leaves about 65 km of keel, against P9 (DE-1) |
+| K4 | Moho peeling lowers the surface | **Contradicted** | Removes the whole keel, against P9 (DE-1) |
+| K5 | Stretching of the margins is a flood source | **Contradicted** | Lowers sea level, so the interior must drop 60-147 m more (16.3) |
+| K6 | Stretching explains the submerged transitional crust and Zealandia | **Unresolved** | The 92.6% submergence fits β of about 1.5-1.6 (DE-2, 14.1 row 8), but timing and mechanism are untested and the data would fit other causes |
+| K7 | Shallow reservoirs release 1.3×10⁸ km³ | **Contradicted** as a net sea-level source (was Unsupported) | Section 35: the sediment (8.46×10⁷ km³ sourced) and oceanic-crust water lie under the ocean floor, so the basin gains what they lose. Net supply is about 3×10⁷ km³ (groundwater 2.3×10⁷ plus 0.5-1.6×10⁷ of serpentinite water) |
+| K8 | A layer at the crust base collapses by 9-17% and lowers the land, leaving keels untouched | **Unresolved** | Not ruled out (15.3). Its supporting conditions are rated K9-K16 |
+| K9 | Gabbro turns to eclogite at the craton Moho | **Retired** (DE-5) | The model needs only about a 10% density gain (garnet granulite, K22). The Unsupported verdict stands for eclogite itself |
+| K10 | A serpentinized layer shrinks enough (23-25% of the solid) | **Supported** (volume only) | 2-4 km of layer is enough (21.2) |
+| K11 | That layer exists under cratons | **Unsupported** | Serpentinite forms where water meets mantle rock, not under cratons (21.4, O19); not tested with seismic or magnetic data |
+| K12 | The craton Moho is hot enough for the reaction to start | **Unresolved** (was Unsupported) | The pre-Flood Moho temperature is not measurable (P10). Measured xenolith values (24.6) are time-of-eruption values, and a Moho at or above the antigorite limit today fits a layer that has already broken down. The heat to add before the Flood is a requirement (O20), not a measured shortfall (DE-6, DE-7) |
+| K13 | The reaction can finish within 150 days | **Unresolved** | The only measured analog is days to months of fluid flow through a decimetre-scale shear zone at about 820 °C (17.8). The rate at 500-700 °C over a whole layer is unmeasured (DE-3, DE-4) |
+| K14 | Fluid reaches 35-42 km | **Unresolved** | No source found (O17); the slab analog depends on a subducting slab (17.7) |
+| K15 | A lower-crustal earthquake triggers the first collapse and the cascade follows | **Unresolved** | A candidate only (17, O4); no data that cratons have such earthquakes (17.5) |
+| K16 | The collapse also covers the warm margins (18% of Pangea) | **Unresolved** (was Unsupported) | The "needs cold crust" basis came from eclogite and serpentinite. Mode G prefers hot crust (34.1), but margin lower crust is thinner; untested (O16). Stretching would cover them (DE-2) |
+| K17 | Boundary cracks guide the venting | **Unresolved** | Geometry allows it: 89% of continental area is within 250 km of a boundary (22). Nothing independent supports it; no suture map |
+| K18 | Water vented from the Moho stays within the ocean heat budget | **Contradicted** for uncapped deep water (1.4-2.6 B); **Unresolved** for the capped fix | Sections 26, 27. The cap is 6-9×10⁷ km³ and needs 0.6-0.7 km of collapse; storage of the rest (about 8×10⁷ km³) in the crust is unchecked |
+| K19 | The collapse heat stays deep (H3) | **Supported** | About 1.1 B at about 35 km, conduction time about 40 million years (4.7, 15.2) |
+| K20 | Xenolith data show keels intact today | **Supported**, with a gap | Cool geotherms where sampled; samples do not reach 200-240 km (7.3) |
+| K21 | CKDT alone solves H9 (new ocean floor) and H10 (block motion) | **Contradicted** | v2 results: O1 and O2 stand; handed to DTAT (5.2, 9) |
+| K22 | Mafic lower crust densifies by about 10% (garnet granulite) at the craton Moho and lowers the land (mode G) | **Unresolved** | Lower crust 8-15 km thick at a median 1.07 GPa (19); the garnet-granulite transition spans about 0.34-1.2 GPa at 1,100 °C (34.8); mafic fraction, fluid, trigger and the transition at 500-900 °C not shown (34.7-34.9) |
+| K23 | Weak Moho-layer material is scoured out from under the land (mode X) | **Unresolved** | Not tested; rate, shear heat and destination open (4.5) |
+
+Tally of the 23 claims: 5 Supported (K1, K2, K10, K19, K20), 5 Contradicted (K3, K4, K5, K7, K21), 1 Unsupported (K11), 10 Unresolved (K6, K8, K12, K13, K14, K15, K16, K17, K22, K23), K18 split between Contradicted (uncapped water) and Unresolved (capped fix), and K9 retired (DE-5).
+
+### 28.2 The P9 decision
+
+The Phase B question was whether any mechanism satisfies P9, or whether none does.
+
+**Answer: no mechanism is shown to satisfy P9 together with the flood requirement.**
+1. **Every keel-removal mechanism fails P9.** The drip (K3) and peeling (K4) are struck. Stretching is not a flood source (K5).
+2. **One P9-compatible mechanism family is left, the collapse of the Moho layer (K8, modes G, S and X), and it is not ruled out.** It is also not supported. It needs at once: a mafic lower crust that converts (K22) or a serpentinite layer (K11), fluid at 35-42 km (K14), a trigger (K15), the heat to start (K12) and, for mode S only, a way to shed the heat of the water (K18). Eclogite is not needed (K9 retired, DE-5).
+3. **What stands without the collapse:** the flood geometry (K2), the heat limits (K19), the keel evidence (K1, K20) and a partial water source (K7, only groundwater sourced).
+
+So CKDT is a **flood geometry plus a heat analysis plus candidate mechanisms not yet shown**. It does not yet have a mechanism that passes P4 (match known data).
+
+### 28.3 Phase B items not closed
+
+These were listed for Phase B and were not run. Each is carried forward and none changes a verdict above.
+| Item | Status | Why not run | Carried to |
+|------|--------|-------------|------------|
+| Compare predicted flooded area with ETOPO 2022 and the 647/136 province data | **Not run** | Today's land is post-Flood, and the pre-Flood hypsometry is a free parameter (16.4), so such a comparison cannot test the flood geometry. It can test only the province note (DE-2), which that note already covers with the dataset's submerged shares | Phase C, as a script, if needed |
+| Post-failure uplift against GIA and isostatic rebound data | **Not run** | Uplift and recession belong to DTAT (O12, DTAT D4-D6) | DTAT |
+| Eclogite boundary at 500-600 °C | **Dropped** (Section 20: only the 1.9 GPa high-temperature value found) | Eclogite is not needed | DE-5 |
+| Hacker 2011 and Matsuishi 2003 | **Not read** (obstacle log 13) | No longer needed | DE-5, DE-9 |
+
+### 28.4 What this sets up for Phase E
+
+The order of importance in Section 11 stays, with one change: the collapse conditions (K10-K16, K22-K23, O15-O20) are now the largest block of unresolved work, and they decide whether CKDT keeps any mechanism. O1 and O2 stay with DTAT.
+
+---
+
+## 29-31. Phase E steps 1-3: craton heat flow, the heat-flow disagreement, the per-craton table (moved to Section 38, DE-6)
+
+Steady-state geotherm results. What stays as data: the Lucazeau grid matches the NGHF point measurements inside cratons (median difference 0.3 mW/m²), and local heat flow is low at Udachnaya (15-22 mW/m²) and the Tanzanian craton (about 35 mW/m²), as the cold xenolith temperatures there suggest.
+
+---
+
+## 33. Phase E step 5: are there lower-crustal earthquakes in cratons? (2026-11-25, FIRST PASS, SEARCH ONLY)
+
+**Question.** The trigger candidate (Section 17, K15) is a lower-crustal earthquake in cold, dry crust that opens fluid pathways. Do such earthquakes occur at craton Moho depths (35-42 km)? **Method.** Web search only, two queries; results are abstracts and excerpts. No script.
+
+### 33.1 Findings
+| Item | Result | Source (excerpt only) |
+|------|--------|-----------------------|
+| Seismogenic thickness in Africa | Thin lithosphere: about 20 km or less. Around the Archean cratons the seismogenic layer can include the whole crust | Craig, Jackson, Priestley and McKenzie 2011, *Geophys. J. Int.* ("Earthquake distribution patterns in Africa") |
+| Depth of the deepest events | Lower-crustal earthquakes down to about 35 km in parts of the East African Rift; another abstract mentions about 40 km | same; search summary |
+| Why they are deep | A thick mantle root alone does not explain it; a strong dry granulite-like lower crust stays seismogenic at higher temperature | same |
+| Where it is common | Seismogenic thickness is larger where tectonothermal ages are 1,500 Ma or more (the age is a deep-time reading, not used here) | same |
+| Cratons overall | Fewer crustal earthquakes and a lower maximum magnitude than other stable regions, attributed to cold, dry lower crust and a depleted root | USGS stable-continental-region study (search summary) |
+| Lower-crust earthquakes elsewhere | Restricted to forelands in shortening and to rifts where lithosphere thickness changes abruptly | Sloan, Jackson, McKenzie and Priestley 2011, central Asia (search summary) |
+| Mantle events under a craton | Wyoming Craton, 2013: mainshock Mw 4.8 at 76 km, with eight of nine events more than 15 km below the Moho where T is probably above 700 °C | search summary |
+| Depth accuracy | Crustal focal depths are harder to constrain than epicentres | Tibet study (search summary) |
+
+### 33.2 What it shows
+1. **The precondition is real.** Brittle failure in the lower crust at 30-40 km does occur in cratonic Africa. A lower-crustal earthquake at a craton Moho is therefore not excluded by observation.
+2. **Today's quietness is not evidence against a Flood-time cascade.** Cratons are on the whole quiet now, and the deep events cited sit in rifts and at lithosphere-thickness steps. That describes the present. The model says today is the state after the collapse, with the stress released, so it predicts quiet cratons. The modern pattern therefore cannot test the trigger either way. What the observation does show is that the physics is available (brittle failure at 30-40 km). What it cannot show is whether the stress and trigger existed at the time of the Flood. Any such stress source would have to be named as an assumption (P4) and cannot be checked from today's seismicity.
+3. **The same papers say the lower crust is dry.** A strong, dry granulite is what lets it be brittle, and it is also why the reaction needs fluid (O17). The observation supports the trigger and the fluid problem at once.
+4. **Nothing found links an earthquake to a reaction in a craton.** The only linked case is the Holsnøy (Norway) analog already in Section 17.
+
+### 33.3 Limits
+Two searches, excerpts only, no focal-depth catalogue, and no study specific to Kaapvaal, Slave or Canadian Shield interiors. The papers' age statements are not used (P1).
+
+### 33.4 Verdict
+**K15 stays Unresolved, with a small gain:** lower-crustal rupture at craton Moho depth is observed, so the physics is available. Today's seismicity cannot test whether it happened at the Flood, and nothing ties an earthquake to a reaction.
+
+### 33.5 Follow-up
+- Look for evidence a past cascade would leave in cratons today, since seismicity cannot show it: reaction fronts or pseudotachylyte (fault-melt) in lower-crustal rock at Moho depth, a dense or high-velocity layer at the base of cratonic crust, and fractures along province boundaries (Section 22).
+- Focal-depth catalogue studies of the Kaapvaal, Slave, Tanzania and Canadian Shield interiors would still show how brittle the lower crust is now.
+
+---
+
+## 34. Phase E step 6: exploring solutions to what hurts (2026-11-25, FIRST PASS, ASSUMED BOUNDARIES)
+
+**Note:** the coverage shares this section computed come from a steady-state geotherm and are in DE-6; present elevation as the high ground is DE-12. What stays here is mode G's definition (34.1), the water lever (34.3) and the two addenda.
+
+**Problems taken from the Phase E results.** (1) Coverage: the serpentinite window is about 2% of Pangea (Sections 29-31). (2) 84% of craton area is above the antigorite limit (Section 31). (3) O21: no cooler water source (Section 32). (4) The unsupported links (layer, fluid, trigger). **Method.** `scripts/flood_fraction_needed.py` (how much land must be lowered) and `scripts/dead_ends/coverage_modes.py` (what each mode can reach), on CRUST1.0 cells with the Lucazeau grid heat flow and the Section 24.7 geotherm. Continental crust here is CRUST1.0 cells with crust 25 km or thicker: 1.715×10⁸ km², against Pangea's 2.105×10⁸ km², so shares are of continental area.
+
+### 34.1 Two modes, one assumed boundary
+- **S (serpentinite window):** Moho T between 425 and 525 °C, layer assumed to exist (Sections 21, 25).
+- **G (garnet-granulite densification of the lower crust):** the lower crust, if it is gabbro, becomes about 10% denser (Section 19.2). Subsidence available = lower-crust thickness × mafic fraction × 10%. It is dry, so it vents no water. **Assumed boundary:** Moho T of 600-900 °C and Moho P of at least 1.0 GPa. The search found garnet growth in mafic lower crust at 1-1.5 GPa (Jijal granulite at about 1.5 GPa and 800 °C; an Athabasca reaction at about 1 GPa), but **no boundary curve**. The boundary is my choice; Section 34.2 shows how much it matters.
+
+### 34.2 Results (moved to Section 38, DE-6)
+Steady-state coverage shares. What stays: CRUST1.0 continental Moho pressure median 1.01 GPa (60% at 1.0 GPa or more) and lower-crust thickness median 11.2 km.
+
+### 34.3 The water lever: the collapse need not lower all of Pangea
+The earlier budget (Section 16) took two extremes. A fuller version, `scripts/flood_fraction_needed.py`, lets each land cell end only as low as needed (cells below the final water level need no help). With pre-Flood heights spread between 0 and 610 m (mean about 200 m, three shapes tried), the result depends mainly on released water:
+| Released water | Share of Pangea that must be lowered | Largest drop needed |
+|---|---|---|
+| none | 100% | 0.60-0.61 km |
+| 2.26×10⁷ km³ (groundwater, verified) | 82-92% | 0.54-0.55 km |
+| 7.3×10⁷ km³ (hot Moho water at its heat cap) | 47% | 0.40-0.42 km |
+| 1.3×10⁸ km³ (all shallow reservoirs) | **14-22%** | **0.27-0.29 km** |
+| 2.3×10⁸ km³ (present-depth ocean) | 0.1-1.8% | 0.07-0.08 km |
+The 1.3×10⁸ km³ row agrees with the "highest ground only" case of Section 16 (279 m). The shares depend on the pre-Flood height distribution, which is unknown (16.4). **Rows above 3.9×10⁷ km³ use gross water (DE-13); Section 35.2 gives the net rows.**
+
+### 34.4 What each problem looks like now (moved to Section 38, DE-12 and DE-6)
+
+### 34.5 Limits
+- G's boundary (T and P), the mafic fraction and the 10% density gain are assumptions; no boundary curve was found.
+- The conductive geotherm is not trusted above about 900 °C; those cells are excluded from G.
+- One heat-production set per run; continental Moho depth and lower-crust thickness are CRUST1.0.
+- The pre-Flood height distribution (three Beta shapes) is invented; the real one is unknown.
+- Nothing here tests whether a collapse can be triggered, spread or fed with fluid.
+
+### 34.6 Verdict
+**Route 1 is closed; mode G stays.** The route found here (about 1.3×10⁸ km³ of water, so only the highest 14-22% of land drops 0.28 km, with mode G in hot crust and the serpentinite window in cold) fails on Section 35: net shallow water is about 3×10⁷ km³, so 74-83% of land must drop by up to 0.5 km (DE-13). Its coverage shares are steady-state results (DE-6, DE-12). Mode G's definition (34.1) and requirements stay, and G is now the leading mode (Section 4.4).
+
+### 34.7 Follow-up
+- **Source the garnet-granulite boundary** for gabbro (pressure at 600-900 °C) and the mafic fraction of the lower crust (Section 37.2 step 4).
+- Ask whether pre-Flood high ground can be placed from a source other than present elevation (DE-12).
+
+### 34.8 Addendum: the garnet-granulite boundary search (2026-11-25, one extended search, abstracts only)
+**Timeline correction (Section 36.3):** the "unreacted today" condition below should read unreacted before the Flood and reacted today where the collapse acted.
+- **The transition is wide and gradual, not a line.** An experimental study of the gabbro-eclogite transformation (*Tectonophysics* 1966, authors not shown in the excerpt) puts the garnet-granulite transitional zone at about 3.4 to 12 kbar (0.34-1.2 GPa) at 1,100 °C. The pressure at which garnet appears and plagioclase disappears depends on the bulk composition. Density and seismic velocity change gradually across it.
+- **Eclogite** is commonly described as forming above about 500 °C and 1.2 GPa for natural rocks (*Scientific Reports* excerpt). Mineral-equilibria modelling shows the granulite-eclogite transition is sensitive to ferric iron and bulk composition.
+- **What this does to mode G:**
+  1. The assumed boundary (T of 600 °C or more, P of 1.0 GPa or more) is not unreasonable, and may be conservative: the transition at lower temperature is expected at lower pressure than at 1,100 °C (slope not checked).
+  2. **A gradual transition weakens the "unreacted today" condition.** If hot lower crust at 1.0-1.2 GPa and 700-900 °C is inside the transition zone, then at equilibrium it is already partly garnet granulite, and the collapse would be only the part that is kinetically stuck. Dry granulite that stays out of equilibrium is documented (Holsnøy), but how much of the 10% is still unreacted is not known.
+  3. **The 10% density gain is a maximum,** reached only after full conversion. Partial conversion lowers the supply by the same share.
+- **Status:** the boundary is still not sourced as a curve; this is bracketing only. Mode G stays conditional, now with a stated risk that the hot lower crust is already (partly) converted. Section 34.6 stands, and the "unreacted today" test in 34.7 matters more.
+
+### 34.9 Addendum: is the lower crust unreacted today? (2026-11-25, one search, abstracts only; INCONCLUSIVE)
+- **Siberia:** the lower crust is described as mainly mafic granulite, possibly heterogeneous. Very high P-wave velocities (above 7.2 km/s) in the lowermost crust are fitted by a mixture of rock types, and the same work argues for multistage magma underplating at the crust-mantle boundary.
+- **Kaapvaal:** one paper notes that cratonic lower crust may be less mafic than lower crust under Proterozoic terranes (citing earlier work). That would lower the mafic fraction f for cratons.
+- **Xenoliths are not faithful samples of in-situ velocity or density** (Hannuoba study): entrainment and surfacing change them. They cannot settle whether the rock is gabbro or garnet granulite at depth.
+- **Not found:** Tanzania lower-crust data, density values for gabbro and garnet granulite, or a clean link between a 7.0-7.4 km/s layer and either rock.
+- **Reading:** a mafic, heterogeneous lower crust with very high velocities at the base fits some garnet-bearing material already being present at the base, which is the risk named in 34.8. It is not shown either way. The craton mafic fraction may be below 0.5, and the steady-state run (DE-6) had G falling to 0.6% (0.48 km) or 29% (0.28 km) of continental area at f = 0.3.
+- **Status:** the "unreacted today" test cannot be run with the sources found. Mode G stays conditional.
+
+---
+
+## 35. Phase E step 7: the net sea-level effect of the shallow water (O9) (2026-11-25, FIRST PASS, CORRECTS SECTION 5.1)
+
+**Question.** Section 34's route rests on 1.3×10⁸ km³ of released shallow water (Section 5.1). Are those reservoirs sourced, and does each cubic kilometre of water leaving rock raise sea level by 196 m per 10⁸ km³ as the budget assumes? **Method.** One web search (sediment and oceanic-crust water) and `scripts/water_net_effect.py`. The calculation is arithmetic on volumes; no new physical input beyond the search values.
+
+### 35.1 The error in the budget
+The Section 4.2 and 16 water budget holds **the ocean floor fixed**. That is correct only for water whose source space does not become ocean basin. Water that leaves rock **under the ocean floor** lets the floor settle: the sediment compacts or the rock shrinks, and the basin gains volume equal to the volume lost. Only the difference raises sea level.
+| Reservoir | Gross (km³) | Net effect on sea level | Net (km³) |
+|---|---|---|---|
+| Continental groundwater, to 2 km (Gleeson et al. 2016, sourced) | 2.26×10⁷ | the same as gross: the land does not become basin | 2.26×10⁷ |
+| Ocean-sediment pore water (model 6×10⁷; **LaRowe et al. 2017: 8.46×10⁷**, sourced) | 6×10⁷ to 8.46×10⁷ | **zero**: the sediment compacts as the water leaves and the basin gains exactly that volume (if the pores stayed open the ocean would refill them) | 0 |
+| Oceanic serpentinite (model: 5×10⁷, assumed) | 5×10⁷ | (w − s) / w, where w is the water volume per unit rock volume (0.28 at 10.7 wt%, 0.34 at 13 wt%) and s the solid shrink (0.23-0.25): **0.10-0.32** | 0.5-1.6×10⁷ |
+| **Total** | **1.33×10⁸** (model) | | **2.8-3.9×10⁷** |
+
+### 35.2 What it does to the flood geometry
+Pre-Flood heights Beta(1.5, 3) on 0-610 m, mean about 200 m (same as Section 34.3):
+| Water counted | V_r (km³) | Share of Pangea that must be lowered | Largest drop | Uniform lowering (Section 16 case A) |
+|---|---|---|---|---|
+| Gross model total (Section 5.1) | 1.33×10⁸ | 17% | 0.27 km | 0.47 km |
+| **Net, upper** | 3.9×10⁷ | **74%** | **0.50 km** | 0.78 km |
+| **Net, lower** | 2.8×10⁷ | **83%** | **0.53 km** | 0.82 km |
+| Groundwater only | 2.3×10⁷ | 88% | 0.54 km | 0.83 km |
+| None | 0 | 100% | 0.61 km | 0.91 km |
+*(A coverage share from the steady-state maps stood here; moved to DE-6.)*
+
+### 35.3 What it does to the model
+1. **The 1.3×10⁸ km³ is a gross volume, not a sea-level source.** About half of it (the sediment pore water) is worth nothing, and the serpentinite share is worth 10-32%. The net is about **3×10⁷ km³**, close to the groundwater alone.
+2. **Route 1 of Section 34 closes.** With 1.3×10⁸ km³ only 17% of land needed lowering. With the net water, 74-83% of land does, by up to 0.5 km, so the highest-ground shortcut mostly disappears.
+3. **Section 16, 26 and 34 numbers that used 1.3×10⁸ km³ need re-reading:** the 0.48 km "uniform with all shallow water" case becomes about 0.8 km; cases B and C of Section 26.1a (Moho water at the cap plus sediment pore water, or shallow reservoirs only) lose most of their water.
+4. **Not affected:** water that comes out of the continental Moho layer itself. It is under land, so its full volume counts, but it brings the heat problem back (O21).
+5. **The sediment figure is now sourced** (LaRowe et al. 2017 gives 8.46×10⁷ km³, about 6.3% of sediment volume), which turns an assumption into a verified number. It does not help the budget.
+
+### 35.4 Limits
+- The cancellation assumes the sediment and rock settle freely; a rigid, open pore space under the ocean would be filled by ocean water, which gives the same net of zero.
+- Net fractions for serpentinite use the Section 21 shrink (23-25%) and assumed water contents; the 5×10⁷ km³ reservoir size is itself an assumption. No global total for water in oceanic crust was found.
+- The pre-Flood height distribution is invented (Section 34.5).
+- The sea floor settling may also change other things not modelled (isostatic response of the displaced water load).
+- One web search; the LaRowe paper itself was not opened.
+
+### 35.5 Verdict
+**Unsupported in the form used, and the correction goes against the model.** The shallow-water supply is about 3×10⁷ km³, not 1.3×10⁸. K7 is Contradicted as a net sea-level source (K7 row updated). The collapse must lower most of Pangea by up to 0.5 km (uniform 0.8 km) unless a water source that is not under the ocean floor is found. *(The coverage share that followed is a steady-state result, DE-6.)*
+
+### 35.6 Follow-up
+- Look for water sources whose space is not ocean basin: deeper continental pore and fracture water, hydrous minerals in continental crust, the sub-continental mantle wedge, or the Moho water of Section 26 (each raises the heat question).
+- Check whether the model could instead raise sea level by displacing water (basins that fill, rising floor) rather than adding it; this was not examined.
+- Open and read LaRowe et al. 2017; look for a global water inventory of the oceanic crust.
+
+---
+
+## 36. What carries over to pre-Flood Pangea, and what each candidate requires (2026-11-25, REVIEW)
+
+**Why this section.** Sections 19 and 24-35 used present-day crust (CRUST1.0), present heat flow and the present craton polygons as stand-ins for the crust before the Flood. A global flood would have reconfigured the landmasses, and under the model's own timeline today is the state after the collapse. This section sorts what holds, records one conflict in the method, and replaces the map-based analysis with a table of requirements.
+
+### 36.1 What carries over
+| Item | Where | Status for pre-Flood Pangea |
+|---|---|---|
+| Flood geometry (Pangea area, mean height, water, cubits) | 4.2, 16, 34.3, 35 | **Carries.** Uses only P5 values and water volumes |
+| Net-water logic (water leaving rock under the ocean floor adds little) | 35 | **Carries** as geometry |
+| Sizes of the water reservoirs | 5.1, 14.1, 35 | **Do not carry.** Today's groundwater and sediment are post-Flood values; much sediment may be Flood deposit. Sediment is net zero anyway |
+| Heat physics (water, steam, budget B, H1-H5) | 3, 26, 27 | **Carries** |
+| Reaction physics (serpentinite shrink, antigorite limits, kinetics, density gain) | 17, 18, 21, 32, 34 | **Carries** as properties |
+| Craton polygons as rigid cores with keels (P9) | 4.1, 31 | **Carries as identities**; the numbers attached to them are today's |
+| Moho depth, pressure and lower-crust thickness (CRUST1.0) | 19, 31, 34 | **Proxy.** Reasonable inside stable cratons (the collapse thins a layer by under 1 km); weak for margins and orogens, which DTAT treats as partly built after the Flood |
+| Moho temperature from surface heat flow | 24, 25, 29, 30, 31, 34 | **Does not carry.** See 36.2 |
+| Coverage figures (2%, 12%, 28-37%) and "84% above the limit" | 29, 31, 34, 35 | **Present-day, steady-state results; not statements about pre-Flood Pangea** |
+| Measured xenolith Moho temperatures (below 400 °C, 500-600 °C, above 650 °C) | 24.6 | **Direct measurements**, but at the time of eruption, not necessarily before the Flood |
+| Present elevation as a proxy for the high ground | 34.4 | Already flagged weak; **does not carry** |
+
+### 36.2 A conflict in the method
+Sections 24, 25 and 29-31 infer the Moho temperature from the surface heat flow by assuming a **steady conduction profile**. Section 3.2 gives the conduction time through 10 km as about 3 million years and through 100 km as about 300 million. Under P1 (about 6,000 years) a steady profile cannot have formed, and a surface heat flow constrains only the top few hundred metres (√(κt) for κ = 10⁻⁶ m²/s and 4,370 years is about 0.37 km). The thermal state at depth is then an initial condition, not something surface heat flow measures. The H3 argument (heat released at 35 km stays deep for about 40 million years) uses the same slow conduction, so the two parts of the model disagree.
+- **Consequence.** Only direct measurements (the xenolith temperatures of Section 24.6) can be used for Moho temperature. The heat-flow maps stay as a picture of what a steady-state Earth would show.
+- **DTAT.** DTAT Section 12 lists "the Moho temperature of cratons (CKDT 24-25)" as an item handed to it. That item carries the same limit.
+
+### 36.3 A correction to the timeline in 34.8-34.9
+*The density check below cannot discriminate and is replaced by Section 49.3.*
+
+Those addenda asked whether the hot lower crust is **unreacted today**. Under the model's timeline it must be unreacted **before the Flood** and already reacted **today** in places where the collapse acted. The fingerprint to look for is therefore a dense lower crust (garnet granulite, 3.2-3.3 g/cm³, Section 19.2) in the collapsed places.
+- **Check made (`scripts/dead_ends/coverage_modes.py`):** CRUST1.0 lower-crust density is 2.92 g/cm³ (10-90%: 2.86-3.03) over continental crust, **2.92 in the G candidate cells** and 2.91 in the S window cells, with **0.0% at 3.15 or more** anywhere.
+- **Reading:** if mode G had acted over the cells that meet its conditions, a dense lower crust would be expected there. It is not seen, but CRUST1.0 densities come from assumed velocity-density relations and are almost uniform, so **the test cannot discriminate**. It is a weak point against G, not a contradiction.
+
+### 36.4 Requirements table: what pre-Flood Pangea must have been, and what can check it
+| # | Requirement | Needed by | Check available now | Status |
+|---|---|---|---|---|
+| C1 | At least about 3×10⁷ km³ of net water, or more from sources not under the ocean floor | both | none for pre-Flood values | **Not shown** (O9, Section 35) |
+| C2 | The collapse leaves every craton keel at 150-250 km (P9) | both | keels today are 150-250 km | **Consistent** |
+| C3 | Heat released stays deep or leaves the ocean within budget (H3-H5) | both | physics only | **Open** (O21) |
+| C4 | The state after the collapse matches today's data (P4): Moho depth, lower-crust density and thickness, no leftover signs of a cascade that today's data contradict | both | CRUST1.0, seismic data | **Not contradicted, not tested** (36.3) |
+| S1 | A serpentinized layer 2-4 km thick at the crust base, under the high ground at least | S | none | **Not shown** (O19) |
+| S2 | Moho temperature of about 425-525 °C before the Flood, with no more than 100 °C to add | S | xenoliths only: below 400 °C (Siberia), 500-600 °C (Tanzania) | **At the edge or below** for the two measured cratons |
+| S3 | A source of water at the Moho to make the layer, and an exit for the water when it breaks down | S | none | **Not shown** (O17, O19) |
+| S4 | A trigger and a cascade | both | observation of lower-crustal rupture in cratonic Africa (Section 33); today's quiet cannot test a Flood-time trigger | **Not shown** (O4) |
+| G1 | Lower crust at least 10 km thick, with a mafic fraction of at least 0.3-0.5 | G | CRUST1.0 median 11.2 km; mafic fraction unknown or lower under cratons (34.9) | **Partly shown** |
+| G2 | Moho at or above about 1.0 GPa and 600-900 °C before the Flood | G | pressure from CRUST1.0 (proxy); temperature not measurable | **Pressure shown for cratons; temperature not shown** |
+| G3 | Gabbro unreacted before the Flood and reacting in the Flood | G | density fingerprint is non-discriminating (36.3) | **Not shown** |
+| G4 | Fluid to start the reaction, and a trigger | G | Holsnøy analog only | **Not shown** (O17, O4) |
+
+### 36.5 What this does to the model
+1. **The map-based "hurts" become "unknown", not "shown to hurt".** The 2% coverage, the 12% craton window and the 84% above the limit were computed from a present steady geotherm. Treat them as the present-day picture only.
+2. **K12 rests on Section 24.6 only** (measured xenolith temperatures); Sections 29-31 are not evidence for or against it.
+3. **What was not touched:** the heat physics, the reaction physics, the net-water correction (35), and the flood geometry. Section 35, the largest setback, stands.
+4. **The model now has a requirements table (36.4) with 12 rows.** Of these, only C2 is consistent with data; two are partly shown (G1, G2 pressure); the rest are not shown. None is contradicted by a direct measurement.
+
+**Note.** The steady-state results named in item 1 are now in DE-6, and K12 rests on no evidence either way (DE-7). The requirements table (36.4) is the test list; its S2 row should read the xenolith values as post-Flood (P10).
+
+### 36.6 Limits
+- This is a review, not a new calculation, apart from the density check in 36.3.
+- Whether the Flood changed crustal thickness or Moho depth by more than the collapse itself is unexamined (DTAT collisions and orogeny).
+- The xenolith temperatures are the only direct temperature data; they are three regions plus the Mozambique Belt, and the source was an abstract (Section 24.6).
+
+---
+
+## 39. Requirements ledger, and mode G's own heat (2026-12-14, FIRST PASS)
+
+**The ledger.** `scripts/ledger.json` lists, for each mode, what is needed, what can be shown, the gap, and the input the gap is most sensitive to, for eight open problems (O4, O9, O15, O16, O17, O19, O20, O21). `scripts/ledger.py` prints it (`python ledger.py G`, or `python ledger.py O20`). Shared calculations are in `scripts/ckdt/`, with tests in `scripts/tests/`; this is the start of the Phase C rebuild. When an entry changes, edit the ledger in the same turn.
+
+**Question.** How much does mode G's own collapse warm the layer that converts (O20)?
+
+**Method.** The layer that converts is tied to the drop: thickness = drop / (d/(1+d)) for a density gain d (Section 4.3). The energy is the gravitational energy of the column sinking above it (2800 kg/m³, Moho 39 km, counted to the middle of the layer). All of it is assumed to stay in the layer (3000 kg/m³, 1000 J/kg/K, assumed).
+
+| Density gain | Whole layer heated | All heat in 30% of it | All heat in 10% of it |
+|---|---|---|---|
+| 10% | 30 K | 101 K | 302 K |
+| 15% | 44 K | 148 K | 443 K |
+| 20% | 57 K | 191 K | 572 K |
+
+(0.5 km drop. For 0.8 and 0.9 km at 10%, the whole-layer value is 29 and 28 K.)
+
+**Findings.**
+1. **The warming hardly depends on the size of the drop.** A bigger drop releases more energy but needs a thicker layer to convert.
+2. **A thin-layer figure does not apply to mode G.** The earlier Section 37 estimate of 60-110 K for a 3 km layer assumed the layer could be chosen separately from the drop; at 10% denser a 3 km layer gives only about 0.27 km of drop.
+3. **Concentration is the lever.** Spread evenly the warming is small; in narrow zones, like the fluid-fed shear zones of Section 17.8, it could reach hundreds of K. Nothing here shows that it concentrates that way. **Corrected in Section 44:** concentrating the heat warms only the share that holds it, so it does not help the drop.
+4. **Conduction cannot pass the heat on.** It reaches about 3.6 m in 150 days. The next block must be reached by stress or fluid (O4), or make its own heat as it deforms. The same distance means zones only a few metres thick would lose part of their heat sideways during the Flood.
+
+**Limits.** Upper limit: not all the released energy need end up in the converting layer. Reaction enthalpy is not included. The starting temperature is unknown (P10), so whether 30 K is enough cannot be said.
+
+**Verdict: Unresolved.** Mode G supplies a modest amount of its own heat. Whether it is enough depends on the starting temperature and on how concentrated the deformation is. No Section 28 verdict changes.
+
+---
+
+## 40. Toy cascade: what a chain of collapsing blocks would need (O4) (2026-12-14, TOY MODEL)
+
+**What it is.** A grid of equal blocks (`scripts/ckdt/cascade.py`, run with `python cascade.py`). A share of the blocks is *ready* (has the rock and water to collapse); the rest never collapse. Each ready block has a strength drawn evenly from 0 to 1. It collapses when *nudge* (a load on every block at once) plus *push* (the load from each collapsed neighbour, times their number) reaches its strength. It is not a physical model: none of the three inputs is measured. It shows what they would need to be.
+
+**Results** (share of all blocks collapsed, 200 x 200 grid, mean of 5 random grids, seed 1656):
+
+| Start | Ready share | Push per neighbour | Covered |
+|---|---|---|---|
+| 1 block | 0.85 | 0.5 | 11% |
+| 1 block | 0.95 | 0.5 | 76% |
+| 1 block | 1.00 | 0.4 | 1% |
+| 100 blocks | 0.95 | 0.5 | 95% |
+| Nudge 0.01 everywhere | 1.00 | 0.4 | 82% |
+| Nudge 0.05 everywhere | 0.95 | 0.4 | 85% |
+| Nudge 0.20 everywhere | 0.95 | 0.3 | 88% |
+
+**Findings.**
+1. **The ready share sets the ceiling.** Lowering 74-83% of the land (Section 35) needs at least that share ready, however hard the push.
+2. **It is close to all or nothing.** Below a threshold the chain dies within a few blocks; above it, it crosses most of the grid.
+3. **Slow, fast, slow.** With one starting block at ready 0.95 and push 0.5, four of five grids built up slowly, peaked in the middle and tailed off. The fifth died after 3 steps.
+4. **One start is very demanding:** ready about 0.95 or more, and each collapsed neighbour adding about half the largest strength.
+5. **A nudge everywhere lowers the bar** and finishes in fewer steps: it works as many starting points at once. A larger nudge allows a smaller push.
+6. **Time.** With one start the chain takes about 290 steps on this grid (blocks about 70 km across), so about half a day per step to finish in 150 days. The step count of a single-start chain roughly doubles when the blocks are half as wide; with a nudge it grows little.
+
+**On "everything ready at once".** This is the nudge case, and it is not a dead end. It needs two things that are not shown. (a) Blocks that are close to failing yet stand for the 1,656 years before the Flood: the toy starts with no load and assumes this. (b) A source for the nudge. For mode S, the antigorite breakdown temperature is a mineral property and cannot have been different (P3, P4), but the pre-Flood temperature at the Moho is unknown (P10) and could have been nearer that limit. That would be a stated initial condition, not a result: radiogenic heating over 1,656 years warms the rock by only about 0.01 K, so the state could not have built up in that time.
+
+**Limits.** Square grid, four neighbours, equal blocks, load passes only to direct neighbours and never fades. Real stress spreads farther, which would likely change the thresholds. Strengths are uncorrelated between neighbours. Nothing ties a step to a length of time.
+
+**Verdict: Unresolved.** The model turns O4 into two requirements: a ready share of at least about 0.75 (nearer 0.95 from a single start), and either a strong push or a nudge applied widely. No Section 28 verdict changes.
+
+---
+
+## 41. How much push one collapsing block gives its neighbour (O4) (2026-12-14, FIRST PASS)
+
+**Question.** Section 40 used an invented push. What does a collapsing block really put on the block beside it?
+
+**Method.** `scripts/ckdt/stress.py`. The block is a flat strip 72 km wide (the toy's block size) that closes by the 0.5 km drop. In an elastic solid with no free surface this is two edge dislocations at its ends, which gives the added compression in the plane of the layer at distance x beyond the edge: G d / (2 pi (1 - nu)) x (1/x - 1/(x + W)). G = 40 GPa and nu = 0.25 are assumed.
+
+| Distance beyond the edge | Added compression |
+|---|---|
+| 5.5 km | about 700 MPa |
+| 18 km | 190 MPa |
+| 36 km (middle of the neighbour) | 80 MPa |
+| 72 km (its far side) | 29 MPa |
+| 144 km (two blocks away) | 10 MPa |
+
+Averaged over the neighbour (from 5.5 km out, half the layer thickness): **about 125 MPa of compression, about 100 MPa of added pressure**. For blocks 36-144 km wide and G of 30-70 GPa the pressure change is 50-270 MPa.
+
+**What that is in the toy's units** depends on what decides when a ready block goes.
+
+| If a block waits on | Spread of "strength" | Push per neighbour | Reading |
+|---|---|---|---|
+| Pressure to run the reaction | about 0.86 GPa, the width of the garnet-granulite transition (34.8, measured at 1,100 °C) | **about 0.12** (0.06-0.31) | Weak. With ready share 0.95 the toy needs a nudge of about 0.45 (some 0.4 GPa) to cover 74% |
+| A fracture that lets fluid in | not known. Earthquake stress changes are a few MPa (from memory) | could be far above 0.5 | Strong, if blocks are already near breaking and water is there |
+
+**Findings.**
+1. **The push is large as a mechanical load** and reaches past the next block, though weakly. It is strongest at the edge, where it could crack rock.
+2. **It is small as a way to force the reaction by pressure alone.**
+3. **So the cascade more likely works through cracking and fluid than through pressure.** This is an inference; the fracture strength of a primed block is unknown.
+
+**Limits.** No free surface (the block is about twice as wide as it is deep, so this is a large error, and probably overstates the push). No fault at the block edge. A strip, not a square block. Elastic rock; hot lower crust would relax some of the stress. The sideways pull from the shrinking layer is not included. The 0.86 GPa spread is at 1,100 °C, hotter than the Moho is likely to have been.
+
+**Verdict: Unresolved.** Section 40's push is now about 0.1 for the pressure route. The fracture route has no number. No Section 28 verdict changes.
+
+*The missing number for the fracture route is in Section 49.5.*
+
+---
+
+## 44. Do shear zones concentrate enough heat for mode G? (O20, O17) (2026-12-15, FIRST PASS)
+
+**Question.** Section 39 found about 30 K of warming over the converting layer, or about 300 K if all the heat lands in a tenth of it. Do narrow shear zones deliver that?
+
+**Source read.** Kaatz et al. (2021), *Tectonics* 40, e2020TC006572 (open access, text read): two mapped outcrops on Holsnøy. Their ages, and the strain rate they borrow to set a fluid diffusivity, are not used (P1). Zertani et al. (2019), the island-wide map, could not be read (access refused), so there is no area-wide converted fraction.
+
+**What is mapped**
+| | Outcrop A (earlier stage) | Outcrop B (later stage) |
+|---|---|---|
+| Unreacted granulite | 69% | 58% |
+| Eclogite in shear zones | 17% | 23% |
+| Eclogite formed without shearing | 14% | 16% |
+| Mean shear zone width | 0.5 m | 1.3 m |
+| Spacing / width | about 4.2 | about 1.6-2.6 |
+
+The zones widen as they deform, and the authors conclude that this needs a continuous or repeated fluid supply. Zones up to a few hundred metres wide and almost fully converted areas exist elsewhere on the island.
+
+**Findings**
+1. **Outcrop-scale zones do not keep their heat.** They are about 2-3 m apart (my arithmetic from the table), and heat conducts about 3.6 m in 150 days. It would even out across the network.
+2. **Wide zones keep it, but energy is conserved.** A tenth of the layer at about 300 K converts hot only that tenth, about 0.05 km of the 0.5 km drop. The average over all converted rock cannot exceed the 30 K of Section 39. A moving front does not carry the heat forward: at metres per day it far outruns conduction.
+3. **At Holsnøy the control is fluid.** Conversion follows the water, and part of it happens with no shearing.
+4. **The fluid must get very close to all the rock.** Distance reached is about sqrt(D t) for t = 150 days (diffusion only). With D = 2×10⁻⁸ m²/s (Li in free fluid, Section 17.8) it is about 0.5 m; with D about 10⁻¹² m²/s (wet grain boundaries, quoted by Kaatz et al.) about 4 mm. So water-carrying cracks must be about 1 m apart, or closer, through a layer 5.5 km thick.
+
+**Limits.** These rocks went to eclogite at about 700 °C and 2 GPa, not to garnet granulite near 1.07 GPa. Two small outcrops of incipient conversion. Pressure-driven flow can be much faster than diffusion and is not computed. Reaction enthalpy is not included. A small hot share could still matter as a trigger.
+
+**Verdict: Unsupported** that shear zones give mode G more useful warming. Mode G is not ruled out: it needs a starting temperature at which fluid alone runs the reaction (not sourced as a curve, P10), and a way to get fluid through the layer (O17). No Section 28 verdict changes.
+
+---
+
+## 45. Can water reach every metre in time? (O17) (2026-12-15, FIRST PASS, ASSUMED INPUTS)
+
+**Question.** Section 44 found, by diffusion alone, that water-carrying cracks must be about 1 m apart. Can pressure-driven flow do it?
+
+**Method.** `scripts/ckdt/flow.py`. A wetting front filling the rock as it goes: distance = sqrt(2 k dp t / (mu phi)), t = 150 days. Water viscosity mu = 1.1×10⁻⁴ Pa s (IAPWS, 1 GPa, 700 °C, computed). Excess water pressure dp = 100 MPa (assumption). Water taken up per volume of rock, phi = 0.003 (pores only, the porosity of Section 17.8), 0.006 (plus about 0.1 wt%) or 0.03 (about 1 wt%). Garnet granulite holds no water in its main minerals, so the low end may apply to mode G (inference).
+
+**1. From a crack into a block: probably yes.**
+| Permeability of the uncracked rock | Distance in 150 days (phi 0.003 / 0.006 / 0.03) |
+|---|---|
+| 8×10⁻²⁴ m² (lab, intact gabbro, low end) | 0.25 / 0.18 / 0.08 m |
+| 2×10⁻²² m² (lab, intact gabbro, high end) | 1.3 / 0.9 / 0.40 m |
+| 8×10⁻²⁰ m² (mean crust curve at 39 km) | 25 / 18 / 8 m |
+
+To cover 0.5 m the rock needs about 3×10⁻²³ to 3×10⁻²² m². That is inside the lab range or just above it, so cracks would be about 0.2-3 m apart on lab values and much farther apart if the rock in bulk is as leaky as the crust curve. The lab values are at up to 25 MPa effective pressure on intact gabbro, not hot granulite.
+
+**2. Down the main cracks through 5.5 km: needs open cracks.** The bulk permeability needed is about 4×10⁻¹⁵ to 4×10⁻¹⁴ m². The crust curves at 39 km give 8×10⁻²⁰ (mean) and 3×10⁻¹⁷ (disturbed), 150 to 500,000 times less. But the need is met by hairline cracks: about 0.04-0.08 mm wide every metre, or 0.2-0.4 mm every 100 m (cubic law). The question is whether such cracks open and stay open at about 1 GPa, which takes water pressure close to the rock pressure. Lower-crustal earthquakes (Section 33) show rock can break there; they do not show a connected network.
+
+**3. The amount of water is a new limit.** The layer under 74% of Pangea is about 8.6×10⁸ km³ of rock. Filling it takes about **3×10⁶ km³** (pores only), 5×10⁶ km³, or **2.6×10⁷ km³** (1 wt%). The net shallow water is only about 3×10⁷ km³ (Section 35), so if the reaction locks up 1 wt% and that water is the source, most of the flood water is gone.
+
+**Porosity feedback** (Section 17.1) helps: the reacted rock shrinks, which opens pores, and closing them can push the same water on into unreacted rock. It is not computed. Pores left open would also mean no drop. The reaction must start before it can help.
+
+**Limits.** One-dimensional flow, constant permeability, no capillary effects, no water consumed beyond phi, no time for the cracks to form. dp could be higher or lower by a factor of 10, which scales distance by about 3. Fracture energy is not computed.
+
+**Verdict: Unresolved.** Transport is no longer ruled out by rate: the last metre is plausible and the main supply needs only hairline cracks. It now rests on three things not shown: a crack network through the layer under most of Pangea, water at near rock pressure at 35-42 km, and a source for 3×10⁶ to 3×10⁷ km³ of it. No Section 28 verdict changes.
+
+**Sources.** Manning & Ingebritsen 1999; Ingebritsen & Manning 2010 (*Geofluids*); Trimmer, Bonner, Heard & Duba 1980 (*JGR* 85, B12). All from search summaries; the papers were not opened.
+
+*Superseded for hornblende-bearing rock (Section 49): the water is already in the rock, so neither the delivery nor the amount in part 3 is needed.*
+
+---
+
+## 46. The "fountains of the great deep" as the water at the Moho (moved to Section 38, DE-16)
+
+Not adopted: it needs water sealed below the Moho layer as an unprovable starting condition (owner's decision, 2026-12-15). O17 has no source.
+
+---
+
+## 48. Reflection and receiver-function search for a double Moho under cratons (O19, O15) (2026-12-15, SEARCH AND TWO PAPERS READ)
+
+**Question.** Section 47: mode S should leave a 1.5-1.7 km layer (Vp about 7.7-7.8 km/s) under the crust, seen as a double Moho.
+
+**Read.** Abbott, Mooney & VanTongeren 2013, *Tectonophysics* 609 (review of Archean craton Mohos) and James 2003, *The Leading Edge* (Kaapvaal project). Their ages are not used (P1); the grouping "undisturbed Archean" is theirs. Kennett & Saygin 2015 (Australia, reflection profiling) could not be read (access refused).
+
+**What they show**
+| Item | Finding |
+|---|---|
+| Kaapvaal near Kimberley | Crust-mantle transition **less than 0.5 km**, Moho flat within 1 km (Niu & James 2002, as given by James 2003) |
+| Central Kaapvaal reflection profiles | Locally flat, sharp Moho; refraction gives a 1-3 km transition (Durrheim & Green 1992, as given by Abbott et al.) |
+| Undisturbed Kaapvaal and Zimbabwe cratons | Sharp Moho, few internal boundaries, **no high-velocity lower crust**; lowermost crust near Kimberley is felsic to intermediate (about 2.86 g/cm³) |
+| Younger Archean crust | About 67-74% has a sharp, flat Moho |
+| Australia | A review reports a double Moho in several Precambrian places, including Yilgarn margins, read with underthrusting (search summary only; spacing unknown) |
+
+**Reading**
+1. **Mode S leftover.** A 1.5 km talc-olivine layer should not fit inside a transition under 0.5 km. Near Kimberley it appears to be absent. The refraction figure of 1-3 km is looser and would not exclude it.
+2. **Mode G leftover.** Converted mafic lower crust should be fast and dense. Where these authors looked, it is absent. This also differs from the CRUST1.0 values of Section 19 (2.9-3.0 g/cm³ over 8-15 km).
+3. **Elsewhere is open.** Disturbed and off-craton areas have diffuse or complex Mohos, the Fennoscandian Shield has high-velocity lower crust (Section 15.1), and the Australian double Mohos are unread.
+
+**Limits.** One well-studied region carries most of the weight. Strong talc anisotropy could raise its speed toward mantle values and hide the lower boundary. The resolution behind "less than 0.5 km" was not checked in Niu & James.
+
+**Verdict: Unsupported** for a leftover layer under undisturbed Kaapvaal, from mode S or mode G. *(Corrected in Section 49.3: up to 13-32% of the land needs no drop, so this does not follow.)* Since the Flood must cover all land, a craton with neither leftover needs another explanation (mode X removes material and would leave a sharp Moho, but is untested). Section 28 verdicts are not changed here; O15 and O19 should be re-judged.
+
+---
+
+## Appendix. Front matter as it stood before 2026-12-21
+
+Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.
+
+#### (old) 1. Purpose and goal
+
+**Purpose.** Show one physically possible way Noah's Flood could have covered all the land without Baumgardner's Catastrophic Plate Tectonics (CPT) and its "heat problem" (runaway subduction and rapid making of new ocean floor, which put 10²⁸-10²⁹ J into the ocean in about a year and boil it).
+
+**Goal.** Demonstrate how the whole Earth could flood by **disrupting, compressing, fracturing or scouring the Moho layer** until the cratons and the rest of the land above it subside below sea level. The keels below (150-250 km today) are not touched (P9). The subsidence equals the thickness the layer loses under the land, because the keel does not move.
+
+**The four ways the layer can lose thickness (Section 4):**
+| Mode | What happens at the Moho | Thickness lost | Status |
+|------|--------------------------|----------------|--------|
+| **G. Compression by densification** | Mafic lower crust turns to garnet granulite (about 10% denser; up to 15-20% toward eclogite) | 9-17% of the converting layer | Unresolved (needs mafic lower crust, a fluid, a trigger) |
+| **S. Fracture and dehydration** | A serpentinized layer breaks down; cracks let the water out | 23-25% of the solid | Unresolved (needs the layer to exist, heat, an exit) |
+| **X. Scour (sideways extrusion)** | Weak Moho-layer material is squeezed or sheared out from under the land toward the ocean margins | whatever leaves the area under the land | Reopened, untested (Section 4.5) |
+| **F. Fracture as the trigger** | Lower-crustal earthquakes open fluid pathways and pass stress to the next block (the cascade) | none by itself; starts G or S | Unresolved (Section 33: the physics is observed) |
+
+**What CKDT is for, and what it is not for.**
+- It is a flood (submergence) mechanism. It lowers land relative to sea level. It makes no ocean floor.
+- It is not a continent-making or drift mechanism. Moving the continents, making today's ocean floor and building the high peaks belong to DTAT (Section 5.2; Dead End DE-14 lists what was moved).
+
+#### (old) 4. The mechanism: collapse of the Moho layer
+
+##### (old) 4.1 Keels exist, and the collapse does not touch them
+- Hasterok et al. (2022) gives 114 craton polygons covering 4.08×10⁷ km² (8% of Earth, 24% of continental-province area). At 150-250 km thick (Pearson et al. 2021) that is 6.1-10.2×10⁹ km³. *(v2 5.5; checked against dataset)*
+- Seismic tomography and mantle xenoliths show cold, depleted peridotite roots 150-300+ km deep. *(v1 13.0; literature, not re-verified)*
+- Mechanisms that remove keel (the drip and Moho peeling) are Dead End DE-1. Every mode below acts between the crust and the keel and leaves the keel in place.
+
+##### (old) 4.2 How much subsidence is needed
+With Pangea covering 41.3% of the Earth (2.105×10⁸ km²), mean elevation 200 m and the highest ground 610 m, covering the highest ground by 15 cubits (6.86 m) needs **0.91 km** of uniform subsidence with no released water (839-980 m for 100-300 m mean elevation), ocean floor fixed. *(v2 3.4; Section 16)*
+
+Released water lowers that. **Only net water counts** (Section 35): water leaving rock under the ocean floor lets the floor settle and adds almost nothing. The net shallow supply is about **3×10⁷ km³** (continental groundwater 2.3×10⁷ km³, sourced, plus 0.5-1.6×10⁷ km³ net from oceanic serpentinite, assumed). With that:
+| Net water | Share of Pangea that must be lowered | Largest drop (at the highest ground) | Uniform drop |
+|-----------|--------------------------------------|---------------------------------------|--------------|
+| none | 100% | 0.61 km | 0.91 km |
+| 2.8-3.9×10⁷ km³ (net shallow) | **74-83%** | **0.50-0.53 km** | 0.78-0.82 km |
+Pre-Flood heights are spread 0-610 m (mean about 200 m), an invented distribution (Section 35.2). **Working target: about 0.5 km at the highest ground, about 0.8 km if the drop is uniform.** Water vented from the Moho layer itself (mode S) is under land and counts in full, but carries a heat cost (O21).
+
+##### (old) 4.3 Layer thickness each mode needs
+Subsidence = thickness lost. A density increase d shrinks a layer by d/(1+d).
+| Mode | Thickness lost | Layer that must convert, for 0.5 km | for 0.8 km | Available today (CRUST1.0) |
+|------|----------------|-------------------------------------|------------|-----------------------------|
+| G, 10% denser (garnet granulite) | 9.1% | 5.5 km | 8.8 km | craton lower crust median 12.5 km (8-15 km), 2.9-3.0 g/cm³ (Section 19); continental median 11.2 km (Section 34) |
+| G, 15-20% denser (toward eclogite) | 13-17% | 3.0-3.8 km | 4.8-6.2 km | as above |
+| S, serpentinite breakdown, water escapes | 23-25% | 2.0-2.2 km | 3.2-3.5 km | not shown to exist under cratons (O19) |
+| X, scour | all that leaves | 0.5 km of layer leaves from under the land | 0.8 km | depends on a weak layer (S or hot G) |
+
+##### (old) 4.4 Modes G and S: what each needs
+**G (compression by densification).** Mafic lower crust becomes about 10% denser as garnet grows and plagioclase goes. It is dry, so it vents no water and carries no ocean heat problem. The garnet-granulite transition is wide (about 0.34-1.2 GPa at 1,100 °C; Section 34.8), and the craton Moho sits at a median 1.07 GPa (Section 19), so the pressure is in the right range; the eclogite boundary (about 1.9 GPa for basic rock) is **not needed** (DE-5). Needs: a mafic fraction of about half or more of the lower crust (34.9 suggests craton lower crust may be less mafic); a fluid to start the reaction (O17; dry granulite stays unreacted until fluid arrives, Holsnøy); a trigger (O4); a temperature the reaction can run at, not yet sourced as a curve (Section 37.2 step 4).
+
+**S (fracture and dehydration).** A serpentinized layer at the crust base loses 23-25% of its solid volume when antigorite breaks down to forsterite + talc + water (Section 21.2). Subsidence happens only if the water leaves through cracks; if it stays, the layer swells 0-5%. Needs: the layer to exist (O19); a pre-Flood Moho below the antigorite limit (about 500-550 °C at 1.2 GPa in long runs, 570-625 °C in one-week runs) and a heat input to cross it (O20); an exit for the water; a way to shed the heat that the water carries (O21). Hydrogen and methane add at most about 2% (DE-9).
+
+##### (old) 4.5 Mode X: scour (reopened, untested)
+Section 21.1 dismissed sideways flow as "no net subsidence". That is true only if the material stays under the land. If weak Moho-layer material (serpentinite, or hot, partly reacted lower crust) is squeezed or sheared out from under the continents toward the margins and the ocean floor, the land drops by the thickness that leaves, and an ocean floor raised from below displaces water and raises sea level, which helps twice. Lateral flow of weak lower crust is documented on other timescales (lower-crustal channel flow), and the DTAT fixed-keel slip (DTAT Section 8) would shear this same layer. **Costs, all untested:** moving about 0.5-0.8 km of layer under 1.7×10⁸ km² of continent is about 10⁸ km³; doing it within the Flood needs a very low viscosity or a fractured, fluid-lubricated layer; the shear heat must stay deep (H3); where the material goes must match today's margins (P4). Status: **Unresolved, a candidate**. Old dismissal: DE-8.
+
+##### (old) 4.6 Trigger and cascade (mode F)
+A lower-crustal earthquake in cold, dry crust opens fluid pathways; the reaction starts; the layer shrinks, which keeps pathways open (porosity feedback) and loads the neighbouring crust; the next earthquake follows (Section 17.3, my synthesis from the cited findings). Lower-crustal rupture at 30-40 km is observed in cratonic Africa (Section 33), so the physics is available. Today's quiet cratons cannot test a Flood-time trigger (P10). Speed: the only measured analog is days to months of fluid flow through a decimetre-scale shear zone at about 820 °C (Section 17.8); the rate at 500-700 °C over a whole layer is unmeasured (K13).
+
+##### (old) 4.7 Heat of the collapse
+Crust sinking about 0.9 km releases about 1.5×10²⁶ J over all land (about 1.1 B; about 0.9 B for 0.8 km) at about 35 km depth, where conduction takes about 40 million years, so it passes H3 (Section 15.2). This heat is released in the deforming layer and is a candidate part of the heat that warms it (O20). For mode G it is at most about 30 K over the whole converting layer, and conduction cannot carry it to the next block within the Flood (Section 39).
+
+##### (old) 4.8 What the collapse must leave today (P4, P10)
+A layer at the crust base that is denser (G) or dehydrated (S) or thinner (X) where the collapse acted, with keels intact. Possible fingerprints: high-velocity lowermost crust (Fennoscandian Shield: Vp 7.3-7.4 km/s over more than 350 km, linked by its authors to 50-70% eclogitization; Section 15.1), reaction fronts or pseudotachylyte at Moho depth, magnetite left by serpentinite breakdown. CRUST1.0 densities are too uniform to test this (Section 36.3). Images: `images/01_collapse_overview`, `02_craton_vs_margin`, `03_cascade_loop`, `04_craton_moho_pressure` (image 02's "cold crust only" reading reflects the retired eclogite gate, DE-5).
+
+#### (old) 5. Companion mechanisms
+
+##### (old) 5.1 Released water (net, Section 35)
+| Reservoir | Gross | Net to sea level | Status |
+|-----------|-------|------------------|--------|
+| Continental groundwater to 2 km (Gleeson et al. 2016) | 2.3×10⁷ km³ | 2.3×10⁷ km³ | sourced; a present-day (post-Flood) size |
+| Ocean-sediment pore water (LaRowe et al. 2017: 8.46×10⁷ km³) | 6-8.5×10⁷ km³ | about 0 | sediment compacts and the basin gains the volume |
+| Serpentinized oceanic lithosphere (my assumption) | 5×10⁷ km³ | 0.5-1.6×10⁷ km³ | assumed |
+| Water vented from a continental Moho layer (mode S) | depends on the layer | full volume (it is under land) | heat-limited: about 6-9×10⁷ km³ fits B at 400-580 °C (Section 26.3) |
+Each 10⁸ km³ of net water saves about 330 m of uniform subsidence. Deep (transition-zone) water is too hot (H5). The shallow-ocean pre-Flood case needs 78% of the ocean underground and is not used. Water sources whose space is not ocean basin are the open lever (Section 37.2 step 3).
+
+##### (old) 5.2 Handoff to DTAT (note only)
+CKDT stops once subsidence and destabilization are done. DTAT takes over: new ocean floor (H9, old O1), moving the blocks (H10, old O2), recession and lasting uplift (old O12), the ten highest peaks (old O13), and the province note that stretching provides (DE-2). CKDT hands DTAT a cause for the submergence and the possible crack lines in Section 22; the meeting points are in Section 23.
+
+#### (old) 6. Energy and heat accounting for CKDT
+
+| Process | Energy | Depth of dissipation | Result |
+|---------|--------|----------------------|--------|
+| Released shallow water (lift from 10 km) | 2.3×10²⁵ J (0.16 B) | water column | Passes if source ≲ 5 km |
+| Collapse of the Moho layer (crust sinks 0.8-0.9 km) | about 1 B | about 35 km | Passes H3 |
+| Mode S: water vented from the Moho at 400-700 °C, per 1.3×10⁸ km³ | 1.6-2.6 B (IAPWS-95, Section 27.2) | surface and atmosphere | **Fails H5 unless capped** at 6-9×10⁷ km³ (O21) |
+| Mode X: shear heat of scour | not estimated | Moho | Open |
+Motion and new ocean floor (old rows: basal drag ≥ 350 B, new floor 456 B) are DTAT's (DE-14).
+
+#### (old) 7. Evidence check
+
+##### (old) 7.1 Supports
+- Keels exist and are large (4.1); cool xenolith geotherms say they are intact today. Consistent with P9 and with a collapse that leaves keels in place.
+- The craton lower crust is thick enough for mode G (8-15 km, median 12.5 km) and at the right pressure for garnet granulite (median 1.07 GPa) (Section 19).
+- Lower-crustal earthquakes at craton Moho depth are observed (Section 33).
+- A metastable dry gabbro that converts quickly once breached by fluid is documented (Section 17.8, days to months at 820 °C).
+- Energy released deep stays deep (Section 15.2).
+
+##### (old) 7.2 Cuts against
+- The net shallow water is only about 3×10⁷ km³, so most of the land must be lowered (Section 35).
+- No source of fluid at 35-42 km is identified (O17).
+- No serpentinized layer is known under cratons (O19).
+- Vented Moho water exceeds the heat budget unless capped (O21).
+
+##### (old) 7.3 The xenolith test (v1 13.6)
+Cool, conductive xenolith geotherms show no recent catastrophic heating where sampled, and fine depth structure appears at Siberian, Slave and Kaapvaal cratons. Kaapvaal samples reach only 150-200 km against a keel base of 220-240 km. The "ancient" reading in those papers is deep-time (P1); only the temperatures and compositions are used. Under P9 this supports the model: keels are intact today. Whether a collapse at 35-42 km would leave a heating signal at keel depth is open.
+
+#### (old) 9. Open problems register
+
+| ID | Problem | Why it matters | Where |
+|----|---------|----------------|-------|
+| O4 | **Trigger and cascade.** Candidate: a lower-crustal earthquake that opens fluid pathways; the volume loss keeps them open and the stress change triggers the next block. The physics is observed (lower-crustal earthquakes at 30-40 km in cratonic Africa); no link to a reaction is shown | Without a trigger there is no cascade | Sections 17, 33 |
+| O9 | **Net water.** Only about 3×10⁷ km³ of shallow water counts (groundwater sourced, serpentinite assumed). Water whose space is not ocean basin is needed to lower the burden | Sets how much land must drop (0.5 km at the highest ground, 0.8 km uniform) | Section 35 |
+| O15 | **The collapse itself.** Modes G, S and X are each possible and none is shown. G needs a mafic lower crust that converts; S needs a layer that is not shown to exist; X needs a very weak layer and a place for the material to go | The model's only P9-compatible mechanism | Sections 4, 15-21, 34 |
+| O16 | **Coverage of the margins.** Warm, stretched margins (18% of Pangea) have thinner lower crust. G may act there (it prefers hot crust), S probably not. Stretching would cover them but was withdrawn as a flood source (DE-2) | A global flood needs all land covered | Sections 16, 34 |
+| O17 | **Fluid at the crust base (35-42 km).** G starts only when fluid arrives. S starts by heating, but needs water beforehand to make the serpentinite and then an exit for the water it releases, through cracks held open at near rock pressure. No source or path to the Moho is identified; the slab analog (fluid trapped under the Moho until it breaches) needs a slab | G cannot start or spread without it; S has no layer to break down and no drop if the water stays | Sections 17.3, 17.7 |
+| O19 | **A serpentinized layer and an exit for its water** (mode S). Serpentinite forms where water meets mantle rock (forearcs, rifted margins), not known under cratons | Without it mode S has nothing to collapse | Section 21.4 |
+| O20 | **Heat to start the reaction.** The pre-Flood Moho temperature is not measurable (P10). Mode S needs it below the antigorite limit and then raised across it; G needs enough heat for the reaction to run. Candidate source: the collapse's own released energy (4.7): for mode G at most about 30 K over the converting layer, about 300 K if it all lands in a tenth of it; it cannot reach the next block by conduction (39). For mode S the collapse pays for only about 23-48% of the dehydration heat (42). Counter-cost for S: dehydration absorbs heat (not yet sourced) | Without heat neither G nor S starts | Sections 21.2, 24.6, 37.2 |
+| O21 | **Heat of water vented from the Moho** (mode S). Water leaving at 400-700 °C carries 1.6-2.6 B per 1.3×10⁸ km³; narrow cracks cool it by 0.08%; steam moves the heat to the atmosphere but does not remove it. Fix: cap Moho water at 6-9×10⁷ km³ and take more subsidence from the collapse. No cooler source found | Without it a deep-water flood overheats the ocean | Sections 26, 27, 32 |
+| O11 | Post-Flood ice age (P8) and the 40-day rain | Not modelled; separate study (27.5) | v2 Phase 9 |
+Moved to DTAT: O1, O2, O12, O13 (DE-14). Retired: O18 as an eclogite gate (DE-5). Removed with the drip: old O3, O5-O8, O10 (DE-1).
+
+#### (old) 11. Follow-on phases
+
+**The live next-steps list is Section 37.** Phases A (attributes, Section 14) and B (claims, Section 28) are done.
+
+##### (old) Phase C: Rebuild the Python math files
+One clean package with a shared `sphere.py`, one script per calculation, fixed seed (1656), unit tests, and a single `run_all.py`. Cover: heat budget (3.2), net water budget (4.2, 35), the layer thickness for each mode (4.3), the energy table (6), the vent-water heat (26-27). Scripts that only serve Dead Ends are not rebuilt (see `scripts/README.md`).
+
+##### (old) Phase D: Resolve conflicting claims
+Work through Section 8 row by row; state the evidence for both sides, pick one, record why.
+
+##### (old) Phase E: Solve outstanding issues
+In this order: O9 (net water), O15 with O17 and O20 (the collapse, its fluid and its heat), O4 (trigger), O16 (margins), O21 (vent heat), O11 (ice age). For each, propose a mechanism that passes H1-H6, H8 and H11, or say plainly that it fails.
+
+#### (old) 12. Key numbers (cheat sheet)
+
+| Item | Value |
+|------|-------|
+| Heat budget B | 1.4×10²⁶ J (40 °C ocean) |
+| Cratons | 114 polygons, 4.08×10⁷ km² (24% of continental area) |
+| Subsidence with no water | 0.91 km uniform; 0.61 km at the highest ground |
+| Net shallow water | about 3×10⁷ km³ (gross 1.3×10⁸) |
+| Subsidence with net water | 0.50-0.53 km at the highest ground over 74-83% of Pangea; 0.78-0.82 km uniform |
+| Subsidence saved per 10⁸ km³ of net water | about 330 m (uniform) |
+| Craton Moho: median depth, pressure | 39.0 km, 1.07 GPa (CRUST1.0; Section 19) |
+| Craton lower crust: thickness, density | 8-15 km (median 12.5), 2.9-3.0 g/cm³ (Section 19) |
+| Garnet-granulite transition (basic rock, 1,100 °C) | about 0.34-1.2 GPa, gradual (Section 34.8) |
+| Mode G layer needed (10% denser) | 5.5 km for 0.5 km, 8.8 km for 0.8 km |
+| Mode S: solid volume lost, water released, layer needed | 23-25%; 10.7 wt%; 2.0-3.5 km (Section 21.2) |
+| Antigorite limit at 1.2 GPa | 500-550 °C (long runs); 570-625 °C (one-week runs) |
+| Measured Moho temperatures (xenoliths, time of eruption) | below 400 °C (Siberia), 500-600 °C (Tanzania), above 650 °C (Mozambique Belt) (Section 24.6) |
+| Heat in 1.3×10⁸ km³ of Moho water cooled to 40 °C (400 / 500 / 580 / 700 °C start) | 1.6 / 1.9 / 2.2 / 2.6 times B (Section 27.2) |
+| Moho water that fits B | 6-9×10⁷ km³ (400-580 °C) |
+| Collapse heat | about 1 B at about 35 km (passes H3) |
+| Province-boundary reach (crack lines) | 89% of continental area within 250 km of a boundary (Section 22) |
+
+#### (old) 13. Sources and provenance
+
+- `Noah's Pangea v1/Theories.md` and `Model.md` (Phase 13, sections 13.0-13.8). Mixed provenance; some files are local and some mainstream-model-dependent.
+- `Noah's Pangea v2/Model.md`, `data/`, `model/`, `sources/README.md` (S01-S23). Clean-room; raw data unmodified; Hasterok et al. 2022 provinces and cratons, ETOPO 2022, Mortimer et al. 2017, Hirth and Kohlstedt 2000.
+- Literature named in v1 and v2 and not yet re-read in full: Pearson et al. 2021, Wang, Liu and Zhou 2022, Liu et al. 2022 (*Geology* 50:891), Jollands et al. 2017/2018, Gleeson et al. 2016, Bird 1978/1979.
+- Numbers marked "my estimate" in v2 or "assumption" here are placeholders for Phase A.
+- `scripts/`: the working scripts behind the images and the arithmetic in Sections 14-19 (see `scripts/README.md`). Phase C will replace them with a tested package.
+
+#### (old) 37. Next steps and pending decisions (present this section when asked "what's next?")
+
+Update this section whenever a step is done or a decision is made. The rest of the spec is the record; this section is the live list.
+
+##### (old) 37.1 Decision taken: the thermal state at depth
+Option **D constrained by A** is adopted. Each mode states the Moho temperature it needs, and only the measured xenolith values (Section 24.6) are compared with it, read as post-Flood or time-of-eruption values (P10). The steady-state maps are Dead End DE-6; **option B (steady state as a created condition) is the way to resurrect them**, and it is the owner's call if wanted. The options:
+| Option | Assumes | Allows | Cost |
+|---|---|---|---|
+| A. Direct measurements only | Moho temperature is what the xenoliths show | Consistent with H3 | Known at three or four sites |
+| B. Steady state as a created condition | The Earth was created in a steady thermal state | Restores DE-6 | A new premise about created appearance of age; may sit awkwardly with P3; H3 stays inconsistent with the equilibrium it assumes |
+| C. A young, non-steady profile | An initial profile plus 6,000 years of conduction | A real thermal model | The initial profile is unknown |
+| **D. Moho temperature as a requirement (adopted, with A)** | Each mode states the temperature it needs | Uses only checkable data; sets no premise | Gives requirements, not predictions |
+
+##### (old) 37.2 Steps, in order
+1. **Heat and trigger of the cascade (O20, O4).** Done so far: mode G's own collapse warms its converting layer by at most about 30 K (Section 39); mode S's collapse releases only about a third of the heat its dehydration absorbs, so it cannot spread on its own heat (Section 42); the toy cascade (Section 40); the push on a neighbour, about 100 MPa, weak for forcing the reaction, possibly strong for cracking (Section 41).
+   - **Shear zones, mode G, checked (Section 44):** concentration does not raise the useful warming. Heating a tenth of the layer to about 300 K serves only that tenth (about 0.05 km of drop). Over the whole layer it stays about 30 K.
+   - **Next for mode G, fluid (O17):** the fluid has to reach rock about every 1 m or closer within 150 days. Pressure-driven flow can (Section 45), if open hairline cracks run through the layer. Still open: whether such cracks form and stay open, porosity feedback (not computed), and a source for 3×10⁶-3×10⁷ km³ of water at 35-42 km. Water sealed below the layer since before the Flood is not adopted (DE-16), so O17 has no source.
+   - **Next for O4:** what load cracks a primed block and lets fluid in, the free-surface correction to Section 41, and what could nudge all of Pangea at once.
+   - **Magma plus snap (O4, O20), heat half checked (Section 43):** for mode S the magma sheet is about 0.3 km (0.16-0.5 km), and its lift leaves only about 0.19 km of the 0.5 km drop; a 0.5 km net drop needs about 5.8 km of serpentinite, and in the high-heat case none is enough. Still open: the snap half (an earthquake cracking primed rock, Section 41), the same check for mode G (which needs warming, not dehydration heat), and the source of the magma (P3).
+2. **Water not under the ocean floor (O9, Section 35.6):** deeper continental pore and fracture water, hydrous minerals in continental crust, the Moho water of mode S within its heat cap, and raising sea level by displacing water (a sea floor raised from below by mode X). Look for a global inventory of oceanic-crust water and read LaRowe et al. 2017.
+3. **Mode X (scour), first pass:** the viscosity or fracture state needed to move about 10⁸ km³ of Moho-layer material out from under the land within the Flood, its shear heat (H3), and where it would have to go (today's margins, P4). Link to DTAT's fixed-keel slip.
+4. **Mode G:** source the garnet-granulite transition for gabbro as a curve at 500-900 °C, and the mafic fraction of craton lower crust (Sections 34.7-34.9).
+5. **DE-2 review (margins, O16):** decide whether stretching comes back as the margin flood source, at its stated cost of 60-147 m more for the interior. Owner's decision.
+6. **Look for a collapse fingerprint** in cratons today (searched for modes S and G, not found under undisturbed Kaapvaal, Sections 47-48): high-velocity or dense lowermost crust, reaction fronts or pseudotachylyte at Moho depth, magnetite from serpentinite breakdown, fractures along province boundaries (Sections 4.8, 22, 33).
+7. **Check DTAT Section 12** and its Moho-temperature item against DE-6 (DTAT file, not edited so far), and DTAT's acceptance of the items in DE-14.
+8. **Phases C, D and E as in Section 11.**
+9. **Section 1 decision:** when steps 1-4 are done, state whether CKDT is a full answer (a mechanism shown to cover the land) or a partial one (flood geometry and heat analysis with candidate mechanisms).
+Dropped as Dead Ends, do not reopen without meeting their resurrect condition: the eclogite boundary at 500-600 °C (DE-5), the Matsuishi OCR (DE-9). Chlorite and brucite limits for a cooler water source matter only under O21, if mode S is pursued.
+
+##### (old) 37.3 Where the model stands (one line each)
+- One family of mechanism is left that satisfies P9: collapse of the Moho layer, by densification (G), dehydration through fractures (S) or scour (X), triggered by lower-crustal fracture (F). None is shown. Seismic results under undisturbed Kaapvaal show no leftover of modes G or S there (Section 48).
+- Net shallow water is about 3×10⁷ km³, so about 0.5 km of drop is needed at the highest ground over 74-83% of Pangea (0.8 km uniform).
+- Mode G is the leading mode: the craton lower crust is thick enough and at the right pressure; it needs a mafic lower crust, a fluid and a trigger. It vents no water, so it carries no ocean heat problem.
+- The thermal state at depth is set by requirement (option D with A); the steady-state maps are Dead End DE-6.

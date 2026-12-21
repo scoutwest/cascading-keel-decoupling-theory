@@ -10,8 +10,8 @@ import shapefile
 from shapely.geometry import shape, Point
 from shapely.prepared import prep
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..")))
-D = os.path.join(HERE, "..", "data", "heatflow")
+ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..", "..")))
+D = os.path.join(HERE, "..", "..", "data", "heatflow")
 sf = shapefile.Reader(ROOT + "/Noah's Pangea v2/data/hasterok_2022/cratons.shp", encoding="latin-1")
 geoms = [shape(s.__geo_interface__) for s in sf.shapes()]; recs = sf.records()
 bnds = np.loadtxt(ROOT + "/Noah's Pangea v1/data/reference/crust1/crust1.bnds")

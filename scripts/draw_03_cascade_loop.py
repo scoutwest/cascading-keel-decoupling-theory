@@ -18,11 +18,11 @@ fig.suptitle("The cascade: how one collapse could trigger the next", fontsize=16
 
 W, H = 5.0, 2.1
 nodes = [
-    (9.0, 9.3, "1. LOWER-CRUSTAL EARTHQUAKE", "Cold, dry granulite fails (reported to start" + NL + "the process in the Bergen Arcs, Norway)", GREEN),
-    (14.6, 6.9, "2. FLUID PATHWAYS OPEN", "Faulting and fine fragments let fluid in;" + NL + "the reaction is limited by fluid supply", GREEN),
-    (12.8, 3.9, "3. ECLOGITIZATION BEGINS", "Denser eclogite, or garnet granulite if pressure is low;" + NL + "days to months of fluid flow in one study (820 C)", YELLOW),
-    (5.2, 3.9, "4. LAYER SHRINKS 9-17%, PORES OPEN", "Crust drops (my arithmetic); volume loss keeps" + NL + "the fluid pathways open (reported feedback)", YELLOW),
-    (3.4, 6.9, "5. STRESS CHANGE LOADS NEIGHBOURS", "The next earthquake follows nearby. Transfer in" + NL + "dry lower crust is my synthesis, unverified", RED),
+    (9.0, 9.3, "1. LOWER-CRUSTAL EARTHQUAKE", "Rock at 30-40 km breaks" + NL + "(such quakes are recorded in Africa)", GREEN),
+    (14.6, 6.9, "2. HORNBLENDE FREES ITS WATER", "Seen in Jijal, Pakistan and in the laboratory;" + NL + "that a quake starts it is my inference", YELLOW),
+    (12.8, 3.9, "3. GARNET GROWS", "At 1.0-1.1 GPa and about 800 C;" + NL + "8 days in the laboratory, on powdered rock", GREEN),
+    (5.2, 3.9, "4. LAYER SHRINKS 5-12%", "Land above drops about 0.5 km" + NL + "(my arithmetic)", YELLOW),
+    (3.4, 6.9, "5. STRESS CHANGE LOADS NEIGHBOURS", "About 100 MPa on the next block: enough if" + NL + "blocks differ by 100 MPa or less, unverified", RED),
 ]
 boxes = []
 for (x, y, title, sub, col) in nodes:
@@ -43,30 +43,30 @@ arrow((14.0, 5.8), (13.4, 5.05), -0.2)
 arrow((10.2, 3.9), (7.8, 3.9), 0.0)
 arrow((4.8, 4.9), (3.9, 5.8), -0.2)
 arrow((3.8, 7.95), (6.4, 9.0), -0.25)
-ax.text(2.6, 8.9, "repeats" + NL + "across the craton", ha="center", va="center", fontsize=9.5, style="italic", color="#444")
+ax.text(2.6, 8.9, "repeats" + NL + "under hot lower crust", ha="center", va="center", fontsize=9.5, style="italic", color="#444")
 
 # centre
 ax.add_patch(FancyBboxPatch((6.3, 5.2), 5.4, 2.1, boxstyle="round,pad=0.05,rounding_size=0.25", fc="#fff3e0", ec="#6b3a00", lw=2.5, zorder=3))
 ax.text(9.0, 6.95, "RESULT", ha="center", va="center", fontsize=11, fontweight="bold", color="#6b3a00", zorder=5)
-ax.text(9.0, 6.3, "Crust drops 0.48-0.91 km (0.30-0.57 mi);" + NL + "the ocean covers the land", ha="center", va="center", fontsize=10.2, zorder=5)
+ax.text(9.0, 6.3, "Highest ground drops 0.5 km (0.3 mi);" + NL + "the ocean covers the land", ha="center", va="center", fontsize=10.2, zorder=5)
 ax.text(9.0, 5.5, "keel untouched (P9)", ha="center", va="center", fontsize=9.3, style="italic", zorder=5)
 
 # needs box
 ax.add_patch(FancyBboxPatch((0.4, 0.35), 8.2, 1.15, boxstyle="round,pad=0.05,rounding_size=0.15", fc="#f1f1f1", ec="#999", lw=1.5, zorder=3))
-ax.text(4.5, 0.92, "Needs: cold, dry, brittle lower crust (cratons only, margins uncovered: O16);" + NL +
-        "fluid at the crust base, 35-42 km deep (source unresolved: O17);" + NL + "and enough eclogite driving force there (O18)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
+ax.text(4.5, 0.92, "Needs: a crust base near 800 C (O20);" + NL +
+        "mafic rock with about 5-20% hornblende, 4-11 km thick (O15);" + NL + "blocks of similar strength (O4)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
 
 # legend
 lx, ly = 9.2, 0.35
 ax.add_patch(FancyBboxPatch((lx, ly), 8.4, 1.15, boxstyle="round,pad=0.05,rounding_size=0.15", fc="white", ec="#999", lw=1.5, zorder=3))
-for k, (col, txt) in enumerate([(GREEN, "reported in the literature (search summaries, not full papers)"),
+for k, (col, txt) in enumerate([(GREEN, "reported in the literature (abstracts and summaries)"),
                                 (YELLOW, "single source, or partly my arithmetic"),
                                 (RED, "my synthesis, unverified")]):
     yy = ly + 0.92 - k * 0.33
     ax.add_patch(Rectangle((lx + 0.2, yy - 0.1), 0.35, 0.2, fc=col, ec="none", zorder=5))
     ax.text(lx + 0.7, yy, txt, ha="left", va="center", fontsize=9, zorder=5)
 
-fig.text(0.5, 0.012, "Schematic: timing is not shown. Evidence from Sections 15-17 of the model; the loop as a whole is my synthesis from the cited findings.",
+fig.text(0.5, 0.012, "Schematic: timing is not shown. Evidence from Sections 33, 41 and 49; the loop as a whole is my synthesis from the cited findings.",
          ha="center", va="center", fontsize=9.3)
 fig.savefig(os.path.join(OUT, "03_cascade_loop.png"))
 fig.savefig(os.path.join(OUT, "03_cascade_loop.svg"))

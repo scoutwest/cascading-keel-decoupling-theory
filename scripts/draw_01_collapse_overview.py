@@ -15,9 +15,9 @@ C_CRUST, C_KEEL, C_ASTH, C_WATER, C_SKY, C_LAYER = "#b08a5a", "#5b7aa6", "#e8a35
 
 # schematic units: 1.2 units = 35 km crust. Layer and subsidence drawn 7x too large.
 CR = 1.2
-L_PRE = 1.44      # 7.0 km drawn 6x
-L_POST = 1.25     # 6.1 km drawn 6x
-DROP = L_PRE - L_POST   # 0.19 -> 0.91 km drawn 6x
+L_PRE = 1.13      # 5.5 km drawn 6x
+L_POST = 1.03     # 5.0 km drawn 6x
+DROP = L_PRE - L_POST   # 0.10 -> 0.5 km drawn 6x
 KT = CR + L_PRE   # top of keel (does not move)
 KB = 4.9          # keel base (drawn compressed)
 BOT = 8.2
@@ -25,9 +25,9 @@ BOT = 8.2
 fig, axes = plt.subplots(1, 3, figsize=(18, 10.5), dpi=150)
 fig.suptitle("A thick Moho layer collapses to a thinner, denser layer, the crust drops, and the ocean covers the land",
              fontsize=15.5, fontweight="bold", y=0.985)
-titles = ["1. BEFORE" + NL + "Thick Moho layer, 7.0 km (4.3 mi)",
+titles = ["1. BEFORE" + NL + "Thick Moho layer, 5.5 km (3.4 mi)",
           "2. DURING" + NL + "Collapse spreads as a cascade",
-          "3. AFTER" + NL + "Layer 6.1 km (3.8 mi), crust down 0.91 km"]
+          "3. AFTER" + NL + "Layer 5.0 km (3.1 mi), crust down 0.5 km"]
 
 x = np.linspace(0.5, 9.5, 300)
 
@@ -74,7 +74,7 @@ for i, ax in enumerate(axes):
 
     # in-layer labels
     if i == 0:
-        ax.text(5, CR + L_PRE / 2, "THICK MOHO LAYER 7.0 km (4.3 mi)", ha="center", va="center", fontsize=9.5,
+        ax.text(5, CR + L_PRE / 2, "HORNBLENDE-BEARING ROCK 5.5 km (3.4 mi)", ha="center", va="center", fontsize=9.5,
                 fontweight="bold", color="white", zorder=9)
     elif i == 1:
         ax.text(2.4, CR + (L_POST) / 2 + DROP, "collapsed", ha="center", va="center", fontsize=9, fontweight="bold", color="white", zorder=9)
@@ -82,7 +82,7 @@ for i, ax in enumerate(axes):
         ax.annotate("", xy=(2.9, 5.9), xytext=(7.4, 5.9), arrowprops=dict(arrowstyle="-|>", color="k", lw=2.5), zorder=9)
         ax.text(5.1, 6.4, "collapse front moves this way", ha="center", va="center", fontsize=9, zorder=9)
     else:
-        ax.text(5, CR + DROP + L_POST / 2, "COLLAPSED LAYER 6.1 km (3.8 mi)", ha="center", va="center", fontsize=9.5,
+        ax.text(5, CR + DROP + L_POST / 2, "GARNET GRANULITE 5.0 km (3.1 mi)", ha="center", va="center", fontsize=9.5,
                 fontweight="bold", color="white", zorder=9)
 
     # water
@@ -101,28 +101,25 @@ for i, ax in enumerate(axes):
         ax.plot([0, 10], [0, 0], color="#1f6fb2", lw=2, zorder=6)
         ax.annotate("OCEAN", xy=(5, 0.1), xytext=(5, -0.5), ha="center", va="center", fontsize=13, fontweight="bold",
                     color="#0b3d6e", arrowprops=dict(arrowstyle="-|>", color="#0b3d6e", lw=1.8), zorder=9)
-        ax.text(5, -1.4, "Land 0.91 km (0.57 mi) lower; ocean covers a 0.61 km peak.", ha="center", va="center",
+        ax.text(5, -1.4, "Highest ground 0.5 km (0.3 mi) lower;" + NL + "with released ground water, all land is covered.", ha="center", va="center",
                 fontsize=10, zorder=7)
 
 # left depth scale on panel 1
 ax = axes[0]
 for y, t in [(CR, "Crust base" + NL + "depth 35 km (21.7 mi)"),
-             (KT, "Keel top (does not move)" + NL + "depth 42 km (26.1 mi)"),
+             (KT, "Keel top (does not move)" + NL + "depth 40.5 km (25 mi)"),
              (KB, "Keel base" + NL + "depth about 200 km (124 mi)")]:
     ax.plot([0.0, 1.1], [y, y], color="k", lw=0.8, ls="--", zorder=9)
     ax.text(-0.15, y, t, ha="right", va="center", fontsize=8.6, clip_on=False)
 
 fig.text(0.5, 0.135,
-         "Key numbers (15% density increase, eclogite, middle case):  subsidence = layer thickness lost = 7.0 km - 6.1 km = 0.91 km (0.57 mi), a 13% collapse   |   range: 5.5-10 km before, 9-17% collapse" + NL +
-         "With 1.3x10^8 km3 of shallow water released only 0.48 km (0.30 mi) is needed: 3.7 km before, 3.2 km after." + NL +
-         "Low end (garnet granulite, 10% denser, more likely at craton pressures): 10.0 km before for 0.91 km of drop, 5.3 km before for 0.48 km." + NL +
-         "UNTESTED: needs fluid-driven gabbro-to-eclogite change; speed at craton temperature is unmeasured (scaled: days to years).",
-         ha="center", va="center", fontsize=9.4, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
-fig.text(0.5, 0.032,
-         "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed. The keel is untouched, so the idea satisfies premise P9." + NL +
-         "The layer thicknesses are computed from the density change (Section 15.2), not measured. Reported high-velocity lower-crust bodies in the Fennoscandian Shield are 6-8 km thick." + NL +
-         "Likely acts only where the lower crust is cold (cratons); the warm margins are uncovered (O16)." + NL +
-         "Model crust is 35 km; the craton median Moho is 39 km at about 1.07 GPa, below the expected eclogite field (O18, Section 19).",
+         "Middle case: rock 10% denser, layer 5.5 km before and 5.0 km after, highest ground drops 0.5 km." + NL +
+         "Range: 5-14% denser, layer 4-11 km thick (Section 4.2). The rock's own hornblende supplies the water (Section 49)." + NL +
+         "NOT SHOWN: that the crust base was hot enough (about 800 C), or that this rock lay under most of the land.",
+         ha="center", va="center", fontsize=10.5, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
+fig.text(0.5, 0.045,
+         "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed." + NL +
+         "Keels exist only under cratons. Land already below about 80-110 m needs no drop.",
          ha="center", va="center", fontsize=9.5)
 
 fig.subplots_adjust(left=0.15, right=0.97, top=0.89, bottom=0.20, wspace=0.35)

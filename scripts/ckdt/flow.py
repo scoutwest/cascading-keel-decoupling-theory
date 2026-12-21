@@ -28,8 +28,3 @@ def crack_width(k, spacing):
 def crust_permeability(depth_km, disturbed=False):
     """Manning and Ingebritsen (1999) mean curve, or the 2010 disturbed-crust curve."""
     return 10 ** ((-11.5 if disturbed else -14) - 3.2 * math.log10(depth_km))
-
-
-def serpentinite_holding(fill, layer=5500.0, water_wt=0.13, rock_density=2600.0):
-    """Thickness (m) of serpentinite that holds the water to fill a layer (Section 46)."""
-    return fill * layer * 1000.0 / (water_wt * rock_density)

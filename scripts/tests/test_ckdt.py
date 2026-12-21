@@ -3,7 +3,7 @@ import unittest
 
 import ledger
 from ckdt import constants as c
-from ckdt import cascade, flow, heat, stress
+from ckdt import cascade, flood, flow, heat, mode_s, selfwater, stress
 
 
 class HeatTests(unittest.TestCase):
@@ -45,7 +45,7 @@ class FlowTests(unittest.TestCase):
         self.assertLess(flow.reach(2e-22, 0.006, seconds=years), 100)
 
     def test_water_store_is_thinner_than_the_mode_s_layer(self):
-        self.assertLess(flow.serpentinite_holding(0.03), 600)
+        self.assertLess(mode_s.serpentinite_holding(0.03), 600)
 
 
 class CascadeTests(unittest.TestCase):
@@ -77,34 +77,78 @@ class StressTests(unittest.TestCase):
 
 class DehydrationTests(unittest.TestCase):
     def test_collapse_heat_falls_short_across_the_range(self):
-        for latent in heat.DEHYDRATION:
-            self.assertLess(heat.collapse_share_of_sink(500, latent), 0.6)
+        for latent in mode_s.DEHYDRATION:
+            self.assertLess(mode_s.collapse_share_of_sink(500, latent), 0.6)
 
     def test_share_hardly_depends_on_drop(self):
-        self.assertAlmostEqual(heat.collapse_share_of_sink(500), heat.collapse_share_of_sink(900), delta=0.02)
+        self.assertAlmostEqual(mode_s.collapse_share_of_sink(500), mode_s.collapse_share_of_sink(900), delta=0.02)
 
 
 class MagmaTests(unittest.TestCase):
     def test_sheet_supplies_exactly_the_missing_heat(self):
-        sheet = heat.magma_sheet(500)
-        given = heat.RHO_MAGMA * sheet * heat.magma_heat_per_kg()
-        self.assertAlmostEqual(given / heat.missing_heat(500), 1.0)
+        sheet = mode_s.magma_sheet(500)
+        given = mode_s.RHO_MAGMA * sheet * mode_s.magma_heat_per_kg()
+        self.assertAlmostEqual(given / mode_s.missing_heat(500), 1.0)
 
     def test_central_sheet_is_about_300_m(self):
-        self.assertTrue(250 < heat.magma_sheet(500) < 350)
+        self.assertTrue(250 < mode_s.magma_sheet(500) < 350)
 
     def test_gross_drop_leaves_the_target(self):
-        gross = heat.gross_drop_for(500)
-        self.assertAlmostEqual(heat.net_drop(gross), 500, places=3)
+        gross = mode_s.gross_drop_for(500)
+        self.assertAlmostEqual(mode_s.net_drop(gross), 500, places=3)
 
     def test_high_heat_case_never_nets_the_drop(self):
-        self.assertIsNone(heat.gross_drop_for(500, heat.DEHYDRATION[2]))
+        self.assertIsNone(mode_s.gross_drop_for(500, mode_s.DEHYDRATION[2]))
+
+
+class SelfWaterTests(unittest.TestCase):
+    def test_five_percent_hornblende_fills_the_pores(self):
+        self.assertAlmostEqual(selfwater.hornblende_to_fill(0.003), 0.05)
+
+    def test_melt_eats_into_the_density_gain(self):
+        gains = [selfwater.net_density_gain(h, 3270) for h in (0.0, 0.1, 0.3)]
+        self.assertAlmostEqual(gains[0], 3270 / selfwater.RHO_START - 1)
+        self.assertEqual(gains, sorted(gains, reverse=True))
+
+    def test_melting_is_paid_for_at_ten_percent_but_not_at_forty(self):
+        def spare(h):
+            gain = selfwater.net_density_gain(h, 3270)
+            return heat.temperature_rise(500, gain) - selfwater.melting_cost(h)
+        self.assertGreater(spare(0.1), 0)
+        self.assertLess(spare(0.4), 0)
+
+    def test_deep_rock_keeps_its_flood_temperature(self):
+        self.assertLess(selfwater.heat_memory(4370), 500)
+
+
+class FloodTests(unittest.TestCase):
+    def test_uniform_drop_matches_section_4_2(self):
+        self.assertAlmostEqual(flood.uniform_drop(0), 910, delta=1)
+
+    def test_low_ground_share_matches_section_35(self):
+        h = flood.heights()
+        self.assertAlmostEqual((h > flood.cap(h, 3.9e7)).mean(), 0.74, delta=0.01)
+        self.assertAlmostEqual((h > flood.cap(h, 2.8e7)).mean(), 0.83, delta=0.01)
+
+    def test_water_is_conserved_when_rock_moves_under_the_sea_floor(self):
+        drop = flood.uniform_drop(3e7, to_sea_floor=True)
+        floor_rise = flood.F * drop / (1 - flood.F)
+        sea = 3e7 / flood.A_EARTH * 1000 + flood.F * (200 - drop) + (1 - flood.F) * floor_rise
+        self.assertAlmostEqual(sea, flood.HMAX - drop + flood.CUBITS)
+
+    def test_high_ground_is_just_covered_by_self_levelling(self):
+        slope, low, high, sea = flood.self_levelling(0.10, 3.35e7)
+        top = flood.HMAX - 0.10 / 1.10 * high * 1000
+        self.assertAlmostEqual(top + flood.CUBITS, sea)
+
+    def test_scour_needs_rock_far_runnier_than_any_measured(self):
+        self.assertLess(flood.scour_viscosity(475) * 1e5, 1e16)
 
 
 class LedgerTests(unittest.TestCase):
-    def test_covers_the_eight_problems(self):
+    def test_covers_the_open_problems(self):
         self.assertEqual({r["problem"] for r in ledger.load()},
-                         {"O4", "O9", "O15", "O16", "O17", "O19", "O20", "O21"})
+                         {"O4", "O9", "O15", "O16", "O17", "O20"})
 
     def test_rows_are_complete(self):
         verdicts = {"Supported", "Unsupported", "Contradicted", "Unresolved"}

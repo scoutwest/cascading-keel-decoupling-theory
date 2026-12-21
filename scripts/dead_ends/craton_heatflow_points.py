@@ -10,8 +10,8 @@ from shapely.geometry import shape, Point
 from shapely.strtree import STRtree
 from shapely.prepared import prep
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..")))
-D = os.path.join(HERE, "..", "data", "heatflow")
+ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..", "..")))
+D = os.path.join(HERE, "..", "..", "data", "heatflow")
 sf = shapefile.Reader(ROOT + "/Noah's Pangea v2/data/hasterok_2022/cratons.shp")
 geoms = [shape(s.__geo_interface__) for s in sf.shapes()]; prepped = [prep(g) for g in geoms]; tree = STRtree(geoms)
 def craton_of(lon, lat):

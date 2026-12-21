@@ -6,8 +6,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle, FancyArrowPatch
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.normpath(os.path.join(HERE, ".."))
-OUT = os.path.join(REPO, "images")
+REPO = os.path.normpath(os.path.join(HERE, "..", ".."))
+OUT = os.path.join(REPO, "images", "dead_ends")
 NL = "\n"
 C_CRUST, C_KEEL, C_ASTH, C_WATER, C_SKY, C_LAYER = "#b08a5a", "#5b7aa6", "#e8a35a", "#7fb8e6", "#f4f8fc", "#c0392b"
 C_MARGIN = "#c9a27a"

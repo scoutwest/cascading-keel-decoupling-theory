@@ -9,10 +9,10 @@ from shapely.prepared import prep
 from shapely.strtree import STRtree
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.normpath(os.path.join(HERE, ".."))
+REPO = os.path.normpath(os.path.join(HERE, "..", ".."))
 # The CRUST1.0 and craton data sit in the sibling project folders (see scripts/README.md).
 ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(REPO, "..")))
-OUT = os.path.join(REPO, "images")
+OUT = os.path.join(REPO, "images", "dead_ends")
 NL = "\n"
 
 bnds = np.loadtxt(ROOT + "/Noah's Pangea v1/data/reference/crust1/crust1.bnds")

@@ -15,7 +15,7 @@ from shapely.strtree import STRtree
 from math import erf, sqrt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..")))
+ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.normpath(os.path.join(HERE, "..", "..", "..")))
 bnds = np.loadtxt(ROOT + "/Noah's Pangea v1/data/reference/crust1/crust1.bnds")
 lat = 89.5 - np.arange(180); lon = -179.5 + np.arange(360)
 LAT, LON = np.meshgrid(lat, lon, indexing="ij"); LAT, LON = LAT.ravel(), LON.ravel()
