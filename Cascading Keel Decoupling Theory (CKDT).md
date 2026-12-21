@@ -7,13 +7,13 @@
 **The files**
 | File | Holds |
 |---|---|
-| This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)** and **49 (the newest test)** |
+| This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)** **49 (the newest test)** and **50 (what DTAT is)** |
 | `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, and the older front matter |
 | `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
 Section numbers never change, so older citations still work.
-**Companion theory:** Differential Terrane Accretion Theory (DTAT), `..\Differential Terrane Accretion Theory (DTAT)\Differential Terrane Accretion Theory (DTAT).md`, takes over motion, collisions, uplift and recession (Section 5.2).
+**Companion theory:** Differential Terrane Accretion Theory (DTAT), `..\Differential Terrane Accretion Theory (DTAT)\Differential Terrane Accretion Theory (DTAT).md`, takes over motion, collisions, uplift and recession. **Section 50 explains it.**
 
 **Author:** Ray White  
 **Contact:** strdtime@hotmail.com  
@@ -153,7 +153,7 @@ A dense, fast layer at the base of the crust wherever land sank. Hacker et al. (
 Each 10⁸ km³ of net water saves about 330 m of uniform drop. More water would help, but the model does not depend on finding it.
 
 ### 5.2 Handoff to DTAT
-CKDT stops once the land is under water. DTAT takes over new ocean floor (H9), moving the blocks (H10), recession and uplift, and the ten highest peaks. The meeting points are in Section 23.
+CKDT stops once the land is under water. DTAT takes over new ocean floor (H9), moving the blocks (H10), recession and uplift, and the ten highest peaks. Section 50 explains DTAT; the meeting points are in Section 23.
 
 ---
 
@@ -250,7 +250,7 @@ B = 1.4×10²⁶ J. Motion and new ocean floor are DTAT's.
 2. **A cooler reaction.** Find the lowest temperature at which hornblende + plagioclase makes garnet at 1.0-1.1 GPa without outside water, and how fast.
 3. **The rock (O15).** Measured densities of a paired hornblende gabbronorite and garnet granulite (Jijal), and how common hornblende is in lower-crust xenoliths. About 14% makes the model nearly self-running (49.6). **Fails if** it is about 6% or less, because the layer would then be thicker than the lower crust.
 4. **The chain (O4).** Stress drops of large lower-crustal earthquakes. **Fails if** typically well above 100 MPa. Then correct Section 41 for the free surface.
-5. **DTAT:** check its Section 12 against DE-6 and DE-14, and its slip layer, which leans on the retired serpentinite idea (DE-17).
+5. **DTAT:** check its Section 12 against DE-6 and DE-14; find it a slip layer to replace serpentinite (DE-17); redo its energy budget, which the smaller average drop may break (Section 50.5).
 
 **Thermal state (decided 2026-11-29).** Each mode states the Moho temperature it needs, and only measured xenolith values are compared with it. No steady-state geotherm (DE-6) and no assumed starting state.
 
@@ -341,3 +341,46 @@ Moving rock under the sea floor has one real virtue: it lifts the sea as the lan
 **Limits.** The Jijal numbers are from conference abstracts and the laboratory numbers from the paper's abstract; the full papers were blocked. Hacker et al. (2015), Rudnick & Gao and the abstracts were read directly; the Tibet and Lofoten figures are from search summaries. Reaction speed in coarse rock, the paired rock densities and the pre-Flood temperature are not known. The pre-Flood heights are invented (Section 35.4).
 
 **Sources.** Garrido et al. 2016, EGU2016-11165; Padrón-Navarta et al. 2008, EGU2008-A-09686; Sánchez-Navas et al. 2005, EGU05-A-06835; Wolf & Wyllie 1993, *J. Geology* (garnet growth during amphibolite anatexis) and 1993 companion on melting at 10 kbar (CaltechAUTHORS); Hacker, Kelemen & Behn 2015, *Annu. Rev. Earth Planet. Sci.* 43:167-205; Rudnick & Gao, *Treatise on Geochemistry* 4.1; Mooney & others 2002, *BSSA* (fast basal layer, North America); Clark & Royden 2000, *Geology*; Campbell et al. 2020, *Nature Communications*. Their ages are not used (P1).
+
+---
+
+## 50. What DTAT is: the second half of the Flood (added 2026-12-21)
+A summary, so this file can be read alone. DTAT's own file is the source (`..\Differential Terrane Accretion Theory (DTAT)\`, or github.com/scoutwest/differential-terrane-accretion-theory). "DTAT 8" below means Section 8 of that file.
+
+### 50.1 In plain words
+CKDT puts the land under water. **Differential Terrane Accretion Theory (DTAT)** is the companion model that brings it back up.
+
+The continents are a patchwork of crust pieces, called **terranes** or provinces. In DTAT the pieces slide sideways on a weak layer at the base of the crust, while the deep keels below stay still. They run into the cratons and into each other, pile up, thicken and rise out of the water. That piling up is **accretion**. "Differential" is read here as the pieces moving by different amounts; DTAT does not define the word.
+
+So the waters "subsiding" (Genesis 8) is mostly land rising, not the sea falling. Pieces that never pile up stay under water, as most of Zealandia is today.
+
+### 50.2 How the two halves fit
+| | CKDT (this file) | DTAT |
+|---|---|---|
+| **Job** | Sink the land | Rebuild the land and mountains |
+| **When** | First half, to Day 150 | Day 150-371; mountain tops seen about Day 224 |
+| **Movement** | Down | Sideways, then up |
+| **Where it acts** | A layer at the base of the crust shrinks | Crust slips at the base of the crust and piles up |
+| **Keels** | Stay in place | Stay in place |
+
+### 50.3 What DTAT rests on
+- **The pieces are mapped.** 647 continental and 136 transitional provinces, 2.1×10⁸ km² together (DTAT 4).
+- **Much crust is still under water.** About 33% of that area is below sea level today (DTAT 6.1).
+- **Thick crust stands high.** About 33 km of added crust supports a plateau 5 km high (DTAT 9.4).
+- **Cratons still sit mostly on thick keels.** 67-70% of craton area does, against 36-42% by chance. This fits slides of up to a few hundred km, not thousands (DTAT 8.5).
+
+### 50.4 What DTAT has not shown
+- **The slip layer.** It works only if trapped fluid carries almost all the weight of the rock above. No fluid supply has been modelled (DTAT 8.6).
+- **The paths.** Whether the pieces converge where today's mountains are has not been tested (DTAT D5).
+- **The cratons' return.** No mechanism yet lifts craton interiors back up (DTAT D13).
+- **Separation of the continents.** Moving them about 3,800 km to today's positions, with the new ocean floor that needs, is unsolved. Whether it belongs in the Flood is undecided (DTAT D2, D12).
+
+### 50.5 Where today's CKDT changes leave DTAT behind
+DTAT was last revised before Section 49. Three of its inputs from CKDT have changed:
+1. **Slip layer.** Its candidate was the serpentinite layer, now retired (DE-17). DTAT needs another. Whether water released by the hornblende reaction could serve is not examined.
+2. **Energy.** DTAT takes its energy from the sinking land: 6.4×10²⁵ J for a uniform 0.5 km drop, against 4-10×10²⁵ J needed (DTAT 7.5). In Section 49.6 only the highest ground drops that far. The average drop is about 180 m (rock 14% denser) or 330 m (10%), which gives only about **2.3 or 4.3×10²⁵ J**. That is below the need, or barely at its low end, and less still if cold cratons do not sink. The need may shrink too, since land that sank less has less far to rise. DTAT's budget has to be redone.
+3. **Sideways push.** One of its routes from sinking to sliding was scour, which is retired here but not yet confirmed by the owner (DE-18).
+
+*Basis for item 2:* hand arithmetic. DTAT's energy scaled by average drop, for land averaging 200 m high (Section 4.1), all of it sinking.
+
+**Rule.** No CKDT verdict rests on DTAT. If DTAT fails, CKDT can still flood the land, but the pair would have no account of how it came back.
