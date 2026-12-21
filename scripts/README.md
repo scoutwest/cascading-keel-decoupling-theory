@@ -9,6 +9,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `craton_moho_stats.py` | The Section 19 statistics (craton Moho depth and pressure, lower-crust thickness) | CRUST1.0 and the Hasterok craton polygons |
 | `flood_fraction_needed.py` | The Section 34.3 share of Pangea that must be lowered, by released water | none |
 | `water_net_effect.py` | The Section 35 net sea-level effect of the shallow water reservoirs and the flood geometry with net water | none |
+| `post_flood_drift.py` | The Section 50.6 check of drift after the Flood against ocean-floor heat flow | v2's heat-flow table |
 | `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
 | `draw_02_high_ground_sinks_most.py` | `images/02_high_ground_sinks_most` (Section 49.6) | none |
 | `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |

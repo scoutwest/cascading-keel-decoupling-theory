@@ -46,7 +46,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 4. The drop loads the next block by about 100 MPa, which cracks it in turn.
 5. The sea covers the land.
 
-**What it is not.** It makes no ocean floor, moves no continents and builds no peaks. Those are DTAT's.
+**What it is not.** It makes no ocean floor, moves no continents and builds no peaks. Sliding crust and peaks are DTAT's; separating the continents belongs to neither (Section 50.6).
 
 **What that decision costs.** Cold cratons cannot collapse this way (Section 49.4), so they must have stood below the final sea level: about 35-74 m, or 80-110 m at the very best (Section 49.6). This is a stated requirement. It cannot be checked today, and it is not a result of the model.
 
@@ -61,7 +61,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 | P3 | **No "God just did it" steps.** Every step needs a physical mechanism and a documented real-world analogue. |
 | P4 | **All science must match known data.** A mechanism that contradicts measured data is rejected or flagged, not rescued by an unstated assumption. |
 | P5 | Pre-Flood Pangea is low (mountains under 610 m, about 2,000 ft). The pre-Flood ocean may be shallower than today's. |
-| P6 | Target end state: seven continents, today's ten highest peaks, isostatic uplift with overshoot and rebound, and a post-Flood ice age (P8). These are DTAT's to deliver; CKDT must not prevent them. |
+| P6 | Target end state: seven continents, today's ten highest peaks, isostatic uplift with overshoot and rebound, and a post-Flood ice age (P8). DTAT aims at the peaks and uplift; **neither theory now delivers seven continents** (Section 50.6). CKDT must not prevent any of them. |
 | P7 | CPT runaway subduction is rejected as a mechanism. Its heat figure is kept only to show the scale of the problem. |
 | P8 | The model must leave room for a post-Flood ice age (warm oceans, volcanic aerosols). Not built yet. |
 | P9 | **Keel preservation.** CKDT does not consider any mechanism that conflicts with the deep keels (150-250 km) that cratons have today. A mechanism that leaves less keel than is observed is rejected. |
@@ -97,7 +97,7 @@ Moving continents and making ocean floor in about a year turns stored thermal an
 - **H8 (subsidence budget).** The Moho-layer collapse supplies the subsidence that the net water does not.
 - **H11 (keel preservation, from P9).** After the Flood, every craton must still have a keel within the observed 150-250 km range. Any mechanism must state how much keel it leaves.
 
-H7 (keel sign) was struck with the drip (DE-1). H9 (new ocean floor) and H10 (moving blocks) are DTAT's (DE-14); DTAT must still meet them.
+H7 (keel sign) was struck with the drip (DE-1). H10 (moving crust) is DTAT's (DE-14). H9 (new ocean floor) applies only if the continents separate, which DTAT no longer covers (Section 50.6).
 
 ---
 
@@ -153,7 +153,7 @@ A dense, fast layer at the base of the crust wherever land sank. Hacker et al. (
 Each 10⁸ km³ of net water saves about 330 m of uniform drop. More water would help, but the model does not depend on finding it.
 
 ### 5.2 Handoff to DTAT
-CKDT stops once the land is under water. DTAT takes over new ocean floor (H9), moving the blocks (H10), recession and uplift, and the ten highest peaks. Section 50 explains DTAT; the meeting points are in Section 23.
+CKDT stops once the land is under water. DTAT takes over sliding the crust (H10), the retreat of the water, uplift, and the ten highest peaks. Section 50 explains DTAT; the meeting points are in Section 23.
 
 ---
 
@@ -165,7 +165,7 @@ CKDT stops once the land is under water. DTAT takes over new ocean floor (H9), m
 | Shallow water released | small (cool source) | water column | Passes if the source is above about 5 km |
 | Vented hot water | none | n/a | Mode S's problem, gone with it (DE-17) |
 
-B = 1.4×10²⁶ J. Motion and new ocean floor are DTAT's.
+B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ---
 
@@ -250,7 +250,8 @@ B = 1.4×10²⁶ J. Motion and new ocean floor are DTAT's.
 2. **A cooler reaction.** Find the lowest temperature at which hornblende + plagioclase makes garnet at 1.0-1.1 GPa without outside water, and how fast.
 3. **The rock (O15).** Measured densities of a paired hornblende gabbronorite and garnet granulite (Jijal), and how common hornblende is in lower-crust xenoliths. About 14% makes the model nearly self-running (49.6). **Fails if** it is about 6% or less, because the layer would then be thicker than the lower crust.
 4. **The chain (O4).** Stress drops of large lower-crustal earthquakes. **Fails if** typically well above 100 MPa. Then correct Section 41 for the free surface.
-5. **DTAT:** find what pays for today's heights, and test whether melt can act as its slip layer (Section 50.5; DTAT Section 15).
+5. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
+6. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
 
 **Thermal state (decided 2026-11-29).** Each mode states the Moho temperature it needs, and only measured xenolith values are compared with it. No steady-state geotherm (DE-6) and no assumed starting state.
 
@@ -344,42 +345,66 @@ Moving rock under the sea floor has one real virtue: it lifts the sea as the lan
 
 ---
 
-## 50. What DTAT is: the second half of the Flood (added 2026-12-21)
+## 50. What DTAT is: the second half of the Flood (added 2026-12-21; updated the same day to DTAT Draft 4)
 A summary, so this file can be read alone. DTAT's own file is the source (`..\Differential Terrane Accretion Theory (DTAT)\`, or github.com/scoutwest/differential-terrane-accretion-theory). "DTAT 8" below means Section 8 of that file.
 
 ### 50.1 In plain words
-CKDT puts the land under water. **Differential Terrane Accretion Theory (DTAT)** is the companion model that brings it back up.
+CKDT puts the land under water. **Differential Terrane Accretion Theory (DTAT)** is the companion model that brings it back.
 
-The continents are a patchwork of crust pieces, called **terranes** or provinces. In DTAT the pieces slide sideways on a weak layer at the base of the crust, while the deep keels below stay still. They run into the cratons and into each other, pile up, thicken and rise out of the water. That piling up is **accretion**. "Differential" is read here as the pieces moving by different amounts; DTAT does not define the word.
+The continents are a patchwork of crust pieces, called **terranes** or provinces. In DTAT the crust slides sideways on a weak layer at its base, while the deep keels below stay still. One edge of a sliding piece stretches thin and stays under water. The other piles up against the cratons and other pieces and becomes mountains. That piling up is **accretion**. "Differential" is read here as the pieces moving by different amounts; DTAT does not define the word.
 
-So the waters "subsiding" (Genesis 8) is mostly land rising, not the sea falling. Pieces that never pile up stay under water, as most of Zealandia is today.
+The waters go down (Genesis 8) because the sea falls. As the thin edges deepen they take in water, which gives about half to two-thirds of the fall. The rest is not explained. (An earlier version of this section said the land mostly rises instead. DTAT has shown that is wrong: moving floating crust sideways cannot raise its average level.)
 
 ### 50.2 How the two halves fit
 | | CKDT (this file) | DTAT |
 |---|---|---|
-| **Job** | Sink the land | Rebuild the land and mountains |
+| **Job** | Sink the land | Build the mountains and bring the land back out |
 | **When** | First half, to Day 150 | Day 150-371; mountain tops seen about Day 224 |
-| **Movement** | Down | Sideways, then up |
-| **Where it acts** | A layer at the base of the crust shrinks | Crust slips at the base of the crust and piles up |
+| **Movement** | Land goes down | Crust slides; mountains rise, margins and sea go down |
+| **Where it acts** | A layer at the base of the crust shrinks | Crust slips at its base, thins at one edge and piles up at the other |
 | **Keels** | Stay in place | Stay in place |
 
-### 50.3 What DTAT rests on
-- **The pieces are mapped.** 647 continental and 136 transitional provinces, 2.1×10⁸ km² together (DTAT 4).
-- **Much crust is still under water.** About 33% of that area is below sea level today (DTAT 6.1).
-- **Thick crust stands high.** About 33 km of added crust supports a plateau 5 km high (DTAT 9.4).
-- **Cratons still sit mostly on thick keels.** 67-70% of craton area does, against 36-42% by chance. This fits slides of up to a few hundred km, not thousands (DTAT 8.5).
+### 50.3 What supports DTAT
+- **There is enough crust.** The crust missing from today's submerged margins is at least twice what the ground above 1 km has gained. No new crust or ocean floor is needed (DTAT 9.5).
+- **One process gives three results:** the submerged margins, the mountains, and 46-65% of the fall in sea level (DTAT 7.6).
+- **The slides are short,** 81-268 km on average, which fits cratons still sitting mostly over their keels: 67-70% of craton area, against 36-42% by chance (DTAT 8.5, 9.5). That match does not show a slide happened.
+- **The energy may be enough.** This model's sinking leaves 2.6-4.4×10²⁵ J after melting. Raising today's relief costs 2.0×10²⁵ J, and perhaps about 4×10²⁵ J on a stricter check (DTAT 7.5).
 
 ### 50.4 What DTAT has not shown
-- **The slip layer.** It must be extremely weak: sheets of melt, or trapped fluid carrying almost all the weight of the rock above. Neither is shown (DTAT 8.1, 8.6).
-- **The energy for today's heights.** The sinking does not supply enough (50.5).
-- **The paths.** Whether the pieces converge where today's mountains are has not been tested (DTAT D5).
-- **The cratons' return.** No mechanism yet lifts craton interiors back up (DTAT D13).
-- **Separation of the continents.** Moving them about 3,800 km to today's positions, with the new ocean floor that needs, is unsolved. Whether it belongs in the Flood is undecided (DTAT D2, D12).
+| ID | Problem | Size |
+|---|---|---|
+| D1 | **Weakness.** The slip layer and the crust itself must both be very weak, with no energy wasted | Slip layer below about 0.11-0.46 MPa; crust breaking at a few MPa on average |
+| D15 | **Level.** The last part of the sea's fall has no cause | 84-163 m |
+| D5 | **Paths.** Whether each belt's crust came from these margins | Asia's own margins hold only 0.2-0.3 of its high ground; Tibet needs slides of 850-1,000 km |
+| D10 | **Timing.** The energy is released in the first half and used in the second | No store known |
+| D4 | **Floating in time.** Crust must settle to its floating level within months | Needs a mantle no stiffer than about 5×10¹⁶ Pa s; the usual figure, about 10²¹, rests partly on dates P1 excludes |
 
-### 50.5 What today's CKDT changes did to DTAT
-DTAT was brought into line on 2026-12-21 (its draft 3):
-1. **Slip layer.** Serpentinite is gone (DE-17). The new candidate is the melt this model's own reaction makes (Section 49.2). Hot land would then slide while cold cratons stay put. That the melt gathers into sheets is not shown (DTAT 8.1).
-2. **Energy.** The sinking releases 3.5-6.7×10²⁵ J, and 2.6-4.4×10²⁵ J is left after melting. That pays for bringing the land back above water if the slip layer resists with less than about 0.4 MPa. It does **not** pay for today's heights, which need 5.5-17×10²⁵ J (DTAT 7.5). The best candidate for the rest is the third of the crust that is under water today, if it sank to its present depth during the Flood. (An earlier version of this item gave 2.3 or 4.3×10²⁵ J; it carried over a mistake from DTAT that took off the weight of seawater.)
-3. **Sideways push.** Scour is retired here, not yet confirmed by the owner (DE-18), and DTAT no longer relies on it.
+**D4 and this model.** DTAT says D4 would also sink Section 49.6. That looks too strong. Section 49.6 needs the land to have been floating **before** the Flood. The collapse moves no weight sideways (Section 4.3), so nothing has to settle during it, apart from a small response to the water on top.
+
+### 50.5 What each now asks of the other
+1. **Slip layer.** DTAT's candidate is the melt this model's own reaction makes (Section 49.2). Hot land would slide and cold cratons stay put. One tension: a craton lying between a stretched margin and a belt, as in North America, would have to slide too.
+2. **Energy.** Shared. Any heat this model needs to drive its cascade (O20) comes out of what DTAT has left.
+3. **Temperature.** If the crust base was not near 800 °C (Section 49.4), DTAT loses its melt and its energy as well.
+4. **Scour** is retired here, not yet confirmed by the owner (DE-18). DTAT does not use it.
+
+### 50.6 Separating the continents, and the Arphaxadian epoch
+**Decided by the owner (2026-12-21):** the continents did not have to separate fully during the Flood year. DTAT has dropped it (DTAT DE-12). So neither theory now explains how one Pangea became seven continents, about 3,800 km apart on average.
+
+**Arphaxadian epoch:** the time between the Genesis Flood and the Modern epoch. The term is credited to Dr. Kurt Wise, who says in recorded talks that he coined it (no link on file). Mainstream geology does not use it. In this model it is taken as about 400 years.
+
+**The owner's idea (CANDIDATE):** the Flood left the Earth so disturbed that the continents kept drifting through the Arphaxadian epoch.
+
+| Check (`scripts/post_flood_drift.py`) | Result |
+|---|---|
+| Speed | About 26 m a day |
+| Resistance | **Helps.** On a runny slip layer, resistance falls with speed. It does not on a layer that works by friction |
+| Heat into the ocean | **Passes** if the new floor cools by slow conduction: 0.13-0.28 B |
+| Coasting | **Fails.** Even at 0.3 m/s, continents stop within about 4-22 m. Something must keep pushing for 400 years, and nothing is known that would |
+| **Ocean-floor heat today** | **Fails.** Floor opened then should still give off about 3,000-6,800 mW/m². Measured medians in the deep Atlantic and Indian Oceans are 54-62 |
+| Cooling it faster | **Fails.** Losing all that heat in 400 years averages about 6,500 W/m² over the whole Earth, many times what the Sun supplies |
+
+**Verdict: Contradicted for the full separation, as it stands.** The gap is 50 times or more, too large for better numbers to close. **It comes back if** a way is found for the floor to be cold when it was opened, or for its heat to leave without passing through the ocean and air. A shorter drift opens less floor, but that floor would be just as hot.
+
+**Limits.** Conduction only, mantle conductivity 3.3 W/m/K, area of new floor 1.08×10⁸ km² (DTAT DE-12). Water circulating in the crust can hide some heat from the measurements, but not 98% of it across whole oceans. The low end is for mantle already cooled to 600 °C. Heat flow: Lucazeau (2019) compilation, v2's copy.
 
 **Rule.** No CKDT verdict rests on DTAT. If DTAT fails, CKDT can still flood the land, but the pair would have no account of how it came back.

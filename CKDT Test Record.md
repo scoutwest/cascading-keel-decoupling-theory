@@ -313,20 +313,23 @@ CRUST1.0 (Laske et al.), local copy from v1; Hasterok et al. (2022) cratons, loc
 
 ---
 
-## 23. Interface with DTAT (kept separate; 2026-11-24)
+## 23. Interface with DTAT (2026-11-24; rewritten 2026-12-21 for DTAT Draft 4)
 
-CKDT and the Differential Terrane Accretion Theory (DTAT; `..\Differential Terrane Accretion Theory (DTAT)\Differential Terrane Accretion Theory (DTAT).md`, which reorganises `Noah's Pangea v1/Theories.md` and the v1 and v2 DTAT work) depend on each other but are kept as two theories. DTAT Section 12 holds the same table from its side. This section extends the handoff note in Section 5.2. CKDT does not rely on DTAT's mechanism, numbers or conclusions in its verdicts (Sections 1-22 mention DTAT only as a handoff). The table lists the points where the two meet, so each document can state what it takes from the other. None has been tested.
+CKDT and the Differential Terrane Accretion Theory (DTAT) depend on each other but are kept as two theories. Section 50 of the main file explains DTAT. DTAT Section 12 holds this table from its side. The 2026-11-24 table, written for the serpentinite layer and for venting along cracks, is in git history (commit f0e953f).
 
 | Direction | Item | Status |
 |-----------|------|--------|
-| CKDT gives DTAT | A cause for the submergence DTAT starts from (crust-base collapse, Sections 4.8, 15-21), replacing the struck keel-loss version that DTAT's text assumes | Unresolved; see Section 19 and 21 verdicts |
-| CKDT gives DTAT | Possible crack lines along province boundaries that could vent water (Section 22) | Geometry only |
-| DTAT gives CKDT | Whether crust that was cracked or fragmented behaves as the venting model needs, and whether later collision closes or re-opens vents | Not examined |
-| DTAT gives CKDT | Recession of the flood (land re-emerging), which CKDT does not address | Outside CKDT; DTAT Section 6 (33.3% of crust is below sea level today) |
-| DTAT gives CKDT | The slip-zone heat if crust slides at the Moho over fixed keels (DTAT Section 8): tens to hundreds of K for slides of hundreds to a few thousand km at 0.2-1 MPa, hand arithmetic | Untested hypothesis; its slip layer could be the serpentinite layer (Section 21), which side of the slip it lies on is open |
-| CKDT gives DTAT | Heat budget B, constraints H1-H5, H9-H11 and the water budget H6 (Section 3) | DTAT cites them and does not copy them |
-| Shared | Any claim of sequence between the two (collapse, fragmentation, collision) | Not decided; listed as D10 in DTAT Section 13 |
-| Shared | The registration test (do craton crust and keel outlines match?), H9 and H10 | Listed in DTAT Section 8.4; not run |
+| CKDT gives DTAT | Covered land: average drop 180-333 m, with 54-144 m of water over average land. Cold cratons covered, not sunk (Section 49) | Unresolved here |
+| CKDT gives DTAT | Energy: 3.5-6.7×10²⁵ J released, 2.6-4.4×10²⁵ J left after melting | Computed in DTAT 7.5. Shared with any heat the cascade needs (O20) |
+| CKDT gives DTAT | A possible slip layer: melt from the hornblende reaction (Section 49.2) | Candidate (DTAT 8.1) |
+| CKDT gives DTAT | Heat budget B, H1-H5, H11 and the water budget H6 (Section 3) | DTAT cites them |
+| CKDT gives DTAT | Sliding, uplift and peaks (DE-14) | Accepted by DTAT. New ocean floor (H9) and separating the continents are not: they belong to neither theory (Section 50.6) |
+| DTAT gives CKDT | The land's return and today's submerged margins | Partly shown: enough crust; 84-163 m of sea-level fall unexplained (DTAT 7.6, 9.5) |
+| DTAT gives CKDT | Heat in the slip layer: up to about 40 K for 300 km at 1 MPa in a 3 km zone | Deep, so it does not reach the ocean (H3; DTAT 8.2) |
+| Shared | Floating crust | CKDT needs it before the Flood (49.6). DTAT needs it reached within months (its D4) |
+| Shared | Order of events: collapse, slide, collision | Not decided (DTAT D10) |
+
+The registration test (do cratons still sit on keels?) has been run: DTAT 8.5.
 
 **Rule for this file:** DTAT results are cited here only by pointing to the DTAT document, and nothing in CKDT's verdicts rests on DTAT.
 
