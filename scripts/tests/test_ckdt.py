@@ -112,6 +112,14 @@ class SpreadRouteTests(unittest.TestCase):
         self.assertLess(spread_route.push(2500), spread_route.push(4500))
         self.assertGreater(spread_route.push(2500), 0)
 
+    def test_unmoved_craton_is_covered_up_to_the_raft_height(self):
+        h = flood.heights()
+        raft = spread_route.raft_height(mean=h.mean())
+        z = np.where(h < raft, h, h - 700)      # low land stays, the rest sinks; its rock takes up sea room
+        lost = flood.PANGEA * (h - z).mean() / 1000
+        sea = flood.sea_level(z, spread_route.WATER + lost)
+        self.assertAlmostEqual(sea - flood.CUBITS, raft, places=1)
+
     def test_soft_mantle_spoils_it_and_measured_mantle_does_not(self):
         self.assertGreater(spread_route.returned(1e18, 150), 0.4)
         self.assertLess(spread_route.returned(8e18, 150), 0.1)

@@ -44,8 +44,8 @@
    "need": "A cause that covers land with a crust base below about 800 C: 1.5-2.8e8 km3 of net water, or a sea floor 380-840 m higher",
    "supply": "About 3e7 km3 of net water; sinking the hot 12% of land",
    "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere",
-   "lever": "CANDIDATE: the land spreads about 2% while the mantle is too stiff to refill it (Section 57). Needs crust under about 10-36 MPa on average, faults every 5-15 km, and an ocean floor that gives way",
-   "source": "56, 57"
+   "lever": "CANDIDATE: land around the cratons spreads about 2-3% while the mantle is too stiff to refill it (Sections 57, 58). Cratons stay whole. Needs crust under about 10-36 MPa on average, faults every 5-15 km outside cratons, and an ocean floor that gives way",
+   "source": "56, 57, 58"
   },
   {
    "mode": "all",
@@ -66,8 +66,8 @@
    "need": "Cold cratons (up to 19% of Pangea) must have stood below about 80-110 m at best, 35-74 m if high ground sinks by isostasy",
    "supply": "13-32% of land lies that low in the height distributions tried",
    "gap": "All cratons fit only toward the upper end. Margins are answered: thin ones were already under water, thick ones convert",
-   "lever": "Which cratons are truly too cold",
-   "source": "35, 49.4, 49.6, 52.4"
+   "lever": "If the land around them spread, cratons need only have stood below about 130-155 m (Section 58)",
+   "source": "35, 49.4, 49.6, 52.4, 58"
   }
  ]
 }

@@ -1,4 +1,4 @@
-"""Section 57: can the land sink by spreading outward a little, while the mantle is too stiff to refill it? (O22)"""
+"""Section 57: can the land sink by spreading outward a little, while the mantle is too stiff to refill it? (O22; cratons in Section 58)"""
 import math
 
 from ckdt import constants as c
@@ -43,6 +43,11 @@ def stretch(spacing, thinning):
     return thinning / (H - spacing * math.tan(DIP) / 2)
 
 
+def raft_height(water=WATER, mean=MEAN):
+    """Highest ground (m) covered on a craton that does not move, once all other land is under water (Section 58)."""
+    return water / flood.A_EARTH * 1000 + flood.F * mean - flood.CUBITS
+
+
 def edge_move(strain):
     return RADIUS * (math.sqrt(1 + strain) - 1)
 
@@ -84,6 +89,7 @@ if __name__ == "__main__":
         print(f"  faults {w / 1e3:.0f} km apart: stretch {e:.1%}, drop on each fault {w * e * math.tan(DIP):.0f} m, edges move {edge_move(e) / 1e3:.0f} km, ocean floor shortens {flood.PANGEA * 1e6 * e / OCEAN_FLOOR:.1%}")
     for d in (2500, 3700, 4500):
         print(f"  pre-Flood ocean {d} m deep: push {push(d):.1e} N/m, crust must average under {strength_allowed(d, t):.0f} MPa, base under {push(d) / RADIUS / 1e6:.2f} MPa")
+    print("a craton that stays whole is covered if its ground stood below " + ", ".join(f"{raft_height(w):.0f} m ({w:.1e} km3)" for w in (2.8e7, WATER, 3.9e7)))
     work = strength_allowed(4500, t) * 1e6 * H * stretch(10e3, t) * flood.PANGEA * 1e6
     print(f"heat made in the crust at most {work:.1e} J = {work / 1.4e26:.2f} B")
     print("undivided blocks: lower crust must be runnier than " + ", ".join(f"{flow_viscosity(w):.0e} Pa s at {w / 1e3:.0f} km" for w in (20e3, 50e3, 100e3)))

@@ -1199,7 +1199,7 @@ These show that each part can happen. None shows it happening in 150 days.
 | 20 km | 3.5% | 1,200 m |
 | 30 km | 6.8% | 3,500 m |
 
-   Midcontinent faults usually have drops of tens to hundreds of metres, and up to 2 km in places, which fits. But the **known** zones outline large blocks, and basement depth between them changes gradually. **This is the strongest evidence against the idea.** Smaller faults may be buried and unmapped, but that has not been shown. Letting deep rock flow into the gaps under a 100 km block instead would need about 3×10¹⁴ Pa s, far runnier than any lower crust measured (10¹⁶ or more).
+   Midcontinent faults usually have drops of tens to hundreds of metres, and up to 2 km in places, which fits. But the **known** zones outline large blocks, and basement depth between them changes gradually. **This is the strongest evidence against the idea** (tested in Section 58). Smaller faults may be buried and unmapped, but that has not been shown. Letting deep rock flow into the gaps under a 100 km block instead would need about 3×10¹⁴ Pa s, far runnier than any lower crust measured (10¹⁶ or more).
 2. **The push is weak.** Land pushes on ocean with 0.7-1.6×10¹² N/m (deeper ocean, more push). So the crust must average under **10-36 MPa**, and its base under 0.08-0.19 MPa. Earthquakes release a median of about 4 MPa, which suggests weak faults; mountain studies argue for ten times more. DTAT's D1 asks for even weaker crust, so this adds no new kind of weakness, but it needs it **earlier, and under cold land too**.
 3. **The ocean side must give way.** The push also has to shorten the ocean floor or shove it under the edges. That cost is not included above, and it may be larger than the push.
 4. **What starts it, and what keeps the stretch even?** Stretching usually gathers in a few rifts. Even stretching is not shown.
@@ -1218,6 +1218,43 @@ These show that each part can happen. None shows it happening in 150 days.
 **Limits.** Pangea is treated as one disc with one crust thickness. The elastic figures are textbook values from memory. Papers were read as abstracts or search summaries, except the Midcontinent textbook chapter and Rey et al., of which the relevant parts were read. No computer model of the spreading has been run.
 
 **Sources.** Bignami et al. 2019, *Sci. Rep.*, doi 10.1038/s41598-019-40958-z. Rey, Coltice & Flament 2014, *Nature*, doi 10.1038/nature13728. Marshak & Paulsen 1996, *Geology*. *Earth Structure* (2nd ed.) section 22.7. Central Indian Ocean: *Geology* 21:1043 (1993). Pollitz 2019 and Panet et al. (USGS publication pages). Lamb & Fonstad 2010, *Nature Geoscience*, doi 10.1038/ngeo894. USGS Open-File Report 79-1239.
+
+---
+
+## 58. Are the old cores cut by closely spaced faults? (O22, O16) (2026-12-22, FIRST PASS)
+
+**Question.** Section 57 needs faults every 5-15 km, each dropping the crust 170-720 m, across all the land. Do deep seismic surveys show that? Thin sheets of once-molten rock inside old crust make good markers: if the crust was cut after a sheet formed, the sheet is cut too. At about 6 km/s and 25 Hz, steps of more than about 60 m should show (my estimate).
+
+### 58.1 What the surveys show
+| Place | On a mapped craton? | What was seen | For or against |
+|---|---|---|---|
+| **Wollaston Lake, Saskatchewan** | Yes | One narrow band followed for **about 160 km**, changing depth by only about 7 km and "smoothly dipping". Needed: at least 10 steps | **Strongly against** |
+| **Central Kaapvaal, South Africa** | Yes | 500 km of lines show a "locally flat, sharp" crust base | Against, weakly: the boundary is 1-3 km thick, so small steps could hide |
+| **Winagami, Alberta** | No | Sheets under about 120,000 km². Single reflections run up to 40 km. In places they are cut and offset | **Against,** in part |
+| **Decatur, Illinois** (3-D survey) | No | A sheet in the basement "disrupted by a coherent pattern" of breaks at right angles, read as small faults | **For,** but the area is small and the offsets are small |
+| **Nemaha zone, Kansas** | No | Drops of 0-760 m on one fault zone | Right size; spacing not given |
+| **Siljan, Sweden, and others** | No | Many sheets described as "largely undeformed" since they formed | Against |
+
+"Craton" means inside the Hasterok et al. (2022) craton polygons.
+
+### 58.2 The way round: cratons stay whole
+**Cratons do not have to break. They can sit still, like rafts, while the land around them stretches.**
+- **It costs nothing in sea level.** Once all land is covered, the sea's height depends only on the water added and the average height of the land at the start, not on which land sank. It ends 139-160 m above the old sea.
+- **So a craton that never moves is covered if its ground stood below about 132-154 m** (2.8-3.9×10⁷ km³ of water). The best limit before was 80-110 m (Section 49.4). In the height patterns tried, 30-44% of land lies that low, and cratons are 19%.
+- **It suits the keels (P9).** Nothing above a keel has to stretch.
+- **It fits the owner's rule** (2026-12-21) that cold cratons may be covered because they stood low. As before, that they were low is a requirement, not a result.
+
+### 58.3 What it does not fix
+1. **Alberta.** Unbroken runs of up to 40 km lie **outside** the craton polygons. Blocks that wide would tilt too far to be covered (Section 57.3). If such runs are common outside cratons, the idea fails.
+2. **Spacing in ordinary crust is still not measured.** No paper found gives it for basement under flat sediments.
+3. **"The sheets came later" is not used as an escape.** If a sheet formed after the stretching, it would not be cut. That may be so, but it has not been shown.
+
+### 58.4 Verdict
+**Even stretching of all land, cratons included: Contradicted** at Wollaston Lake. **Stretching of the land around the cratons: Unresolved,** weakened by Alberta, helped a little by Illinois. O16 gets easier if it holds.
+
+**Limits.** Few surveys, and none designed to look for this. Read in full or in relevant part: Brown & Kim (2020), the Alberta chapter, Abbott et al. (2013) on crust bases. Read as abstracts or search summaries: Wollaston Lake (2007 study), Decatur, Kansas. The Wollaston Lake band may be fluid-filled or a sheared zone instead of a single sheet; its smoothness counts either way.
+
+**Sources.** Brown & Kim 2020, *Geosciences* 10:449. Wollaston Lake: *Tectonophysics* 2007 (S0040195107001588). Alberta: IntechOpen, doi 10.5772/intechopen.72766. Abbott et al. 2013, *Tectonophysics* 609:690. McBride et al. 2018, AAPG abstract 90323. Kansas: GSA Connects 2024, abstract 405424.
 
 ---
 
