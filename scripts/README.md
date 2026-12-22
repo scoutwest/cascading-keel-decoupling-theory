@@ -16,6 +16,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `edge_push.py` | The Section 52.3 push with the land surface included, and the cascade with many starts | none |
 | `same_rock_density.py` | The Section 53.1 density of one rock before and after, and the layer it implies | none (values from Kono et al. 2009 are in the script) |
 | `crack_spacing.py` | The Section 53.3 crack spacing, time and energy, and the Fiordland densities | none (values from Daczko et al. 2001 are in the script) |
+| `jijal_heat.py` | Section 55: how far short of about 800 °C ordinary crust is, and the magma needed to make it up | none (shares are copied from `moho_temperature_map.py`) |
 | `shear_route.py` | Section 54: faults needed to shatter the layer, and the force needed to shear it | none (flow law from Rybacki & Dresen 2000 is in the script) |
 | `partial_drop.py` | The Section 53.2 share of the drop that cracks the next block, and how far apart the starts may be (about 30 s) | none |
 | `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |

@@ -65,12 +65,12 @@ for i, (name, lo, hi, note) in enumerate(rows):
         b.text(hi + 12, y, note, fontsize=13, va="center", color=INK)
 b.set_yticks(range(len(rows)), [r[0] for r in rows][::-1], fontsize=13, color=INK)
 b.set_ylim(-0.6, len(rows) - 0.15)
-b.text(800, len(rows) - 0.2, "low-water rock seen", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
+b.text(800, len(rows) - 0.2, "full change seen", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
 b.text(662, len(rows) - 0.2, "no working route known", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
 b.set_xlabel("Temperature (°C)", fontsize=13)
 
 fig.text(0.5, 0.04,
-         "Heat has moved only about 370 m through rock since the Flood, so a thick layer is still close to its temperature then (Section 49.4). Quakes and shear do not solve this (54).\n"
+         "Heat has moved only about 370 m through rock since the Flood, so a thick layer is still close to its temperature then (Section 49.4). Quakes and shear do not solve this (54, 55).\n"
          "Arrows are limits: the true value lies somewhere along them or beyond.\nSources: CRUST1.0; Ernst & Liu 1998; Daczko et al. 2001; and abstracts of Bradshaw 1989, Garrido et al. 2016, Wolf & Wyllie 1993, Rudnick et al. 2024.",
          ha="center", va="center", fontsize=12, color=MUTED)
 fig.subplots_adjust(left=0.115, right=0.98, top=0.89, bottom=0.14)

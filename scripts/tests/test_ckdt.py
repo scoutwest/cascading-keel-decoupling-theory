@@ -6,6 +6,7 @@ import numpy as np
 import cool_route
 import crack_spacing
 import ledger
+import jijal_heat
 import same_rock_density
 import shear_route
 from ckdt import constants as c
@@ -90,6 +91,19 @@ class CrackSpacingTests(unittest.TestCase):
         self.assertGreater(crack_spacing.crack_cost(.007, 100), crack_spacing.crack_cost(.036, 100))
         layer = heat.converting_thickness(500, 0.06)
         self.assertLess(crack_spacing.crack_cost(.007, 1000), 0.01 * heat.energy_per_area(500, layer) / layer)
+
+
+class JijalHeatTests(unittest.TestCase):
+    def test_collapse_heat_cannot_close_the_gap(self):
+        self.assertLess(jijal_heat.self_heating(), 0.2 * (800 - jijal_heat.MEDIAN))
+
+    def test_magma_heat_balances(self):
+        gained = jijal_heat.LAYER * c.RHO_LOWER * c.CP_ROCK * (800 - jijal_heat.MEDIAN)
+        lost = jijal_heat.magma_needed(800) * jijal_heat.RHO_MAGMA * (jijal_heat.LATENT + c.CP_ROCK * 400)
+        self.assertAlmostEqual(gained / lost, 1, places=9)
+
+    def test_even_700_c_is_too_rare(self):
+        self.assertLess(jijal_heat.SHARE[700], jijal_heat.NEED[0])
 
 
 class ShearRouteTests(unittest.TestCase):

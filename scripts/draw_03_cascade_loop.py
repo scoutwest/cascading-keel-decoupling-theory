@@ -66,7 +66,7 @@ for k, (col, txt) in enumerate([(GREEN, "reported in the literature (abstracts a
     ax.add_patch(Rectangle((lx + 0.2, yy - 0.1), 0.35, 0.2, fc=col, ec="none", zorder=5))
     ax.text(lx + 0.7, yy, txt, ha="left", va="center", fontsize=9, zorder=5)
 
-fig.text(0.5, 0.012, "Schematic: timing is not shown. Evidence from Sections 33, 49 and 52-54; the loop as a whole is my synthesis from the cited findings.",
+fig.text(0.5, 0.012, "Schematic: timing is not shown. Evidence from Sections 33, 49 and 52-55; the loop as a whole is my synthesis from the cited findings.",
          ha="center", va="center", fontsize=9.3)
 fig.savefig(os.path.join(OUT, "03_cascade_loop.png"))
 fig.savefig(os.path.join(OUT, "03_cascade_loop.svg"))

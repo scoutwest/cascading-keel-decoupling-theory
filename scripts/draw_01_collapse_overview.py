@@ -119,7 +119,7 @@ for y, t in [(CR, "Crust base" + NL + "depth 35 km (21.7 mi)"),
 fig.text(0.5, 0.135,
          "Hoped-for case: rock 10% denser, layer 5.5 km before and 5.0 km after, highest ground drops 0.5 km." + NL +
          "Measured on one rock in Pakistan: 6% denser, which needs a layer about 9-12 km thick (Section 53.1). The rock's own hornblende supplies the water." + NL +
-         "NO KNOWN ROUTE: for solid rock below about 800 C, except within 2 cm of cracks (Section 54). NOT SHOWN: that this rock lay under most of the land.",
+         "NO KNOWN ROUTE: for solid rock below about 800 C, so most land (Sections 54, 55). NOT SHOWN: that this rock lay under most of the land.",
          ha="center", va="center", fontsize=10.5, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
 fig.text(0.5, 0.045,
          "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed." + NL +

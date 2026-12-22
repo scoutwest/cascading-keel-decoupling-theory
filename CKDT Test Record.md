@@ -1085,6 +1085,46 @@ In another Fiordland body, the Malaspina Pluton, zones run from centimetres to m
 
 ---
 
+## 55. Why did Jijal change right through when Fiordland did not? (O20) (2026-12-22, FIRST PASS)
+
+**Question.** Section 54 left one natural case of solid, water-poor rock changing right through: Jijal, Pakistan. What was different there? Section 37 said the model fails if the answer is heat. Script: `scripts/jijal_heat.py`.
+
+### 55.1 What the Jijal team reports
+Three conference abstracts, read in full: Sánchez-Navas et al. (2005), Padrón-Navarta et al. (2008), Garrido et al. (2016), all at the European Geosciences Union.
+
+| Possible difference | Evidence | Answer |
+|---|---|---|
+| **Melt** | Garnet started on the hornblende, then "grew directly from the melt phase". Water freed from hornblende melted the plagioclase, and "the H2O content of the melt hence controlled the overall rate" | **Most likely the reason** |
+| **Heat** | 800 ± 50 °C. The 2016 abstract names "burial and partial melting" as the key factors | **Yes, because melting needs it** |
+| Outside water | The path is described as fluid-absent until hornblende breaks down | Not needed |
+| Shear | The 2008 abstract explains the garnet's growth "in the absence of deformation" | Not needed |
+| Cracks from shrinking | Not mentioned in any of the three | No support found |
+
+**It slowed down too.** As hornblende was used up, melting became sluggish and garnet growth slowed (2005). No duration is given.
+
+**Other temperature estimates.** Rutile grains give up to about 860 °C, and mineral pairs 818 ± 80 °C at 1.2 ± 0.2 GPa (*J. Mineral. Petrol. Sci.* 115(2), abstract read). George et al. (2022, *J. Metamorphic Geology*, doi 10.1111/jmg.12622) are reported to give 850-1,050 °C, with slow, incomplete reaction in water-free rock even then. **That paper is known only from a search summary**; its page could not be opened. If it is right, the shortfall below is worse.
+
+### 55.2 How far short is ordinary crust?
+| Temperature needed | Share of the western and central US that hot | Needed |
+|---|---|---|
+| 700 °C | 36% | 68-87% |
+| 750 °C | 22% | 68-87% |
+| 800 °C | 12% | 68-87% |
+| 850 °C | 6% | 68-87% |
+
+The middle value for the region is 649 °C, about **150 °C short** of 800 °C. The map's uncertainty is about 70 °C. Even if the whole map read 70 °C too low, the share would be under 36%.
+
+### 55.3 Could something supply the heat?
+- **The collapse itself:** about 18 °C, if none of it escapes. Far too little.
+- **Magma from below:** warming a typical 8.8 km layer to 800 °C takes about 1.8 km of basalt magma. Heat spreads only about 7 m through rock in 150 days, so the magma would have to lie in sheets about 14 m apart or closer, all through the layer, under most of the land. Nothing known does that, and hot magma would also lift the land. **Unsupported.** (Magma values are round assumed figures.)
+
+### 55.4 Verdict
+**The best answer is heat: Jijal was hot enough to melt a little, and Fiordland mostly was not.** So Section 37's fail condition is met. **Moho collapse as the cause of most land sinking: Unsupported.** For land with a crust base near 800 °C or hotter it stays Unresolved. What the model does next is the owner's decision (Section 37, step 1).
+
+**Limits.** This is an inference from two places, not a controlled test. Their temperature ranges touch at 750 °C, and Fiordland's cracks may themselves have been opened by melt (Section 53.3). Laboratory melting starts below 750 °C (Section 49.1), so the true limit could be nearer 750 °C; at 22% that still fails. Only one region is mapped, and its west is unusually hot. The experiment in Section 37 step 4 could still overturn this, if crushed rock with little water changes at 600-700 °C, but something would then have to crush the rock.
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.
