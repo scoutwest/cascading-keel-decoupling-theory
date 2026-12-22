@@ -141,6 +141,13 @@ class FloodTests(unittest.TestCase):
         top = flood.HMAX - 0.10 / 1.10 * high * 1000
         self.assertAlmostEqual(top + flood.CUBITS, sea)
 
+    def test_sea_load_is_about_one_megapascal_per_100_m(self):
+        self.assertAlmostEqual(flood.water_load(100), 1.0, delta=0.01)
+
+    def test_lower_hills_need_a_smaller_drop(self):
+        h = flood.heights()
+        self.assertLess(400 - flood.cap(h * 400 / flood.HMAX, 3.35e7), flood.HMAX - flood.cap(h, 3.35e7))
+
     def test_scour_needs_rock_far_runnier_than_any_measured(self):
         self.assertLess(flood.scour_viscosity(475) * 1e5, 1e16)
 

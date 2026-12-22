@@ -56,3 +56,8 @@ def self_levelling(gain, water_km3, crust=2850.0, mean=200.0):
     base = max(((1 - slope) * (HMAX - F * mean) + CUBITS - rise) / (1 - F), 0.0)
     sea = rise + F * ((1 - slope) * mean - base)
     return slope, base / s / 1e3, (base / s + root_ratio(crust) * HMAX) / 1e3, sea
+
+
+def water_load(depth, density=1025.0):
+    """Pressure (MPa) that a depth (m) of sea water adds everywhere beneath it."""
+    return density * c.G * depth / 1e6

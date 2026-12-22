@@ -8,7 +8,7 @@
 | File | Holds |
 |---|---|
 | This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)** **49 (the newest test)** and **50 (what DTAT is)** |
-| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, and the older front matter |
+| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51, and the older front matter |
 | `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
@@ -29,7 +29,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Why this version is simple:** the rock carries its own water, so none has to be brought down from above or up from below. The change has been seen in nature (Pakistan) and made in the laboratory in about a week. The heat stays deep, so the ocean does not boil.
 
-**What could still sink it:** the rock needs to be hot, about 800 °C. The oldest, coldest parts of the continents are far cooler than that, so they would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or that one collapse would set off the next.
+**What could still sink it:** speed. The change has only been made quickly at about 800 °C, and most crust is cooler than that at its base. Garnet does form in such rock down to about 600 °C, and much of the land may be that warm, but no one has shown it can form there within months. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or that one collapse would set off the next.
 
 ---
 
@@ -121,7 +121,7 @@ Hornblende-bearing mafic rock turns to garnet granulite. A density gain d thins 
 | 20% | 5.6-12% | 4.5-9.4 km | 20 K / 17-37 K |
 | 30% | 4.8-11% | 4.9-10.9 km | 30 K / 14-34 K |
 
-The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is room, though the low end takes nearly all of it. Too much hornblende spoils it: more melt, less shrinkage, and a heat bill the collapse cannot pay. **The useful window is about 5-20% hornblende.** (`scripts/simplest_model.py`; Section 49.)
+The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is room, though the low end takes nearly all of it. Too much hornblende spoils it: more melt, less shrinkage, and a heat bill the collapse cannot pay. **The useful window is about 5-20% hornblende.** (`scripts/simplest_model.py`; Section 49.) The table is for rock hot enough to melt a little, near 800 °C. The gain on the cooler route (49.4) has not been measured and may be smaller.
 
 ![The Moho layer before, during and after the collapse](images/01_collapse_overview.png)
 
@@ -129,7 +129,7 @@ The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is r
 Nothing leaves the column, so its weight does not change. The keel feels no new load and has no reason to move (P9), and the land has no reason to bounce back. The cost: the later rise of the land is not free, and is DTAT's to explain.
 
 ### 4.4 Trigger and cascade
-Lower-crustal earthquakes at 30-40 km are observed in cratonic Africa (Section 33). One collapsing block presses on its neighbour by about 100 MPa (Section 41). If blocks differ in strength by no more than about 100 MPa, every ready block next to a collapse goes; at about 200 MPa the chain dies unless nearly all the land is ready (Section 49.5).
+Lower-crustal earthquakes at 30-40 km are observed in cratonic Africa (Section 33). One collapsing block presses on its neighbour by about 100 MPa (Section 41). If blocks differ in strength by no more than about 100 MPa, every ready block next to a collapse goes; at about 200 MPa the chain dies unless nearly all the land is ready, or the rising sea helps to push (Section 49.5).
 
 ![The cascade: how one collapse could trigger the next](images/03_cascade_loop.png)
 
@@ -180,9 +180,10 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 - Keels are intact today; the collapse does not touch them.
 
 ### 7.2 Cuts against
-- **Cold cratons.** Measured Moho temperatures are below 400 °C (Siberia) and 500-600 °C (Tanzania), far under 800 °C (49.4).
+- **Cold cratons.** Measured Moho temperatures are below 400 °C (Siberia) and 500-600 °C (Tanzania), far under 800 °C. Siberia fails; Tanzania is borderline if the reaction runs near 600 °C (49.4).
+- **Most measured crust is below 750 °C.** In the western and central United States only 22% is that hot at its base (49.4).
 - **Some cratons show no trace.** Near Kimberley the Moho is sharp and the lowermost crust is not mafic (Section 48).
-- **Strong rock could stop the chain.** Lofoten lower-crust faults give local stress drops above 1 GPa (49.5).
+- **Strong rock could stop the chain.** Lofoten lower-crust faults give local stress drops above 1 GPa, though stress drop is not the same as closeness to failure (49.5).
 - The laboratory rock was powder. Coarse rock reacts more slowly, by an amount not measured.
 - Net shallow water is only about 3×10⁷ km³ (Section 35).
 
@@ -192,9 +193,9 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 | ID | Problem | Status now |
 |----|---------|------------|
-| **O20** | **Temperature.** The reaction is shown only near 800 °C. Is, and was, the crust base that hot under enough land? | **The main threat.** Checkable today (49.4) |
+| **O20** | **Speed at 550-650 °C.** Does cracked, hornblende-bearing rock make garnet there within 150 days, and how much denser does it get? | **The main threat.** Garnet forms down to about 600 °C, and in the one region mapped the area is just short at 600 °C and enough at 550 °C; the speed is unknown (49.4) |
 | **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-11 km thick, under the land that must sink | Exists in places; extent unknown |
-| **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, and block strengths within about 100 MPa of each other | Has a number to test (49.5) |
+| **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, and blocks within about 100 MPa of each other in how close they are to failing (200 MPa with the sea's help and 85% ready) | Has a number to test (49.5) |
 | **O16** | **Land that does not collapse** (warm thin margins 18% of Pangea; cold cratons up to 19%) must have stood low: below 80-110 m at best, 35-74 m in 49.6 | Thin crust does stand low. Margins plus **all** cratons (37%) do not fit |
 | O17 | **Fluid at the crust base** | **Eased:** the rock carries its own (49.1). What is left is part of O15 |
 | O9 | **More net water** | Helpful, no longer pressing |
@@ -216,7 +217,8 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Net shallow water | about 3×10⁷ km³ |
 | Craton Moho: depth, pressure | 39.0 km, 1.07 GPa (medians, CRUST1.0) |
 | Lower crust thickness | 11.2 km continental, 12.5 km craton (medians) |
-| Reaction conditions seen | 1.1 ± 0.1 GPa, 800 ± 50 °C (Jijal); 1.0 GPa, 825 ± 25 °C, 8 days (laboratory) |
+| Reaction conditions seen | 1.1 ± 0.1 GPa, 800 ± 50 °C (Jijal); 1.0 GPa, 825 ± 25 °C, 8 days (laboratory); garnet on cooling to about 600 °C, duration not known (Enderby Land) |
+| Crust base at least 550 / 600 / 750 °C | 82% / 66% / 22% of the western and central United States |
 | Net density gain | 5-14% for 5-30% hornblende |
 | Layer needed for 0.5 km | 4-11 km |
 | Hornblende that holds enough water | 5% (0.1 wt% water in the rock) |
@@ -237,23 +239,21 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ## 37. Next steps and pending decisions (present this section when asked "what's next?")
 
-**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Its temperature, its extent and its chain reaction are not.
+**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Its speed below about 800 °C, its extent and its chain reaction are not.
 
 **Decided by the owner (2026-12-21)**
 1. **Cold cratons:** it is enough that they were covered because they stood low. They need not sink (Section 1 gives the cost).
 2. **Serpentinite (mode S) is retired** (DE-17).
-
-**Still open for the owner:** scour (mode X) was moved to Dead Ends the same day (DE-18) and has not been confirmed.
+3. **Scour (mode X) is retired** (DE-18; confirmed 2026-12-22).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
-1. **Temperature (O20).** Collect measured Moho temperatures from xenoliths outside the cold cratons. Rock at that depth has not cooled since the Flood (49.4), so today's values test the model directly. **Fails if** most non-craton crust is below about 750 °C and no cooler garnet-forming reaction is found.
-2. **A cooler reaction.** Find the lowest temperature at which hornblende + plagioclase makes garnet at 1.0-1.1 GPa without outside water, and how fast.
-3. **The rock (O15).** Measured densities of a paired hornblende gabbronorite and garnet granulite (Jijal), and how common hornblende is in lower-crust xenoliths. About 14% makes the model nearly self-running (49.6). **Fails if** it is about 6% or less, because the layer would then be thicker than the lower crust.
-4. **The chain (O4).** Stress drops of large lower-crustal earthquakes. **Fails if** typically well above 100 MPa. Then correct Section 41 for the free surface.
-5. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
-6. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
+1. **Speed at 550-650 °C (O20).** Does cracked or sheared, hornblende-bearing mafic rock make garnet at about 1 GPa within 150 days, and how much denser does it get? At 750-800 °C the model fails its own area test in the one region mapped (49.4), so it now depends on this. **Fails if** the reaction needs much more than about 600 °C to finish in months. One search found no rate for days to years; the natural timescales it found were far longer (Section 51.4).
+2. **The rock (O15).** Measured densities of a paired hornblende gabbronorite and garnet granulite (Jijal), and how common hornblende is in lower-crust xenoliths. About 14% makes the model nearly self-running (49.6). **Fails if** it is about 6% or less, because the layer would then be thicker than the lower crust.
+3. **The chain (O4).** How much added stress sets off real lower-crustal earthquakes. **Fails if** blocks typically differ by well over 200 MPa in how close they are to failing. Then correct Section 41 for the free surface.
+4. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
+5. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
 
-**Thermal state (decided 2026-11-29).** Each mode states the Moho temperature it needs, and only measured xenolith values are compared with it. No steady-state geotherm (DE-6) and no assumed starting state.
+**Thermal state (decided 2026-11-29).** Each mode states the Moho temperature it needs, and only values from xenoliths or from seismic speed just below the Moho (added 2026-12-22) are compared with it. No steady-state geotherm (DE-6) and no assumed starting state.
 
 ---
 
@@ -273,14 +273,14 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Speed | "fast kinetic" read from the textures; no duration given | 8-day runs |
 | State beforehand | "highly metastable", "substantially overstepped" | n/a |
 
-The authors link the Jijal change to burial, from 0.5 to 1.1 GPa. CKDT needs an earthquake to do that job in rock already at depth, which is **not** shown.
+The authors link the Jijal change to burial, from 0.5 to 1.1 GPa. Burial is not required, though: mafic granulites in Enderby Land, Antarctica, grew garnet while cooling from about 900 to 600 °C (Ellis & Green 1985). So rock can become ready without moving down. An earthquake would only have to speed the change up, which is **not** shown.
 
 **How much hornblende?** 5% holds the 0.1 wt% of water that Section 45 needed to fill the pores. The water then has to travel only about a grain, and it spreads about 3.6 mm along wet grain boundaries in 150 days.
 
 ### 49.2 What it costs
 1. **Melt takes up room.** Water freed at this heat goes into melt, which is light. Counting it, 5-30% hornblende gives a net density gain of 5-14%, not the flat 10% used before (table in 4.2).
 2. **Melting takes heat.** The collapse's own heat covers it up to about 15-30% hornblende.
-3. **It must be hot.** See 49.4.
+3. **It must be hot enough to be quick.** See 49.4.
 
 *Assumed:* 2 wt% water in hornblende, 8 wt% in the melt (top of the measured 2-8%; a drier melt means more melt and a worse result), melt 2.5 g/cm³, latent heat 400 kJ/kg, start 3.05 g/cm³. The end density runs from 3.27 (average lowermost crust, Hacker et al.) to 3.50 (laboratory residue with 41% garnet). The heat released by garnet growth itself is not counted.
 
@@ -288,9 +288,20 @@ The authors link the Jijal change to burial, from 0.5 to 1.1 GPa. CKDT needs an 
 1. **"A craton with no leftover layer needs another explanation"** (Section 48). Not so: up to 13-32% of the land needs no drop at all (4.1), so a sharp Moho at Kimberley is not a contradiction. Low-velocity Archean cratons of that kind are part of the Archean crust, which is about 7% of continental area (Rudnick & Gao).
 2. **"No dense lower crust is seen in CRUST1.0"** (Section 36.3). CRUST1.0 gives one density to a whole thick layer. Hacker et al. (2015), who separate out the lowermost crust, find 3.27 g/cm³ against 3.07 for the lower crust as a whole.
 
-### 49.4 A real test gained: temperature
-Heat has moved only about 370 m through rock in the 4,370 years since the Flood. So under the model's own timeline, a layer kilometres thick that was at 800 °C in the Flood **is still close to 800 °C today**, and a craton that is cold today did not collapse this way. It does not matter when the xenoliths erupted: a cold Moho before the Flood could not start the reaction, and a cold Moho after it did not have it.
-- **Siberia (below 400 °C) and Tanzania (500-600 °C) fail.** Mozambique Belt and Montana (above 650 °C) are not excluded.
+### 49.4 A real test gained: temperature (rewritten 2026-12-22)
+Heat has moved only about 370 m through rock in the 4,370 years since the Flood. So under the model's own timeline, a layer kilometres thick is **still close to the temperature it had in the Flood**, and a craton that is cold today did not collapse this way.
+
+**800 °C is where the reaction has been seen to run fast, not the lowest temperature at which garnet forms.**
+- Laboratory: near 1 GPa, melting that leaves garnet and hornblende behind reaches below 700 °C (Wolf & Wyllie 1994).
+- Nature: Enderby Land garnet grew on cooling to about 600 °C (49.1). The author's thesis calls that cooling slow.
+
+**How much land is hot enough?** One region is mapped, from seismic speed and not from heat flow (Schutt et al. 2018; `scripts/moho_temperature_map.py`; Section 51.1):
+| Crust base at least | 750 °C | 700 °C | 650 °C | 600 °C | 550 °C |
+|---|---|---|---|---|---|
+| Western and central United States | 22% | 36% | 50% | 66% | 82% |
+
+The model needs 68-87% (49.5). **If the reaction needs 750-800 °C, the model fails there. If it runs at about 550 °C, there is enough warm crust; at 600 °C the region falls just short.** The west of this region is unusually hot, so other places may do worse. The map's typical uncertainty is about 70 °C.
+- **Siberia (below 400 °C) fails. Tanzania (500-600 °C) is borderline.** Mozambique Belt and Montana (above 650 °C) are not excluded.
 - Cold cratons must therefore have been covered because they stood low. **Which land was low before the Flood cannot be checked, so this is a requirement, not a result** (accepted by the owner, 2026-12-21). All cratons (19%) fit in the 13-32% that at best needs no drop only toward the upper end, and the tighter limit in 49.6 leaves less; all cratons plus all margins (37%) do not fit.
 
 ![The reaction conditions against measured Moho pressure and temperature](images/04_temperature_test.png)
@@ -303,7 +314,11 @@ Section 41 had no figure for the spread of block strength in the cracking route.
 | 85% | 85% | 11% | 0% |
 | 95% | 95% | 76% | 0% |
 
-So ordinary fault strengths give a complete chain from a **single** start. The risk: those stress drops are for crustal faults. Short faults in Lofoten lower-crust rock imply more than 1 GPa (Campbell et al. 2020), and if whole blocks are like that the chain fails.
+So ordinary fault strengths give a complete chain from a **single** start. The risk: those stress drops are for crustal faults. Short faults in Lofoten lower-crust rock imply more than 1 GPa (Campbell et al. 2020).
+
+**Two things ease this (2026-12-22, Section 51.2).**
+1. **The sea helps to push.** Water spreads over the land as it sinks. The 54-144 m that ends up over average land adds 0.5-1.4 MPa everywhere at once. With a 200 MPa spread and 85% of the land ready, collapse rises from 11% to 63-70%; with 95% ready, from 76% to 95%. At 300 MPa the chain still fails. This assumes the load pushes blocks toward failure; on some faults it would clamp them instead.
+2. **Closeness to failure is what counts, not stress drop.** A strong fault that is nearly loaded needs only a small push. Aftershocks are common where stress rose by more than about 0.05 MPa (King et al. 1994, for ordinary crustal faults). Whether the lower crust sits that close to failure is not known.
 
 ### 49.6 Why high ground would sink most
 The 0.5 km target needs the highest ground to sink far more than the low ground. That looks like a coincidence, but ordinary isostasy supplies it. Land floats, so high ground stands on thicker crust with a **deeper base**: 6.6-8.3 m of extra crust for each metre of height. If the rock converts below one fixed depth, high ground has the most rock below it and sinks the most.
@@ -327,7 +342,7 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 Moving rock under the sea floor has one real virtue: it lifts the sea as the land sinks, so the uniform drop falls from about 0.8 km to 0.47 km. But squeezing a 12.5 km channel out from under Pangea in 150 days with 50 MPa of drive needs a viscosity of about 10¹⁰ Pa s. The lowest figure found for weak lower crust, under Tibet, is an upper bound of 10¹⁶. A million times short: DE-18.
 
 ### 49.8 Verdict
-**Unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. What is left is one hard condition (about 800 °C) and two unknowns (extent of the rock, strength of the blocks). Nothing here shows it happened.
+**Unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. What is left is one hard question (whether the reaction can run within months at about 550-650 °C) and two unknowns (extent of the rock, and how close the blocks are to failing). Nothing here shows it happened.
 
 **Changes to the claim register (Section 28):**
 | Claim | Was | Now |
@@ -335,13 +350,13 @@ Moving rock under the sea floor has one real virtue: it lifts the sea as the lan
 | K13 reaction within 150 days | Unresolved | Unresolved; shown for powder at 825 °C in 8 days, not for coarse rock |
 | K14 fluid reaches 35-42 km | Unresolved | **Not needed** for hornblende-bearing rock |
 | K16 the collapse covers the margins | Unresolved | Not needed if the margins stood low enough (49.4, 49.6) |
-| K22 mode G | Unresolved | Unresolved; **Contradicted** for cratons as cold as Siberia and Tanzania |
+| K22 mode G | Unresolved | Unresolved; **Contradicted** for cratons as cold as Siberia; Tanzania borderline (49.4) |
 | K10-K11, K17-K18 mode S | mixed | Retired (DE-17) |
 | K23 mode X | Unresolved | **Unsupported**, retired (DE-18) |
 
 **Limits.** The Jijal numbers are from conference abstracts and the laboratory numbers from the paper's abstract; the full papers were blocked. Hacker et al. (2015), Rudnick & Gao and the abstracts were read directly; the Tibet and Lofoten figures are from search summaries. Reaction speed in coarse rock, the paired rock densities and the pre-Flood temperature are not known. The pre-Flood heights are invented (Section 35.4).
 
-**Sources.** Garrido et al. 2016, EGU2016-11165; Padrón-Navarta et al. 2008, EGU2008-A-09686; Sánchez-Navas et al. 2005, EGU05-A-06835; Wolf & Wyllie 1993, *J. Geology* (garnet growth during amphibolite anatexis) and 1993 companion on melting at 10 kbar (CaltechAUTHORS); Hacker, Kelemen & Behn 2015, *Annu. Rev. Earth Planet. Sci.* 43:167-205; Rudnick & Gao, *Treatise on Geochemistry* 4.1; Mooney & others 2002, *BSSA* (fast basal layer, North America); Clark & Royden 2000, *Geology*; Campbell et al. 2020, *Nature Communications*. Their ages are not used (P1).
+**Sources.** Garrido et al. 2016, EGU2016-11165; Padrón-Navarta et al. 2008, EGU2008-A-09686; Sánchez-Navas et al. 2005, EGU05-A-06835; Wolf & Wyllie 1993, *J. Geology* (garnet growth during amphibolite anatexis) and 1993 companion on melting at 10 kbar (CaltechAUTHORS); Hacker, Kelemen & Behn 2015, *Annu. Rev. Earth Planet. Sci.* 43:167-205; Rudnick & Gao, *Treatise on Geochemistry* 4.1; Mooney & others 2002, *BSSA* (fast basal layer, North America); Clark & Royden 2000, *Geology*; Campbell et al. 2020, *Nature Communications*. Added 2026-12-22 (abstracts only): Ellis & Green 1985, *J. Petrology* 26:633; Ellis 1979, thesis, University of Tasmania; Wolf & Wyllie 1994, *Contrib. Mineral. Petrol.* 115:369; Schutt, Lowry & Buehler 2018, *Geology* 46:219; King, Stein & Lin 1994, *BSSA* 84:935. Their ages are not used (P1).
 
 ---
 
@@ -353,7 +368,7 @@ CKDT puts the land under water. **Differential Terrane Accretion Theory (DTAT)**
 
 The continents are a patchwork of crust pieces, called **terranes** or provinces. In DTAT the crust slides sideways on a weak layer at its base, while the deep keels below stay still. One edge of a sliding piece stretches thin and stays under water. The other piles up against the cratons and other pieces and becomes mountains. That piling up is **accretion**. "Differential" is read here as the pieces moving by different amounts; DTAT does not define the word.
 
-The waters go down (Genesis 8) because the sea falls. As the thin edges deepen they take in water, which gives about half to two-thirds of the fall. The rest is not explained. (An earlier version of this section said the land mostly rises instead. DTAT has shown that is wrong: moving floating crust sideways cannot raise its average level.)
+The waters go down (Genesis 8) because the sea falls. As the thin edges deepen they take in water, which gives about half to two-thirds of the fall. Water going back into the ground gives more. The rest is not explained. (An earlier version of this section said the land mostly rises instead. DTAT has shown that is wrong: moving floating crust sideways cannot raise its average level.)
 
 ### 50.2 How the two halves fit
 | | CKDT (this file) | DTAT |
@@ -374,7 +389,7 @@ The waters go down (Genesis 8) because the sea falls. As the thin edges deepen t
 | ID | Problem | Size |
 |---|---|---|
 | D1 | **Weakness.** The slip layer and the crust itself must both be very weak, with no energy wasted | Slip layer below about 0.11-0.46 MPa; crust breaking at a few MPa on average |
-| D15 | **Level.** The last part of the sea's fall has no cause | 84-163 m |
+| D15 | **Level.** The last part of the sea's fall has no cause, even after the released water goes back into the ground | 24-125 m (was 84-163) |
 | D5 | **Paths.** Whether each belt's crust came from these margins | Asia's own margins hold only 0.2-0.3 of its high ground; Tibet needs slides of 850-1,000 km |
 | D10 | **Timing.** The energy is released in the first half and used in the second | No store known |
 | D4 | **Floating in time.** Crust must settle to its floating level within months | Needs a mantle no stiffer than about 5×10¹⁶ Pa s; the usual figure, about 10²¹, rests partly on dates P1 excludes |
@@ -384,8 +399,8 @@ The waters go down (Genesis 8) because the sea falls. As the thin edges deepen t
 ### 50.5 What each now asks of the other
 1. **Slip layer.** DTAT's candidate is the melt this model's own reaction makes (Section 49.2). Hot land would slide and cold cratons stay put. One tension: a craton lying between a stretched margin and a belt, as in North America, would have to slide too.
 2. **Energy.** Shared. Any heat this model needs to drive its cascade (O20) comes out of what DTAT has left.
-3. **Temperature.** If the crust base was not near 800 °C (Section 49.4), DTAT loses its melt and its energy as well.
-4. **Scour** is retired here, not yet confirmed by the owner (DE-18). DTAT does not use it.
+3. **Temperature.** DTAT's melt needs rock hot enough to melt. If this model runs on the cooler route, 550-650 °C (Section 49.4), there may be little or no melt, and DTAT needs another slip layer. If the reaction does not run at all, DTAT loses its energy too.
+4. **Scour** is retired here (DE-18). DTAT does not use it.
 
 ### 50.6 Separating the continents, and the Arphaxadian epoch
 **Decided by the owner (2026-12-21):** the continents did not have to separate fully during the Flood year. DTAT has dropped it (DTAT DE-12). So neither theory now explains how one Pangea became seven continents, about 3,800 km apart on average.

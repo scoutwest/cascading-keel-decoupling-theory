@@ -20,7 +20,7 @@ W, H = 5.0, 2.1
 nodes = [
     (9.0, 9.3, "1. LOWER-CRUSTAL EARTHQUAKE", "Rock at 30-40 km breaks" + NL + "(such quakes are recorded in Africa)", GREEN),
     (14.6, 6.9, "2. HORNBLENDE FREES ITS WATER", "Seen in Jijal, Pakistan and in the laboratory;" + NL + "that a quake starts it is my inference", YELLOW),
-    (12.8, 3.9, "3. GARNET GROWS", "At 1.0-1.1 GPa and about 800 C;" + NL + "8 days in the laboratory, on powdered rock", GREEN),
+    (12.8, 3.9, "3. GARNET GROWS", "Seen at 1.0-1.1 GPa and about 800 C;" + NL + "8 days in the laboratory, on powdered rock", GREEN),
     (5.2, 3.9, "4. LAYER SHRINKS 5-12%", "Land above drops about 0.5 km" + NL + "(my arithmetic)", YELLOW),
     (3.4, 6.9, "5. STRESS CHANGE LOADS NEIGHBOURS", "About 100 MPa on the next block: enough if" + NL + "blocks differ by 100 MPa or less, unverified", RED),
 ]
@@ -53,8 +53,8 @@ ax.text(9.0, 5.5, "keel untouched (P9)", ha="center", va="center", fontsize=9.3,
 
 # needs box
 ax.add_patch(FancyBboxPatch((0.4, 0.35), 8.2, 1.15, boxstyle="round,pad=0.05,rounding_size=0.15", fc="#f1f1f1", ec="#999", lw=1.5, zorder=3))
-ax.text(4.5, 0.92, "Needs: a crust base near 800 C (O20);" + NL +
-        "mafic rock with about 5-20% hornblende, 4-11 km thick (O15);" + NL + "blocks of similar strength (O4)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
+ax.text(4.5, 0.92, "Needs: a reaction quick enough at 550-650 C (O20);" + NL +
+        "mafic rock with about 5-20% hornblende, 4-11 km thick (O15);" + NL + "blocks about equally close to failing (O4)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
 
 # legend
 lx, ly = 9.2, 0.35

@@ -17,11 +17,11 @@
    "item": "Temperature",
    "problem": "O20",
    "verdict": "Unresolved",
-   "need": "About 800 C (750-850 C) at the crust base; lower with no lab support",
-   "supply": "Own collapse heat {dT} K at 10% denser, enough to pay for melting at 5-15% hornblende or so",
-   "gap": "Cold cratons fail it: below 400 C (Siberia), 500-600 C (Tanzania), and rock at that depth cannot have cooled since the Flood",
-   "lever": "Moho temperatures outside cratons; a lower-temperature reaction",
-   "source": "24.6, 39, 49"
+   "need": "A reaction that finishes within 150 days at about 550-650 C; it has been seen fast only near 800 C",
+   "supply": "Own collapse heat {dT} K at 10% denser, enough to pay for melting at 5-15% hornblende or so. Garnet forms on cooling to about 600 C (Enderby Land). Crust base at least 550 / 600 / 750 C under 82 / 66 / 22% of the western and central US",
+   "gap": "No rate found at 550-650 C, and no density gain measured there; at 750-800 C too little crust is hot enough. Siberia (below 400 C) fails either way",
+   "lever": "Speed of garnet growth in cracked, hornblende-bearing rock at 550-650 C",
+   "source": "24.6, 39, 49, 51"
   },
   {
    "mode": "G",
@@ -39,11 +39,11 @@
    "item": "Trigger and cascade",
    "problem": "O4",
    "verdict": "Unresolved",
-   "need": "68-87% of land ready; block strengths spread over less than about 100-200 MPa",
-   "supply": "Push about 100 MPa; crustal stress drops 0.3-50 MPa",
-   "gap": "Lofoten lower-crust faults give local stress drops above 1 GPa, which would stop the chain; ready share unknown",
-   "lever": "Stress drop of large lower-crustal earthquakes",
-   "source": "40, 41, 49"
+   "need": "68-87% of land ready; blocks within about 100-150 MPa of each other in closeness to failure (200 MPa with the sea's load and 85% ready)",
+   "supply": "Push about 100 MPa; sea load 0.5-1.4 MPa everywhere; crustal stress drops 0.3-50 MPa",
+   "gap": "How close lower-crust blocks are to failing is unknown (Lofoten stress drops above 1 GPa show the rock can be strong); ready share unknown",
+   "lever": "Stress change that sets off lower-crustal earthquakes",
+   "source": "40, 41, 49, 51"
   }
  ],
  "shared": [

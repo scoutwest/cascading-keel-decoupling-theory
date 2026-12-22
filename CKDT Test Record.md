@@ -324,7 +324,7 @@ CKDT and the Differential Terrane Accretion Theory (DTAT) depend on each other b
 | CKDT gives DTAT | A possible slip layer: melt from the hornblende reaction (Section 49.2) | Candidate (DTAT 8.1) |
 | CKDT gives DTAT | Heat budget B, H1-H5, H11 and the water budget H6 (Section 3) | DTAT cites them |
 | CKDT gives DTAT | Sliding, uplift and peaks (DE-14) | Accepted by DTAT. New ocean floor (H9) and separating the continents are not: they belong to neither theory (Section 50.6) |
-| DTAT gives CKDT | The land's return and today's submerged margins | Partly shown: enough crust; 84-163 m of sea-level fall unexplained (DTAT 7.6, 9.5) |
+| DTAT gives CKDT | The land's return and today's submerged margins | Partly shown: enough crust; 24-125 m of sea-level fall unexplained once the released water goes back into the ground (DTAT 7.6, 9.5) |
 | DTAT gives CKDT | Heat in the slip layer: up to about 40 K for 300 km at 1 MPa in a 3 km zone | Deep, so it does not reach the ocean (H3; DTAT 8.2) |
 | Shared | Floating crust | CKDT needs it before the Flood (49.6). DTAT needs it reached within months (its D4) |
 | Shared | Order of events: collapse, slide, collision | Not decided (DTAT D10) |
@@ -376,7 +376,7 @@ What stays: the antigorite limit near 1.2 GPa is 500-550 °C (long runs) or 570-
 Phase B asked for a verdict on each claim and a plain answer to the P9 question. This section gives both from the results in Sections 14-27. It runs no new calculation and adds no new source. Verdict codes: **Supported** (arithmetic or sourced data back it), **Unsupported** (the sourced data point the other way, or nothing backs it), **Contradicted** (a test or premise rules it out), **Unresolved** (not shown either way).
 
 ### 28.1 Claim register
-**Later changes to K10, K11, K13, K14, K16-K18, K22 and K23 are in Section 49.8.**
+**Later changes to K10, K11, K13, K14, K16-K18, K22 and K23 are in Section 49.8.** K12 (is the Moho hot enough?) now has measured shares for one region: Section 51.1.
 
 | ID | Claim | Verdict | Basis |
 |----|-------|---------|-------|
@@ -828,6 +828,56 @@ Not adopted: it needs water sealed below the Moho layer as an unprovable startin
 **Limits.** One well-studied region carries most of the weight. Strong talc anisotropy could raise its speed toward mantle values and hide the lower boundary. The resolution behind "less than 0.5 km" was not checked in Niu & James.
 
 **Verdict: Unsupported** for a leftover layer under undisturbed Kaapvaal, from mode S or mode G. *(Corrected in Section 49.3: up to 13-32% of the land needs no drop, so this does not follow.)* Since the Flood must cover all land, a craton with neither leftover needs another explanation (mode X removes material and would leave a sharp Moho, but is untested). Section 28 verdicts are not changed here; O15 and O19 should be re-judged.
+
+---
+
+## 51. Simpler answers to O20 and O4 (2026-12-22, FIRST PASS)
+
+**Question.** The review of 2026-12-22 asked whether the open blockers have simpler answers. Results are used in Sections 49.1, 49.4 and 49.5.
+
+### 51.1 How much crust is hot enough (O20)
+**Method.** `scripts/moho_temperature_map.py`. Schutt, Lowry & Buehler (2018) turn the speed of Pn, the seismic wave that runs just under the Moho, into temperature. That uses mineral properties and assumes one mantle composition; it does not use heat flow or a steady geotherm, so P1 allows it. The values are today's (P10), and Section 49.4 says why they should be close to those of the Flood. They are for the top few km of the mantle, taken here as the crust base.
+
+| Area | Median | ≥ 550 °C | ≥ 600 | ≥ 650 | ≥ 700 | ≥ 750 | ≥ 800 |
+|---|---|---|---|---|---|---|---|
+| All of the map (25-50° N, 126-88° W) | 649 °C | 82% | 66% | 50% | 36% | 22% | 12% |
+| Craton polygons | 668 °C | 85% | 71% | 56% | 39% | 21% | 12% |
+| Not craton | 642 °C | 81% | 64% | 47% | 35% | 23% | 13% |
+| Not craton, east of 105° W | 597 °C | 74% | 49% | 27% | 13% | 7% | 4% |
+| Not craton, west of 105° W | 737 °C | 92% | 85% | 77% | 65% | 44% | 25% |
+
+**Reading.** The old Step 1 said the model fails if most non-craton crust is below about 750 °C and no cooler reaction is found. The first half is now true for this region (77% is below). The model lives only if the cooler reaction is fast enough. Craton polygons here are no colder than the rest, so "craton" is not a safe stand-in for "cold".
+
+### 51.2 The sea as a push (O4)
+**Method.** `scripts/sea_load_cascade.py`, part 1. The Section 40 toy with a push of 100 MPa, one start, and the weight of the water as the nudge. Share of blocks that collapse, for 75% / 85% / 95% ready:
+
+| Spread | No water | 54 m (0.5 MPa) | 144 m (1.4 MPa) |
+|---|---|---|---|
+| 150 MPa | 8 / 83 / 95% | 54 / 83 / 95% | 60 / 83 / 95% |
+| 200 MPa | 0 / 11 / 76% | 7 / 63 / 95% | 18 / 70 / 95% |
+| 250 MPa | 0 / 0 / 0% | 1 / 3 / 15% | 4 / 8 / 34% |
+| 300 MPa | 0 / 0 / 0% | 1 / 1 / 2% | 2 / 3 / 6% |
+
+**Reading.** The load is small but reaches every block, which starts the chain in many places at once. It widens the workable spread from about 100-150 to about 200 MPa. **Limits:** all of Section 40's; the full depth is applied from the start, though it builds up as land sinks; and pressure can clamp a fault as well as load it.
+
+### 51.3 Lower hills (O15, O16)
+**Method.** The same script, part 2: heights scaled down, 3.35×10⁷ km³ of net water, land sinking only as far as it must.
+
+| Highest ground | Largest drop | Land that must sink | Layer at 6 / 10 / 14% denser |
+|---|---|---|---|
+| 610 m (P5's limit) | 516 m | 78% | 9.1 / 5.7 / 4.2 km |
+| 500 m | 408 m | 72% | 7.2 / 4.5 / 3.3 km |
+| 400 m | 310 m | 65% | 5.5 / 3.4 / 2.5 km |
+| 300 m | 213 m | 53% | 3.8 / 2.3 / 1.7 km |
+
+**Reading.** The 0.5 km target is the worst case P5 allows. Lower hills ease O15 and O16, but pre-Flood heights cannot be checked, so this shows the range and is **not** used as a fix.
+
+### 51.4 Speed of the cooler reaction
+One web search for garnet growth in mafic rock at 550-650 °C found no figure for days to years. The natural timescales it returned were mostly 10⁴ years or more, partly from methods P1 excludes. That is not a measurement of cracked, water-bearing rock, but it does not help the model. Below the melting point the freed water would not go into melt. Where it goes, and whether any reaches the surface hot (old O21), would need checking.
+
+**Verdict: Unresolved.** O20 changes from "is the crust hot enough?" to "is the reaction fast enough at 550-650 °C?" The first now has a partly favourable answer for one region. The second has none.
+
+**Sources.** Listed in Section 49. Abstracts, search summaries and the temperature data file only; no paper was read in full. The 825 ± 25 °C in Section 49.1 was rechecked against the Wolf & Wyllie (1993) abstract and is right; their 1994 abstract gives 850 °C.
 
 ---
 

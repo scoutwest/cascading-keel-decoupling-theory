@@ -691,7 +691,7 @@ The one idea left that satisfies P9. A layer between the crust and the keel was 
 
 ### DE-18 Mode X: scour
 
-**Why removed (2026-12-21).** Section 49.7.
+**Why removed (2026-12-21; confirmed by the owner 2026-12-22).** Section 49.7.
 
 *Original text, from old Section 4.5:*
 

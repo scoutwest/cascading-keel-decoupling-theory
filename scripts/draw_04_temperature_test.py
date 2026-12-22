@@ -9,9 +9,10 @@ NATURE, LAB, ZONE, BAND = "#2a78d6", "#c0392b", "#f6dfb0", "#dcdcdc"
 INK, MUTED = "#1f1f1f", "#555555"
 
 fig, (a, b) = plt.subplots(2, 1, figsize=(18, 11), dpi=150, sharex=True, gridspec_kw=dict(height_ratios=[1.25, 1], hspace=0.2))
-fig.suptitle("The pressure fits. Temperature is the test that could sink the model", fontsize=19, fontweight="bold", y=0.975)
+fig.suptitle("The pressure fits. Speed at lower temperature is the test that could sink the model", fontsize=19, fontweight="bold", y=0.975)
 for ax in (a, b):
     ax.axvspan(750, 850, color=ZONE, lw=0, zorder=0)
+    ax.axvspan(550, 650, color=ZONE, alpha=0.4, lw=0, zorder=0)
     ax.set_xlim(250, 1000)
     ax.tick_params(labelsize=12, colors=MUTED, labelbottom=True)
     for side in ("top", "right"):
@@ -31,7 +32,7 @@ a.set_ylabel("Pressure (GPa), deeper is down", fontsize=13)
 
 b.set_title("Measured temperature at the base of the crust (from rocks carried up by eruptions)", fontsize=14, fontweight="bold", loc="left", pad=8)
 rows = [("Siberian craton", None, 400, "below 400 °C: too cold"),
-        ("Tanzanian craton", 500, 600, "500-600 °C: too cold"),
+        ("Tanzanian craton", 500, 600, "500-600 °C: borderline"),
         ("Mozambique Belt", 650, None, "above 650 °C: not excluded"),
         ("Montana", 650, None, "above 650 °C: not excluded")]
 for i, (name, lo, hi, note) in enumerate(rows):
@@ -50,10 +51,11 @@ for i, (name, lo, hi, note) in enumerate(rows):
 b.set_yticks(range(len(rows)), [r[0] for r in rows][::-1], fontsize=13, color=INK)
 b.set_ylim(-0.6, len(rows) - 0.15)
 b.text(800, len(rows) - 0.2, "reaction seen here", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
+b.text(600, len(rows) - 0.2, "needed, speed unknown", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
 b.set_xlabel("Temperature (°C)", fontsize=13)
 
 fig.text(0.5, 0.04,
-         "Heat has moved only about 370 m through rock since the Flood, so a thick layer that was near 800 °C then would still be near it now (Section 49.4).\n"
+         "Heat has moved only about 370 m through rock since the Flood, so a thick layer is still close to the temperature it had then (Section 49.4).\n"
          "Arrows are limits: the true value lies somewhere along them or beyond. Sources: CRUST1.0; Garrido et al. 2016; Wolf & Wyllie 1993; Rudnick et al. 2024 (abstracts).",
          ha="center", va="center", fontsize=12, color=MUTED)
 fig.subplots_adjust(left=0.115, right=0.98, top=0.89, bottom=0.14)

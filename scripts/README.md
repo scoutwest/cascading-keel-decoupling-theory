@@ -10,6 +10,8 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `flood_fraction_needed.py` | The Section 34.3 share of Pangea that must be lowered, by released water | none |
 | `water_net_effect.py` | The Section 35 net sea-level effect of the shallow water reservoirs and the flood geometry with net water | none |
 | `post_flood_drift.py` | The Section 50.6 check of drift after the Flood against ocean-floor heat flow | v2's heat-flow table |
+| `moho_temperature_map.py` | The Section 49.4 and 51.1 shares of crust hot enough at its base | `data/moho_temperature/`; Hasterok craton polygons; needs `h5py`, `pyshp`, `shapely` |
+| `sea_load_cascade.py` | The Section 51.2 cascade with the sea's weight, and the Section 51.3 lower-hills table | none |
 | `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
 | `draw_02_high_ground_sinks_most.py` | `images/02_high_ground_sinks_most` (Section 49.6) | none |
 | `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |
@@ -75,4 +77,6 @@ The data are not in this repository. The scripts look for them in the folder tha
 - Inputs marked as assumptions in the scripts (densities, cubit length, ocean volume) are placeholders recorded in Section 14 of the model.
 - The images regenerate to identical PNGs. The SVGs differ only in embedded metadata (date and identifiers).
 
-`data/` (git-ignored, not in the repository) holds the Lucazeau (2019) supplement files for `craton_heatflow.py`: `2019gc008389-sup-0003-data_set_si-s01.zip` (grid `HFgrid14.csv`), `-sup-0004-...-s02.zip` (point data `NGHF.csv`) and the figure PDF. Source: doi:10.1029/2019GC008389, Supporting Information.
+`data/moho_temperature/Moho_Temperature.r0.0-n4c.nc` (git-ignored): Schutt, Lowry & Buehler 2018, doi:10.1130/G39507.1, from https://data.earthscope.org/archive/seismology/products/emc/netcdf/.
+
+`data/` (git-ignored, not in the repository) also holds the Lucazeau (2019) supplement files for `craton_heatflow.py`: `2019gc008389-sup-0003-data_set_si-s01.zip` (grid `HFgrid14.csv`), `-sup-0004-...-s02.zip` (point data `NGHF.csv`) and the figure PDF. Source: doi:10.1029/2019GC008389, Supporting Information.
