@@ -8,7 +8,7 @@
 | File | Holds |
 |---|---|
 | This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)**, **49 (the mechanism in detail)** and **50 (what DTAT is)** |
-| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-56, and the older front matter |
+| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-57, and the older front matter |
 | `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
@@ -29,7 +29,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Why this version is simple:** the rock carries its own water, so none has to be brought down from above or up from below. The change has been seen in nature (Pakistan) and made in the laboratory in about a week. The heat stays deep, so the ocean does not boil.
 
-**What could still sink it:** two measurements from nature. In Pakistan, where the same rock can be weighed before and after the change, it became 6% denser; the model needs a little more than that, and would like 10%. In New Zealand, at 650-750 °C, the change reached only about 2 cm from each crack and the rock between stayed as it was. A quake would have to shatter kilometres of rock into pieces a few centimetres across, but real quakes at that depth shatter only about 5 cm beside the fault. **As things stand, the model has no way to change rock cooler than about 800 °C, and most of the crust is cooler than that. So it now claims only that the hot land sank. If that were all that happened, about 60-77% of the land would have stayed dry. What covered the rest is the biggest open question.** In the laboratory wet basalt powder does change in weeks at 700 °C, but it gains little weight. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
+**What could still sink it:** two measurements from nature. In Pakistan, where the same rock can be weighed before and after the change, it became 6% denser; the model needs a little more than that, and would like 10%. In New Zealand, at 650-750 °C, the change reached only about 2 cm from each crack and the rock between stayed as it was. A quake would have to shatter kilometres of rock into pieces a few centimetres across, but real quakes at that depth shatter only about 5 cm beside the fault. **As things stand, the model has no way to change rock cooler than about 800 °C, and most of the crust is cooler than that. So it now claims only that the hot land sank. If that were all that happened, about 60-77% of the land would have stayed dry. What covered the rest is the biggest open question.** The best idea so far: the land **spread outward** by about 2%, like dough settling. Thinner crust sits lower, and the rock pushed out to sea lifts the water. It works on paper; whether the crust was weak enough, and broken finely enough, is not known (Section 57). In the laboratory wet basalt powder does change in weeks at 700 °C, but it gains little weight. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
 
 ---
 
@@ -44,7 +44,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 2. A deep earthquake cracks it. The hornblende breaks down and frees its own water.
 3. Garnet grows. The rock becomes denser and the layer thinner. The land drops about 0.5 km.
 4. The drop loads the rock beside it by about 100-300 MPa, which cracks it in turn. Many places must start, not one (Section 49.5).
-5. The sea covers the land that sank, and land that already stood below about 75-90 m. The rest is not explained (O22).
+5. The sea covers the land that sank, and land that already stood below about 75-90 m. The rest is not explained (O22); spreading is the candidate (Section 57).
 
 **What it is not.** It makes no ocean floor, moves no continents and builds no peaks. Sliding crust and peaks are DTAT's; separating the continents belongs to neither (Section 50.6).
 
@@ -202,7 +202,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | ID | Problem | Status now |
 |----|---------|------------|
 | **O20** | **Speed in rock with little water.** Does cracked, coarse, hornblende-poor mafic rock make garnet at 575-700 °C and 1.1 GPa within 150 days? | **Half answered.** Wet basalt powder does it in about 24 days at 700 °C. Scaled by temperature, 150 days reaches down to about 575 °C, and 75% of the one mapped region is that hot. **Nature warns against it:** at 650-750 °C in Fiordland, solid rock changed only within about 18 mm of cracks. Cracks would be needed every 7-36 mm, but deep quakes damage only about 5 cm beside a fault, and shearing the whole layer needs too much force. **No known route below about 800 °C, which only 12% of that region has (53.3, 54)** |
-| **O22** | **The cooler land.** What covered land whose crust base was below about 800 °C? | **New, and the main gap.** With only hot land sinking, 60-77% of the land stays dry. Covering it needs 1.5-2.8×10⁸ km³ of net water (the model has about 0.3×10⁸) or a sea floor 380-840 m higher (Section 56) |
+| **O22** | **The cooler land.** What covered land whose crust base was below about 800 °C? | **New, and the main gap.** With only hot land sinking, 60-77% of the land stays dry. Covering it needs 1.5-2.8×10⁸ km³ of net water (the model has about 0.3×10⁸) or a sea floor 380-840 m higher (Section 56). **Candidate answer:** the land spread outward by about 2% (Section 57). The drop, sea level and heat work; strength, fault spacing and the ocean side are not shown |
 | **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-12 km thick, that becomes at least 6.4% denser (better, 10%), under the land that must sink. (Includes O17: the hornblende is the water supply) | Exists in places; extent unknown. **Gain now measured on a matched pair: 6.0%** (other samples 4.8-6.8%). Mineral counts from Fiordland point to about the same. That needs 11.8-12.2 km of such rock under the highest ground, against a median 11.2 km of lower crust. Just short, unless the hills were below about 570 m or more plagioclase is used up (53.1) |
 | **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, blocks within about 300 MPa of each other in how close they are to failing, and many starts | **Smaller:** a third to two-thirds of the drop cracks the next block, so starts can be 120-160 km apart instead of 80 (about 8,000-15,000 places, not 33,000). What would make them is still not known (49.5, 53.2) |
 | **O16** | **Cold cratons** (up to 19% of Pangea) must have stood low: below 80-110 m at best, 35-74 m in 49.6 | **Smaller:** the margins are answered (49.4). Only the cold cratons are left |
@@ -223,6 +223,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Land that needs no drop | at best, below about 80-110 m; 13-32% of Pangea |
 | Extra sinking of high ground | 0.4-1.0 m per metre of height (49.6) |
 | Net shallow water | about 3×10⁷ km³ |
+| Stretch that would sink all the land (candidate, 57) | 1.7% at the least; 2.0-2.8% with faults 5-15 km apart |
 | Land left dry if only hot land sinks | 60-77% at 800 °C; 54-73% at 750 °C; 46-63% at 700 °C (56) |
 | Craton Moho: depth, pressure | 39.0 km, 1.07 GPa (medians, CRUST1.0) |
 | Lower crust thickness | 11.2 km continental, 12.5 km craton (medians) |
@@ -261,7 +262,11 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 4. **The claim is narrowed (2026-12-22):** Moho collapse sank only the hot parts of the land. What covered the rest is an open problem (O22).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
-1. **What covered the cooler land? (O22, new; now the main gap.)** If only the hot land sank, **60-77% of the land stays dry** (Section 56). Covering it needs 5-8 times the net water the model has, or a sea floor about 400-800 m higher. **Look for** a cool way to raise the sea floor, or a large water source whose space does not become ocean basin. **Fails if** every way to raise the floor needs hot new sea floor (limits H1 and H4), which is the heat problem this model was built to avoid.
+1. **Did the land spread? (O22, the main gap; CANDIDATE, Section 57.)** If the crust stretched outward by about 2%, and the mantle was too stiff to refill it within 150 days, all the land sinks about 470 m and the displaced rock lifts the sea. No heat problem, no special rock, no 800 °C. **Three tests, each able to fail it:**
+   - **Fault spacing.** It needs faults about every 5-15 km, with drops of about 170-720 m, across the continents, old cores included. **Look at** deep seismic lines over cratons. **Fails if** the basement under the flat sediments is unbroken over tens of kilometres.
+   - **Strength.** The push is only 0.7-1.6×10¹² N/m, so the crust must average under about 10-36 MPa. **Fails if** it cannot be that weak. DTAT needs the same weakness or more (D1).
+   - **The ocean side.** The ocean floor must shorten by about 1.4-2%. The Indian Ocean floor has done 2.5-4.3%, but not known to be fast. **Fails if** the push cannot do it.
+   - **Owner decision, after those tests:** adopt spreading as the main cause, with Moho collapse as a helper, or drop it.
 2. **Is there a denser result at the same pressure? (O15)** The one matched pair measured gains 6.0%; the model needs at least 6.4%, and about 10% to be comfortable (Section 53.1). **Look for** matched pairs in which more of the plagioclase is used up, at 1.0-1.2 GPa. **Fails if** 6% is typical and the hills were near 610 m. How common hornblende-poor mafic rock is in the lower crust is also still open.
 3. **What makes the first starts? (O4)** About 8,000-15,000 places, 120-160 km apart, within days of each other (Section 53.2). **Fails if** nothing can, or if blocks differ by well over 300 MPa in how close they are to failing.
 4. **One experiment would settle O20 and most of O15.** Hold a crushed and an uncrushed hornblende-poor gabbronorite at 600-700 °C and 1.1 GPa for 30-150 days, no water added. Measure the garnet and the density before and after. Liu, Bohlen & Ernst (1996) and Poli (1993) have still not been read in full.

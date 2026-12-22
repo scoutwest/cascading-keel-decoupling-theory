@@ -10,6 +10,7 @@ import hot_only
 import jijal_heat
 import same_rock_density
 import shear_route
+import spread_route
 from ckdt import constants as c
 from ckdt import cascade, flood, flow, heat, mode_s, selfwater, stress
 
@@ -92,6 +93,28 @@ class CrackSpacingTests(unittest.TestCase):
         self.assertGreater(crack_spacing.crack_cost(.007, 100), crack_spacing.crack_cost(.036, 100))
         layer = heat.converting_thickness(500, 0.06)
         self.assertLess(crack_spacing.crack_cost(.007, 1000), 0.01 * heat.energy_per_area(500, layer) / layer)
+
+
+class SpreadRouteTests(unittest.TestCase):
+    def test_drop_covers_the_highest_hill(self):
+        # Rock that leaves the land displaces sea water, so the sea level is water added plus the mean land height.
+        sea = spread_route.WATER / flood.A_EARTH * 1000 + flood.F * spread_route.MEAN
+        self.assertAlmostEqual(flood.HMAX - spread_route.drop_needed() + flood.CUBITS, sea, places=6)
+
+    def test_elastic_thinning_balances(self):
+        for n, love in spread_route.LOVE.items():
+            t = spread_route.elastic_thinning(n)
+            load = spread_route.RHO * t - spread_route.RHO_W * (flood.HMAX + flood.CUBITS - spread_route.MEAN)
+            back = 3 * love / (2 * n + 1) * load / spread_route.RHO_EARTH
+            self.assertAlmostEqual(t - back, spread_route.drop_needed(), places=6)
+
+    def test_push_is_near_zero_for_equal_columns_and_grows_with_depth(self):
+        self.assertLess(spread_route.push(2500), spread_route.push(4500))
+        self.assertGreater(spread_route.push(2500), 0)
+
+    def test_soft_mantle_spoils_it_and_measured_mantle_does_not(self):
+        self.assertGreater(spread_route.returned(1e18, 150), 0.4)
+        self.assertLess(spread_route.returned(8e18, 150), 0.1)
 
 
 class HotOnlyTests(unittest.TestCase):
