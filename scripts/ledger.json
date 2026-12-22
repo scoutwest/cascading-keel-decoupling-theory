@@ -6,11 +6,11 @@
    "item": "Layer",
    "problem": "O15",
    "verdict": "Unresolved",
-   "need": "About 4-11 km of mafic lower crust with 5-20% hornblende (its water supply, old O17) that becomes about 10% denser (0.5 km drop)",
-   "supply": "Lower crust median 11.2 km (continental), 12.5 km (craton); average 3.07 g/cm3, lowermost 3.27 g/cm3 today",
-   "gap": "Mafic and hornblende shares not known region by region; figures for the gain run from about 5% to 18%; wet rock gains only 1-6%; the low-gain cases need nearly the whole lower crust",
-   "lever": "Density of the same rock before and after",
-   "source": "4.2, 19, 45, 49, 52"
+   "need": "About 4-11 km of mafic lower crust with 5-20% hornblende (its water supply, old O17) that becomes at least 6.4% denser, better 10% (0.5 km drop)",
+   "supply": "Measured on one matched pair (Jijal): 3.01 to 3.19 g/cm3, 6.0%, with 2.6% hornblende. Lower crust median 11.2 km (continental), 12.5 km (craton)",
+   "gap": "At 6.0% the highest ground needs 11.8-12.2 km, just over the median lower crust, if hills reached 610 m. Extent of the right rock not known region by region; wet rock gains only 1-6%",
+   "lever": "Matched pairs in which more plagioclase is used up",
+   "source": "4.2, 19, 45, 49, 52, 53"
   },
   {
    "mode": "G",
@@ -19,20 +19,20 @@
    "verdict": "Unresolved",
    "need": "A reaction that finishes within 150 days at about 575-700 C in rock with little water",
    "supply": "Own collapse heat {dT} K at 10% denser. Wet basalt powder made garnet in about 24 days at 700 C and 1.0 GPa; scaled run lengths reach 150 days at about 575 C. Crust base at least 575 / 600 / 750 C under 75 / 66 / 22% of the western and central US",
-   "gap": "Coarse rock with little water is untested, and wet rock gains too little. Siberia (below 400 C) fails either way",
-   "lever": "One experiment: hornblende-poor gabbronorite, no added water, 600-700 C, 1.1 GPa, 30-150 days",
-   "source": "24.6, 39, 49, 51, 52"
+   "gap": "In Fiordland (1.2 GPa, 650-700 C) solid rock changed only beside cracks. Wet rock gains too little. Siberia (below 400 C) fails either way",
+   "lever": "Width of the garnet zones beside cracks, then the experiment: hornblende-poor gabbronorite, no added water, 600-700 C, 1.1 GPa, 30-150 days",
+   "source": "24.6, 39, 49, 51, 52, 53"
   },
   {
    "mode": "G",
    "item": "Trigger and cascade",
    "problem": "O4",
    "verdict": "Unresolved",
-   "need": "68-87% of land ready; blocks within about 300 MPa of each other in closeness to failure; about 1 block in 16 starting by itself",
-   "supply": "Push about 100 MPa over 72 km, 230-300 MPa over the first 20 km; sea load 0.5-1.4 MPa everywhere; aftershocks seen at 25-38 km in stable India",
+   "need": "68-87% of land ready; blocks within about 300 MPa of each other in closeness to failure; starts about 120-160 km apart (8,000-15,000 places)",
+   "supply": "Push about 100 MPa over 72 km, 230-300 MPa over the first 20 km; sea load 0.5-1.4 MPa everywhere; aftershocks seen at 25-38 km in stable India; a third to two-thirds of the drop cracks the next block",
    "gap": "What starts the collapse in many places is unknown; how close lower-crust blocks are to failing is unknown in general; ready share unknown",
    "lever": "A source of many starts within weeks",
-   "source": "40, 41, 49, 51, 52"
+   "source": "40, 41, 49, 51, 52, 53"
   }
  ],
  "shared": [

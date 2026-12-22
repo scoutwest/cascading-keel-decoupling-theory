@@ -117,9 +117,9 @@ for y, t in [(CR, "Crust base" + NL + "depth 35 km (21.7 mi)"),
     ax.text(-0.15, y, t, ha="right", va="center", fontsize=8.6, clip_on=False)
 
 fig.text(0.5, 0.135,
-         "Middle case: rock 10% denser, layer 5.5 km before and 5.0 km after, highest ground drops 0.5 km." + NL +
-         "Range: 5-14% denser, layer 4-11 km thick (Section 4.2). The rock's own hornblende supplies the water (Section 49)." + NL +
-         "NOT SHOWN: that rock with little water changes in time below about 800 C (Section 49.4), or that this rock lay under most of the land.",
+         "Hoped-for case: rock 10% denser, layer 5.5 km before and 5.0 km after, highest ground drops 0.5 km." + NL +
+         "Measured on one rock in Pakistan: 6% denser, which needs a layer about 9-12 km thick (Section 53.1). The rock's own hornblende supplies the water." + NL +
+         "NOT SHOWN: that solid rock changes in time below about 800 C, except beside cracks (Section 53.3), or that this rock lay under most of the land.",
          ha="center", va="center", fontsize=10.5, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
 fig.text(0.5, 0.045,
          "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed." + NL +

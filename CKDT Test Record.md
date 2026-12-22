@@ -942,6 +942,76 @@ A floating crust stands lower by 1/(root ratio), about 120-150 m, for each kilom
 
 ---
 
+## 53. A matched pair, partial drop, and cracks in cooler rock (O15, O4, O20) (2026-12-22, FIRST PASS)
+
+**Question.** Section 37 named two things that could be done without new papers or experiments: a density for the same rock before and after (O15), and the share of the drop that cracks the next block (O4). Results are used in Sections 4, 7, 9, 37 and 49.
+
+### 53.1 One rock, before and after (O15)
+**Source read in full.** Kono, Ishikawa, Harigane, Michibayashi & Arima (2009), *Tectonophysics* (authors' copy, Shizuoka University repository). Samples PH332Y and PH332X were taken "around the boundary" between two-pyroxene granulite and garnet granulite at Jijal. The authors call their major-element chemistry similar.
+
+| | Before (PH332Y) | After (PH332X) |
+|---|---|---|
+| Density (their Figure 10, my reading; the text gives the difference as 0.18) | 3.01 g/cm³ | 3.19 g/cm³ |
+| Garnet / plagioclase, volume % | 0 / 53.6 | 36.8 / 36.0 |
+| Orthopyroxene / clinopyroxene | 19.2 / 20.0 | 0 / 21.8 |
+| Hornblende | 2.6% (about 0.06 wt% water) | 0.2% |
+| SiO₂ / Al₂O₃ / CaO / Na₂O, wt% | 48.2 / 17.1 / 10.6 / 2.4 | 49.2 / 17.8 / 11.0 / 1.5 |
+
+**Gain: 6.0%.** Their other garnet granulites are 4.8-6.8% denser than PH332Y, but are not matched to it. This agrees with the roughly 5% quoted from Almqvist et al. (2013), which could not be opened. The 18% of Section 52.2 compares rocks of different make-up and should not be used.
+
+**What 6.0% means** (`scripts/same_rock_density.py`; method of 49.6, 3.35×10⁷ km³ of water, crust 2.8-2.9 g/cm³):
+| Highest hills | Layer under the highest ground at 6% | at 8% | at 10% |
+|---|---|---|---|
+| 610 m | 11.8-12.2 km | 8.4-8.9 | 6.4-6.9 |
+| 500 m | 9.3-9.7 | 6.6-7.0 | 5.0-5.4 |
+| 400 m | 7.1-7.4 | 5.0-5.4 | 3.8-4.1 |
+
+The median lower crust is 11.2 km. It is enough at a gain of 6.4% or more, or at 6.0% if the hills stood below about 570 m. All of it would have to be the right rock. Pre-Flood heights cannot be checked, so lower hills are not used as a fix (Section 51.3).
+
+**What would give more.** This pair used up about 20 of its 54 parts of plagioclase. In simple proportion, 10% needs about 33. Plagioclase runs out sooner in cooler or deeper rock (Section 52.1, wet rock). But cooler rock is where the reaction stalls (53.3), so the two needs pull against each other.
+
+**Limits.** One pair. Sodium fell by about 40%, so the match is not exact. The mineral counts with textbook densities give 9%, not 6%; the measured figure is used, but the gap is not explained (small cracks, or uneven mineral counts). Measured at room conditions.
+
+### 53.2 How much of the drop cracks the next block (O4)
+**Method.** `scripts/partial_drop.py`. The Section 40 toy with a clock: each cracked block sinks over a set number of days, and its push grows as it sinks. Push 230 MPa for a finished 20 km block (Section 52.3).
+
+| Spread | One side sinking | Two sides sinking |
+|---|---|---|
+| 100 MPa | 22% of the drop (109 m) | 11% (54 m) |
+| 200 MPa | 43% (217 m) | 22% (109 m) |
+| 300 MPa | 65% (326 m) | 33% (163 m) |
+| 500 MPa | never | 54% (272 m) |
+
+(For a block of middling strength.) Share of land finished by Day 150, spread 300 MPa, for 75 / 85 / 95% ready:
+| Starts apart | Must wait for full drop | 30 days, steady | 30 days, slow start | 60 days | 10 days |
+|---|---|---|---|---|---|
+| 80 km | 53, 67, 79% | 70, 84, 95% | 61, 76, 90% | 46, 59, 73% | 72, 84, 95% |
+| 120 km | 33, 42, 53% | 59, 78, 94% | 41, 54, 70% | 26, 34, 45% | 70, 84, 95% |
+| 160 km | 21, 27, 35% | 46, 67, 86% | 28, 37, 50% | 16, 22, 29% | 69, 84, 95% |
+| 200 km | 15, 19, 24% | 35, 54, 75% | 19, 27, 36% | 11, 14, 19% | 68, 84, 95% |
+| 400 km | 4, 5, 7% | 11, 21, 32% | 5, 8, 11% | 3, 4, 5% | 49, 79, 94% |
+
+At a 200 MPa spread and 30 days, starts 200 km apart give 61, 78, 92%. At 500 MPa, 80 km gives only 41, 59, 80%.
+
+**Reading.** Section 37 hoped a small share would mean far fewer starts. The share is not small, and the saving is about two to four times: 8,000-15,000 starts instead of 33,000. How fast each block reacts matters more. **Correction to 52.3:** its five steps did not count the 30 days the first blocks need. On the clock, 80 km gives 53-79%, not 60-88%, if neighbours must wait.
+
+**Limits.** The Section 40 toy: equal blocks, four neighbours, evenly spread strengths, elastic push. All starts happen on the same day. The slow start is a cube law, chosen to be unhelpful.
+
+### 53.3 Cracks in cooler rock (O20)
+**Sources.** Bradshaw (1989), *J. Geology*, doi 10.1086/629353 (abstract only). Yoshino, thesis on the Kohistan lower crust, University of Tokyo (parts read).
+- **Fiordland, New Zealand, about 1.2 GPa and 650-700 °C:** two-pyroxene granulites are "criss-crossed by garnet-bearing feldspathic veins (and dikes) having associated marginal reaction zones of garnet granulite". Bradshaw credits higher load and carbon-dioxide-rich fluid that came in along fractures, with hornblende breaking down.
+- **Kohistan:** garnet is widespread in the deeper Jijal rock (up to about 800 °C), but lies along veins in the shallower rock above. Yoshino reads Fiordland as showing that the reaction could not run region-wide at about 700 °C.
+- **In the model's favour:** Yoshino argues that water can leave through a crack without any fluid coming in, and that the rock's shrinkage opens space that helps the reaction on. That is the feedback the cascade assumes.
+
+**Reading.** These are the model's own pressure and its cooler temperatures, in real rock with little water. The rock between the cracks did not change. So the 575 °C limit of Section 52.1, from wet powder, does not carry over to solid rock. The cooler route now needs cracks close enough for the changed zones to meet. If it fails, the model needs 750-800 °C, found under 12-22% of the western and central United States, against 68-87% needed.
+
+**Limits.** An abstract and a thesis. The widths of the zones were not found. How long the rock stayed hot is not used (P1); if the time was short, as this model's own timeline would require, the rock between the cracks had less chance to change.
+
+### 53.4 Verdict
+**O15: Unresolved,** measured for the first time, and just short of the need. **O4: Unresolved,** eased by two to four times. **O20: Unresolved,** and harder: the cooler route is **Unsupported** for uncracked rock. Overall the model is weaker than before this section.
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.

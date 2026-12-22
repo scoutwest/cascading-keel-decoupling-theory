@@ -21,8 +21,8 @@ nodes = [
     (9.0, 9.3, "1. LOWER-CRUSTAL EARTHQUAKE", "Rock at 30-40 km breaks" + NL + "(such quakes are recorded in Africa)", GREEN),
     (14.6, 6.9, "2. HORNBLENDE FREES ITS WATER", "Seen in Jijal, Pakistan and in the laboratory;" + NL + "that a quake starts it is my inference", YELLOW),
     (12.8, 3.9, "3. GARNET GROWS", "In the laboratory, on powder: 8 days at 825 C," + NL + "about 24 days at 700 C (with water added)", GREEN),
-    (5.2, 3.9, "4. LAYER SHRINKS 5-12%", "Land above drops about 0.5 km" + NL + "(my arithmetic)", YELLOW),
-    (3.4, 6.9, "5. STRESS CHANGE LOADS NEIGHBOURS", "About 230-300 MPa over the next 20 km: enough" + NL + "if blocks differ by 300 MPa or less, unverified", RED),
+    (5.2, 3.9, "4. LAYER SHRINKS ABOUT 6%", "Measured on one rock, Jijal (6% denser);" + NL + "0.5 km of drop then needs a 9-12 km layer", YELLOW),
+    (3.4, 6.9, "5. STRESS CHANGE LOADS NEIGHBOURS", "230-300 MPa over 20 km; a third to two-thirds of" + NL + "the drop is enough if blocks differ by 300 MPa", RED),
 ]
 boxes = []
 for (x, y, title, sub, col) in nodes:
@@ -53,8 +53,8 @@ ax.text(9.0, 5.5, "keel untouched (P9)", ha="center", va="center", fontsize=9.3,
 
 # needs box
 ax.add_patch(FancyBboxPatch((0.4, 0.35), 8.2, 1.15, boxstyle="round,pad=0.05,rounding_size=0.15", fc="#f1f1f1", ec="#999", lw=1.5, zorder=3))
-ax.text(4.5, 0.92, "Needs: water-poor rock that reacts in time at 575-700 C (O20);" + NL +
-        "mafic rock with about 5-20% hornblende, 4-11 km thick (O15);" + NL + "many starts at once, about 80 km apart (O4)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
+ax.text(4.5, 0.92, "Needs: rock cracked finely enough to react in time at 575-700 C (O20);" + NL +
+        "enough mafic rock that gains at least 6.4% in density (O15);" + NL + "many starts at once, about 120-160 km apart (O4)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
 
 # legend
 lx, ly = 9.2, 0.35
@@ -66,7 +66,7 @@ for k, (col, txt) in enumerate([(GREEN, "reported in the literature (abstracts a
     ax.add_patch(Rectangle((lx + 0.2, yy - 0.1), 0.35, 0.2, fc=col, ec="none", zorder=5))
     ax.text(lx + 0.7, yy, txt, ha="left", va="center", fontsize=9, zorder=5)
 
-fig.text(0.5, 0.012, "Schematic: timing is not shown. Evidence from Sections 33, 49 and 52; the loop as a whole is my synthesis from the cited findings.",
+fig.text(0.5, 0.012, "Schematic: timing is not shown. Evidence from Sections 33, 49, 52 and 53; the loop as a whole is my synthesis from the cited findings.",
          ha="center", va="center", fontsize=9.3)
 fig.savefig(os.path.join(OUT, "03_cascade_loop.png"))
 fig.savefig(os.path.join(OUT, "03_cascade_loop.svg"))

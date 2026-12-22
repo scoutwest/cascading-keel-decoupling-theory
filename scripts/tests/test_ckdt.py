@@ -5,6 +5,7 @@ import numpy as np
 
 import cool_route
 import ledger
+import same_rock_density
 from ckdt import constants as c
 from ckdt import cascade, flood, flow, heat, mode_s, selfwater, stress
 
@@ -64,6 +65,29 @@ class CascadeTests(unittest.TestCase):
     def test_history_adds_up_to_coverage(self):
         cover, history = cascade.run(0.95, push=0.5, size=50)
         self.assertEqual(sum(history), round(cover * 2500))
+
+
+class TimedCascadeTests(unittest.TestCase):
+    OPTIONS = dict(react_days=30, size=80)
+
+    def test_partial_drop_never_does_worse_than_waiting(self):
+        wait = cascade.run_timed(0.85, 0.77, 100, full_drop=True, **self.OPTIONS)[0]
+        self.assertGreater(cascade.run_timed(0.85, 0.77, 100, **self.OPTIONS)[0], wait)
+
+    def test_given_time_it_ends_where_the_untimed_toy_does(self):
+        timed = cascade.run_timed(0.95, 0.8, 5, react_days=2, limit=600, size=50)[0]
+        self.assertAlmostEqual(timed, cascade.run(0.95, 0.8, starters=5, size=50)[0])
+
+
+class SameRockTests(unittest.TestCase):
+    def test_measured_gain_is_just_short_with_610_m_hills(self):
+        gain = same_rock_density.AFTER / same_rock_density.BEFORE - 1
+        self.assertAlmostEqual(gain, 0.06, places=3)
+        self.assertGreater(same_rock_density.layers(gain)[1], same_rock_density.MEDIAN_LAYER)
+        self.assertLess(same_rock_density.layers(0.065)[1], same_rock_density.MEDIAN_LAYER)
+
+    def test_layers_match_the_shared_calculation(self):
+        self.assertAlmostEqual(same_rock_density.layers(0.10)[1], flood.self_levelling(0.10, 3.35e7)[2])
 
 
 class StressTests(unittest.TestCase):

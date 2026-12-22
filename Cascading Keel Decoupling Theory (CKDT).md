@@ -8,7 +8,7 @@
 | File | Holds |
 |---|---|
 | This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)**, **49 (the mechanism in detail)** and **50 (what DTAT is)** |
-| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51, 52, and the older front matter |
+| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-53, and the older front matter |
 | `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
@@ -29,7 +29,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Why this version is simple:** the rock carries its own water, so none has to be brought down from above or up from below. The change has been seen in nature (Pakistan) and made in the laboratory in about a week. The heat stays deep, so the ocean does not boil.
 
-**What could still sink it:** one experiment nobody has reported. In wet basalt, garnet has been grown in the laboratory in weeks at 700 °C, well inside the 150 days, but wet rock gains little weight. The model needs rock with only a little water to change just as fast, and to become about 10% denser. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
+**What could still sink it:** two measurements from nature. In Pakistan, where the same rock can be weighed before and after the change, it became 6% denser; the model needs a little more than that, and would like 10%. In New Zealand, at the cooler temperatures most of the crust has, the change happened only beside cracks and the rock between them stayed as it was. In the laboratory wet basalt powder does change in weeks at 700 °C, but it gains little weight. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
 
 ---
 
@@ -121,7 +121,7 @@ Hornblende-bearing mafic rock turns to garnet granulite. A density gain d thins 
 | 20% | 5.6-12% | 4.5-9.4 km | 20 K / 17-37 K |
 | 30% | 4.8-11% | 4.9-10.9 km | 30 K / 14-34 K |
 
-The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is room, though the low end takes nearly all of it. Too much hornblende spoils it: more melt, less shrinkage, and a heat bill the collapse cannot pay. **The useful window is about 5-20% hornblende.** (`scripts/simplest_model.py`; Section 49.) The table is for rock hot enough to melt a little, near 800 °C. On the cooler route (49.4) there is no melt, so nothing is lost to it, but hornblende itself survives. **Wet** rock therefore gains only about 1-6% there. The full gain needs rock with little hornblende, which is the same window.
+The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is room, though the low end takes nearly all of it. Too much hornblende spoils it: more melt, less shrinkage, and a heat bill the collapse cannot pay. **The useful window is about 5-20% hornblende.** (`scripts/simplest_model.py`; Section 49.) The table is for rock hot enough to melt a little, near 800 °C. On the cooler route (49.4) there is no melt, so nothing is lost to it, but hornblende itself survives. **Wet** rock therefore gains only about 1-6% there. The larger gains need rock with little hornblende, which is the same window. **Measured in nature (Section 53.1): 6.0% for one rock before and after, with only 2.6% hornblende.** That is the low end of this table.
 
 ![The Moho layer before, during and after the collapse](images/01_collapse_overview.png)
 
@@ -129,7 +129,7 @@ The lower crust is a median 11.2 km thick (craton median 12.5 km), so there is r
 Nothing leaves the column, so its weight does not change. The keel feels no new load and has no reason to move (P9), and the land has no reason to bounce back. The cost: the later rise of the land is not free, and is DTAT's to explain.
 
 ### 4.4 Trigger and cascade
-Lower-crustal earthquakes at 30-40 km are observed in cratonic Africa (Section 33), and the 2001 Bhuj earthquake in stable India set off aftershocks at about 25-38 km. One collapsing block presses on the rock beside it by about 100 MPa averaged over 72 km, and by about 230-300 MPa over the first 20 km (Section 52.3). That is enough if blocks differ by up to about 300 MPa in how close they are to failing. It must start in many places, because one start is too slow (Section 49.5).
+Lower-crustal earthquakes at 30-40 km are observed in cratonic Africa (Section 33), and the 2001 Bhuj earthquake in stable India set off aftershocks at about 25-38 km. One collapsing block presses on the rock beside it by about 100 MPa averaged over 72 km, and by about 230-300 MPa over the first 20 km (Section 52.3). That is enough if blocks differ by up to about 300 MPa in how close they are to failing. A neighbour cracks before the first block has finished: a third to two-thirds of the drop is enough. It must still start in many places, about 120-160 km apart, because one start is too slow (Section 49.5).
 
 ![The cascade: how one collapse could trigger the next](images/03_cascade_loop.png)
 
@@ -178,12 +178,15 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 - **Hornblende-bearing mafic lower crust exists.** Baltic Shield xenoliths from 22-50 km are mostly mafic, most with amphibole ± biotite (Rudnick & Gao).
 - The densest rock today is at the base of the crust, as predicted (4.6).
 - **Garnet grows in weeks below the melting point.** In wet basalt powder, garnet was present after runs of about 24 days at 700 °C and 1.0 GPa (Ernst & Liu 1998; Section 52.1).
+- **One rock has been measured before and after.** At Jijal, two samples from either side of the reaction boundary, with nearly the same chemistry, are 3.01 and 3.19 g/cm³. The starting rock held only about 0.06% water by weight (Kono et al. 2009; Section 53.1). So nature does turn water-poor rock to garnet granulite.
 - **Depth controls the change.** In those runs garnet starts at about 0.8 GPa (29 km) at 600 °C and plagioclase is gone by about 1.1 GPa (40 km), the depth range this model uses (49.6).
 - Keels are intact today; the collapse does not touch them.
 
 ### 7.2 Cuts against
 - **Cold cratons.** Measured Moho temperatures are below 400 °C (Siberia) and 500-600 °C (Tanzania), far under 800 °C. Siberia fails; Tanzania is borderline (49.4).
 - **Most measured crust is below 750 °C** (78% of the western and central United States), so the model needs the cooler route (49.4).
+- **The measured gain is only 6.0%,** just under the 6.4% needed if the highest hills were 610 m (Section 53.1).
+- **Between cracks, cooler rock did not change.** In Fiordland, New Zealand, at about 1.2 GPa and 650-700 °C, garnet granulite formed only in zones beside veins and fractures (Bradshaw 1989; Section 53.3).
 - **Wet rock gains little.** On that route wet basalt becomes only about 1-2% denser at 1.0-1.2 GPa and about 6% at 1.4 GPa (Section 52.2).
 - **Some cratons show no trace.** Near Kimberley the Moho is sharp and the lowermost crust is not mafic (Section 48).
 - **Strong rock could stop the chain.** Lofoten lower-crust faults give local stress drops above 1 GPa, though stress drop is not the same as closeness to failure (49.5).
@@ -196,9 +199,9 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 | ID | Problem | Status now |
 |----|---------|------------|
-| **O20** | **Speed in rock with little water.** Does cracked, coarse, hornblende-poor mafic rock make garnet at 575-700 °C and 1.1 GPa within 150 days? | **Half answered.** Wet basalt powder does it in about 24 days at 700 °C. Scaled by temperature, 150 days reaches down to about 575 °C, and 75% of the one mapped region is that hot. Coarse rock with little water is untested (49.4) |
-| **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-11 km thick, that becomes about 10% denser, under the land that must sink. (Includes O17: the hornblende is the water supply) | Exists in places; extent unknown. Figures for the gain run from about 5% to 18% (Section 52.2) |
-| **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, blocks within about 300 MPa of each other in how close they are to failing, and many starts | Workable spread is up from 100-150 MPa. One start is too slow: about 1 block in 16 (80 km apart) must start. What would do that is not known (49.5) |
+| **O20** | **Speed in rock with little water.** Does cracked, coarse, hornblende-poor mafic rock make garnet at 575-700 °C and 1.1 GPa within 150 days? | **Half answered.** Wet basalt powder does it in about 24 days at 700 °C. Scaled by temperature, 150 days reaches down to about 575 °C, and 75% of the one mapped region is that hot. **Nature warns against it:** at 650-700 °C in Fiordland, solid rock changed only beside cracks. So the model needs the rock finely cracked, or 750-800 °C, which only 12-22% of that region has (49.4, 53.3) |
+| **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-12 km thick, that becomes at least 6.4% denser (better, 10%), under the land that must sink. (Includes O17: the hornblende is the water supply) | Exists in places; extent unknown. **Gain now measured on a matched pair: 6.0%** (other samples 4.8-6.8%). That needs 11.8-12.2 km of such rock under the highest ground, against a median 11.2 km of lower crust. Just short, unless the hills were below about 570 m or more plagioclase is used up (53.1) |
+| **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, blocks within about 300 MPa of each other in how close they are to failing, and many starts | **Smaller:** a third to two-thirds of the drop cracks the next block, so starts can be 120-160 km apart instead of 80 (about 8,000-15,000 places, not 33,000). What would make them is still not known (49.5, 53.2) |
 | **O16** | **Cold cratons** (up to 19% of Pangea) must have stood low: below 80-110 m at best, 35-74 m in 49.6 | **Smaller:** the margins are answered (49.4). Only the cold cratons are left |
 | O9 | **More net water** | Helpful, no longer pressing |
 | O11 | Post-Flood ice age (P8) and the 40-day rain | Separate study |
@@ -221,7 +224,9 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Lower crust thickness | 11.2 km continental, 12.5 km craton (medians) |
 | Reaction conditions seen | 1.1 ± 0.1 GPa, 800 ± 50 °C (Jijal); 1.0 GPa, 825 ± 25 °C, 8 days (laboratory); garnet on cooling to about 600 °C, duration not known (Enderby Land); wet basalt powder, 700 °C, 1.0 GPa, about 24 days (Ernst & Liu 1998) |
 | Crust base at least 550 / 575 / 600 / 750 °C | 82% / 75% / 66% / 22% of the western and central United States |
-| Net density gain | 5-14% for 5-30% hornblende; about 1-6% in wet basalt at 700 °C |
+| Net density gain | **6.0% measured, one matched pair (Jijal)**; 5-14% calculated for 5-30% hornblende; about 1-6% in wet basalt at 700 °C |
+| Least gain that works with 610 m hills | 6.4% (11.2 km of lower crust) |
+| Distance between starts | about 120-160 km, for a 30-day reaction and a 300 MPa spread |
 | Layer needed for 0.5 km | 4-11 km |
 | Hornblende that holds enough water | 5% (0.1 wt% water in the rock) |
 | Measured Moho temperatures | below 400 °C (Siberia), 500-600 °C (Tanzania), above 650 °C (Mozambique Belt) |
@@ -241,7 +246,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ## 37. Next steps and pending decisions (present this section when asked "what's next?")
 
-**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. The same speed in rock with little water, its density gain, its extent and its trigger are not shown.
+**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. Its density gain has now been measured on one matched pair, and it is only 6%, just under what the model needs. At 650-700 °C natural rock changed only beside cracks. Its extent and its trigger are not shown. **The model is weaker than it was: not contradicted, but at its limit on density and in trouble on the cooler route.**
 
 **Decided by the owner (2026-12-21)**
 1. **Cold cratons:** it is enough that they were covered because they stood low. They need not sink (Section 1 gives the cost).
@@ -249,11 +254,14 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 3. **Scour (mode X) is retired** (DE-18; confirmed 2026-12-22).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
-1. **One experiment settles most of it (O20 and half of O15).** Hold a crushed and an uncrushed hornblende-poor gabbronorite at 600-700 °C and 1.1 GPa for 30-150 days, with no water added. Measure the garnet and the density before and after. **Fails if** little garnet forms, or the gain is about 6% or less. Until someone does it, look for published runs: Liu, Bohlen & Ernst (1996) and Poli (1993) have not been read.
-2. **The rock (O15).** Densities of the *same* rock before and after (the Kohistan figures found so far compare different rocks), and how common hornblende is in lower-crust xenoliths. About 14% makes the model nearly self-running (49.6). **Read first:** Almqvist et al. (2013), *G-cubed*, doi 10.1002/ggge.20125, in full. Its figure of about 5% is known only from a search summary, and would put the model below its own failure line (Section 52.2).
-3. **The start (O4).** What could start the collapse about every 80 km within weeks? **Fails if** nothing can, or if blocks differ by well over 300 MPa in how close they are to failing. **Can be done now, no papers needed:** calculate how much of the 0.5 km drop is enough to crack the next block. A small share would mean far fewer starts (Section 52.3). (The free-surface correction to Section 41 is done: 105 MPa becomes 100.)
-4. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
-5. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
+1. **How far do cracks reach? (O20, now the hardest problem.)** At 650-700 °C in Fiordland, New Zealand, garnet grew only beside cracks and the rock between them did not change (Section 53.3). **Do now, no new experiment needed:** find the measured width of those garnet zones, starting with Bradshaw (1989), *J. Geology*, doi 10.1086/629353, in full. That width sets how closely a quake must shatter the rock. **Fails if** the zones are centimetres wide and nothing can crack kilometres of rock that finely.
+2. **Is there a denser result at the same pressure? (O15)** The one matched pair measured gains 6.0%; the model needs at least 6.4%, and about 10% to be comfortable (Section 53.1). **Look for** matched pairs in which more of the plagioclase is used up, at 1.0-1.2 GPa. **Fails if** 6% is typical and the hills were near 610 m. How common hornblende-poor mafic rock is in the lower crust is also still open.
+3. **What makes the first starts? (O4)** About 8,000-15,000 places, 120-160 km apart, within days of each other (Section 53.2). **Fails if** nothing can, or if blocks differ by well over 300 MPa in how close they are to failing.
+4. **One experiment would settle O20 and most of O15.** Hold a crushed and an uncrushed hornblende-poor gabbronorite at 600-700 °C and 1.1 GPa for 30-150 days, no water added. Measure the garnet and the density before and after. Liu, Bohlen & Ernst (1996) and Poli (1993) have still not been read in full.
+5. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
+6. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
+
+**Done 2026-12-22 (Section 53):** the partial-drop calculation, and a density for the same rock before and after. Almqvist et al. (2013) could not be opened (blocked at the publisher and at ETH Zurich). Its 5% is no longer needed, because Kono et al. (2009) measured a matched pair from the same place.
 
 **Thermal state (decided 2026-11-29).** Each mode states the Moho temperature it needs, and only values from xenoliths or from seismic speed just below the Moho (added 2026-12-22) are compared with it. No steady-state geotherm (DE-6) and no assumed starting state.
 
@@ -300,12 +308,14 @@ Heat has moved only about 370 m through rock in the 4,370 years since the Flood.
 
 **What that does not show.** The rock was powder made from glass, with 4% water added and garnet seeds in some runs. The run lengths were chosen by the experimenters, so the scaling is a guide, not a measured rate. Their 600 and 650 °C runs were at 2 GPa or more. And wet rock keeps its hornblende, so it gains only about 1-2% at 1.0-1.2 GPa. **The model needs rock with little water that still reacts this fast.**
 
+**What nature shows (added later on 2026-12-22, Section 53.3).** Two places bracket the answer. At Jijal (about 800 °C) water-poor rock changed right through. In Fiordland, New Zealand (650-700 °C, about 1.2 GPa) similar rock changed only beside cracks. So heat alone does not carry the reaction through solid rock at 650-700 °C. The cooler route survives only if the rock is cracked finely enough for the zones beside the cracks to meet.
+
 **How much land is hot enough?** One region is mapped, from seismic speed and not from heat flow (Schutt et al. 2018; `scripts/moho_temperature_map.py`; Section 51.1):
 | Crust base at least | 750 °C | 700 °C | 650 °C | 600 °C | 575 °C | 550 °C |
 |---|---|---|---|---|---|---|
 | Western and central United States | 22% | 36% | 50% | 66% | 75% | 82% |
 
-The model needs 68-87% (49.5). **If the reaction needs 750-800 °C, the model fails there. If it runs down to about 575 °C, as the scaling suggests, the region passes (75%).** The west of this region is unusually hot, so other places may do worse. The map's typical uncertainty is about 70 °C.
+The model needs 68-87% (49.5). **If the reaction needs 750-800 °C, the model fails there. If it runs down to about 575 °C, as the scaling suggests, the region passes (75%),** provided the rock is finely cracked. The west of this region is unusually hot, so other places may do worse. The map's typical uncertainty is about 70 °C.
 - **Siberia (below 400 °C) fails. Tanzania (500-600 °C) is borderline.** Mozambique Belt and Montana (above 650 °C) are not excluded.
 - Cold cratons must therefore have been covered because they stood low. **Which land was low before the Flood cannot be checked, so this is a requirement, not a result** (accepted by the owner, 2026-12-21). All cratons (19%) fit in the 13-32% that at best needs no drop only toward the upper end, and the tighter limit in 49.6 leaves less.
 - **The margins (18%) need no rule of their own.** Floating crust stands about 135 m lower for each kilometre it is thinner (49.6). So a margin with crust 1.5 km or more thinner than average land was already under water, and a margin with thicker crust is ordinary land and sinks with the rest.
@@ -327,7 +337,17 @@ So ordinary fault strengths give a complete chain. The risk: those stress drops 
 2. **Closeness to failure is what counts, not stress drop.** A strong fault that is nearly loaded needs only a small push. Aftershocks are common where stress rose by more than about 0.05 MPa (King et al. 1994, for ordinary crustal faults). Whether the lower crust sits that close to failure in general is not known, but at Bhuj in stable India it did: aftershocks clustered at about 25-38 km.
 3. **The push is stronger near the edge.** The 100 MPa is an average over 72 km. Over the first 20 km it is about 230 MPa beside a 20 km block and about 295 MPa beside a wide collapse, with the land surface included. The chain then completes at a 300 MPa spread, and partly at 500. It still fails at 750 MPa or more.
 
-**One start is too slow.** It takes about 340 steps to cross the land, under half a day each, but each block needs weeks to react. If about 1 block in 16 starts by itself (about 80 km apart, some 33,000 places), five steps of 30 days do 60-88% of the land at a 300 MPa spread. The sea's weight, felt everywhere at once, helps but comes only after some land has sunk. **What makes the first starts is not known.**
+**One start is too slow.** It takes about 340 steps to cross the land, under half a day each, but each block needs weeks to react.
+
+**How many starts? (Recalculated 2026-12-22, Section 53.2.)** A block presses on its neighbour while it is still sinking. At a 300 MPa spread, a middling neighbour cracks at 65% of the drop, or at 33% if two sides are sinking. Letting that run for 150 days, with 30 days for each block to react:
+| Starts apart | Number of starts | Land finished (85 / 95% ready) |
+|---|---|---|
+| 80 km | 33,000 | 84 / 95% |
+| 120 km | 15,000 | 78 / 94% |
+| 160 km | 8,000 | 67 / 86% |
+| 200 km | 5,000 | 54 / 75% |
+
+The model needs 68-87%. **Reaction speed matters most:** at 10 days, starts 400 km apart are enough (79 / 94%); at 60 days, even 80 km is barely enough (59 / 73%). The sea's weight, felt everywhere at once, helps but comes only after some land has sunk. **What makes the first starts is not known.**
 
 ### 49.6 Why high ground would sink most
 The 0.5 km target needs the highest ground to sink far more than the low ground. That looks like a coincidence, but ordinary isostasy supplies it. Land floats, so high ground stands on thicker crust with a **deeper base**: 6.6-8.3 m of extra crust for each metre of height. If the rock converts below one fixed depth, as the laboratory runs suggest (garnet starts near 29 km and plagioclase is gone by about 40 km at 600 °C), high ground has the most rock below it and sinks the most.
@@ -337,9 +357,9 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 | 10% | 0.60-0.75 m | 1.4-2.9 km | 6.4-6.9 km | 8 m lower to 35 m higher |
 | 14% | 0.81-1.00 m | 0-0.6 km | 4.6-5.0 km | 52-74 m higher |
 
-(3.35×10⁷ km³ of net water; crust 2.8-2.9, mantle 3.3 g/cm³; smallest layer that covers all land. The highest ground ends up sinking a little more than the 0.5 km minimum of 4.1: 0.55-0.61 km in the two cases drawn below.)
+(3.35×10⁷ km³ of net water; crust 2.8-2.9, mantle 3.3 g/cm³; smallest layer that covers all land. The highest ground ends up sinking a little more than the 0.5 km minimum of 4.1: 0.61 km at 10% and 0.68 km at 6%, the two cases drawn below.)
 
-- **At about 14% the land levels itself** and almost nothing else is needed. At 10% this does 60-75% of the work. At 6% it is not enough: the layer is thicker than the median lower crust. **The density gain is now the number to measure.**
+- **At about 14% the land levels itself** and almost nothing else is needed. At 10% this does 60-75% of the work. At 6% it is not enough: the layer is thicker than the median lower crust. **It has now been measured on one matched pair: 6.0% (Section 53.1).** At that figure the layer under the highest ground (11.8-12.2 km) is slightly thicker than the median lower crust (11.2 km). It fits from 6.4% up, or with hills below about 570 m.
 - **It predicts something seen today.** The dense, fast basal layer should lie under thick crust and be missing under thin crust. North America shows that pattern: common under 35-50 km crust, commonly missing under 20-35 km crust (Mooney et al. 2002). Standard geology has its own reasons for it.
 - **It costs some of the free land.** The 80-110 m of 49.4 is a best case in which land sinks exactly as far as needed. Here, land that does not sink must have stood below the final sea level, 35-74 m at best, and at gains of 10% or less perhaps none is spared.
 
@@ -351,21 +371,21 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 Moving rock under the sea floor has one real virtue: it lifts the sea as the land sinks, so the uniform drop falls from about 0.8 km to 0.47 km. But squeezing a 12.5 km channel out from under Pangea in 150 days with 50 MPa of drive needs a viscosity of about 10¹⁰ Pa s. The lowest figure found for weak lower crust, under Tibet, is an upper bound of 10¹⁶. A million times short: DE-18.
 
 ### 49.8 Verdict
-**Unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. Garnet growth within weeks at 700 °C is now shown too, in wet powder. What is left is one experiment (rock with little water, at 575-700 °C) and two unknowns (extent of the rock, and what starts the collapse in many places). Nothing here shows it happened.
+**Unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. Garnet growth within weeks at 700 °C is now shown too, in wet powder. Against it, the measured density gain is at the lower limit, and at 650-700 °C natural rock changed only beside cracks. What is left is how finely the rock must crack, whether a bigger gain occurs, the extent of the rock, and what starts the collapse in many places. Nothing here shows it happened.
 
 **Changes to the claim register (Section 28):**
 | Claim | Was | Now |
 |---|---|---|
-| K13 reaction within 150 days | Unresolved | Unresolved; shown for powder at 825 °C in 8 days and at 700 °C in about 24 days, not for coarse or water-poor rock |
+| K13 reaction within 150 days | Unresolved | Unresolved; shown for powder at 825 °C in 8 days and at 700 °C in about 24 days. Water-poor solid rock did change at about 800 °C (Jijal, time unknown), but only beside cracks at 650-700 °C (Fiordland) |
 | K14 fluid reaches 35-42 km | Unresolved | **Not needed** for hornblende-bearing rock |
 | K16 the collapse covers the margins | Unresolved | **Not needed:** thin margins were already under water, thick ones convert (49.4) |
 | K22 mode G | Unresolved | Unresolved; **Contradicted** for cratons as cold as Siberia; Tanzania borderline (49.4) |
 | K10-K11, K17-K18 mode S | mixed | Retired (DE-17) |
 | K23 mode X | Unresolved | **Unsupported**, retired (DE-18) |
 
-**Limits.** The Jijal numbers are from conference abstracts and the laboratory numbers from the paper's abstract; the full papers were blocked. Hacker et al. (2015), Rudnick & Gao and the abstracts were read directly; the Tibet and Lofoten figures are from search summaries. Reaction speed in coarse rock, the paired rock densities and the pre-Flood temperature are not known. The pre-Flood heights are invented (Section 35.4).
+**Limits.** The Jijal numbers are from conference abstracts and the laboratory numbers from the paper's abstract; the full papers were blocked. Hacker et al. (2015), Rudnick & Gao and the abstracts were read directly; the Tibet and Lofoten figures are from search summaries. Reaction speed in coarse rock, the width of the changed zones beside cracks and the pre-Flood temperature are not known. The pre-Flood heights are invented (Section 35.4).
 
-**Sources.** Garrido et al. 2016, EGU2016-11165; Padrón-Navarta et al. 2008, EGU2008-A-09686; Sánchez-Navas et al. 2005, EGU05-A-06835; Wolf & Wyllie 1993, *J. Geology* (garnet growth during amphibolite anatexis) and 1993 companion on melting at 10 kbar (CaltechAUTHORS); Hacker, Kelemen & Behn 2015, *Annu. Rev. Earth Planet. Sci.* 43:167-205; Rudnick & Gao, *Treatise on Geochemistry* 4.1; Mooney & others 2002, *BSSA* (fast basal layer, North America); Clark & Royden 2000, *Geology*; Campbell et al. 2020, *Nature Communications*. Added 2026-12-22 (abstracts only): Ellis & Green 1985, *J. Petrology* 26:633; Ellis 1979, thesis, University of Tasmania; Wolf & Wyllie 1994, *Contrib. Mineral. Petrol.* 115:369; Schutt, Lowry & Buehler 2018, *Geology* 46:219; King, Stein & Lin 1994, *BSSA* 84:935. Read in full text for Section 52: Ernst & Liu 1998, *American Mineralogist* 83:952-969. Their ages are not used (P1).
+**Sources.** Garrido et al. 2016, EGU2016-11165; Padrón-Navarta et al. 2008, EGU2008-A-09686; Sánchez-Navas et al. 2005, EGU05-A-06835; Wolf & Wyllie 1993, *J. Geology* (garnet growth during amphibolite anatexis) and 1993 companion on melting at 10 kbar (CaltechAUTHORS); Hacker, Kelemen & Behn 2015, *Annu. Rev. Earth Planet. Sci.* 43:167-205; Rudnick & Gao, *Treatise on Geochemistry* 4.1; Mooney & others 2002, *BSSA* (fast basal layer, North America); Clark & Royden 2000, *Geology*; Campbell et al. 2020, *Nature Communications*. Added 2026-12-22 (abstracts only): Ellis & Green 1985, *J. Petrology* 26:633; Ellis 1979, thesis, University of Tasmania; Wolf & Wyllie 1994, *Contrib. Mineral. Petrol.* 115:369; Schutt, Lowry & Buehler 2018, *Geology* 46:219; King, Stein & Lin 1994, *BSSA* 84:935. Read in full text for Section 52: Ernst & Liu 1998, *American Mineralogist* 83:952-969. For Section 53: Kono et al. 2009, *Tectonophysics* (full text, authors' copy, Shizuoka University repository); Yoshino, thesis, University of Tokyo (parts); Bradshaw 1989, *J. Geology*, doi 10.1086/629353 (abstract only). Their ages are not used (P1).
 
 ---
 
