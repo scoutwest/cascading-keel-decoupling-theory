@@ -61,3 +61,20 @@ def self_levelling(gain, water_km3, crust=2850.0, mean=200.0):
 def water_load(depth, density=1025.0):
     """Pressure (MPa) that a depth (m) of sea water adds everywhere beneath it."""
     return density * c.G * depth / 1e6
+
+
+def sea_level(surface, water_km3, floor_rise=0.0):
+    """Sea level (m above the pre-Flood sea) when some land may stay dry. Water is conserved: what is added,
+    or pushed up by a rising sea floor, fills the ocean area plus every piece of land below the new level."""
+    supply = water_km3 / A_EARTH * 1000.0 + (1 - F) * floor_rise
+    lo, hi = -2000.0, 5000.0
+    for _ in range(60):
+        s = (lo + hi) / 2
+        lo, hi = (s, hi) if (1 - F) * s + F * np.maximum(s - surface, 0).mean() < supply else (lo, s)
+    return (lo + hi) / 2
+
+
+def water_to_cover(surface):
+    """Net water (km3) that covers every piece of this land by 15 cubits, sea floor fixed."""
+    s = surface.max() + CUBITS
+    return ((1 - F) * s + F * (s - surface).mean()) * A_EARTH / 1000.0

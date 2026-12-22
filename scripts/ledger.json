@@ -20,7 +20,7 @@
    "need": "A reaction that finishes within 150 days at about 575-700 C in rock with little water",
    "supply": "Own collapse heat {dT} K at 10% denser. Wet basalt powder made garnet in about 24 days at 700 C and 1.0 GPa; scaled run lengths reach 150 days at about 575 C. Crust base at least 575 / 600 / 750 C under 75 / 66 / 22% of the western and central US",
    "gap": "Jijal most likely changed right through because it melted a little (about 800 C). Only 12% of the western and central US is that hot (22% at 750 C), against 68-87% needed; the median is about 150 C short and the collapse adds about 18 C. Below that, quakes and shear do not work (Section 54). Siberia (below 400 C) fails either way",
-   "lever": "Owner decision (Section 37 step 1); or the experiment on crushed, low-water rock at 600-700 C",
+   "lever": "None known below about 800 C, so the claim is narrowed to hot land (owner, 2026-12-22). The experiment on crushed, low-water rock at 600-700 C could reopen it",
    "source": "24.6, 39, 49, 51, 52, 53, 54, 55"
   },
   {
@@ -38,13 +38,24 @@
  "shared": [
   {
    "mode": "all",
+   "item": "Cooler land",
+   "problem": "O22",
+   "verdict": "Unsupported",
+   "need": "A cause that covers land with a crust base below about 800 C: 1.5-2.8e8 km3 of net water, or a sea floor 380-840 m higher",
+   "supply": "About 3e7 km3 of net water; sinking the hot 12% of land",
+   "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere",
+   "lever": "A cool way to raise the sea floor",
+   "source": "56"
+  },
+  {
+   "mode": "all",
    "item": "Net water",
    "problem": "O9",
    "verdict": "Unsupported",
    "need": "Water not under the ocean floor, to shrink the drop",
    "supply": "About 3e7 km3 net",
    "gap": "Up to 0.5 km of drop still needed at the highest ground",
-   "lever": "None pressing: mode G can supply the drop",
+   "lever": "Pressing again: one way to answer O22",
    "source": "35"
   },
   {

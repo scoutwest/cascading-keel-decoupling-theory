@@ -6,6 +6,7 @@ import numpy as np
 import cool_route
 import crack_spacing
 import ledger
+import hot_only
 import jijal_heat
 import same_rock_density
 import shear_route
@@ -91,6 +92,25 @@ class CrackSpacingTests(unittest.TestCase):
         self.assertGreater(crack_spacing.crack_cost(.007, 100), crack_spacing.crack_cost(.036, 100))
         layer = heat.converting_thickness(500, 0.06)
         self.assertLess(crack_spacing.crack_cost(.007, 1000), 0.01 * heat.energy_per_area(500, layer) / layer)
+
+
+class HotOnlyTests(unittest.TestCase):
+    def test_new_balance_agrees_with_the_old_one_when_all_land_is_covered(self):
+        h = flood.heights()
+        z = np.minimum(h, flood.cap(h, 3.35e7))
+        self.assertAlmostEqual(flood.sea_level(z, 3.35e7), z.max() + flood.CUBITS, places=1)
+
+    def test_water_to_cover_leaves_nothing_dry(self):
+        z = hot_only.surface(flood.heights(), 0.12, True)
+        self.assertEqual(hot_only.dry(z, flood.water_to_cover(z))[1], 0)
+        self.assertEqual(hot_only.dry(z, floor_rise=hot_only.floor_rise_to_cover(z))[1], 0)
+
+    def test_most_land_stays_dry_and_sinking_lowers_the_sea(self):
+        h = flood.heights()
+        before, _ = hot_only.dry(h)
+        after, dry = hot_only.dry(hot_only.surface(h, 0.12, True))
+        self.assertGreater(dry, 0.5)
+        self.assertLess(after, before)
 
 
 class JijalHeatTests(unittest.TestCase):
@@ -246,7 +266,7 @@ class FloodTests(unittest.TestCase):
 class LedgerTests(unittest.TestCase):
     def test_covers_the_open_problems(self):
         self.assertEqual({r["problem"] for r in ledger.load()},
-                         {"O4", "O9", "O15", "O16", "O20"})
+                         {"O4", "O9", "O15", "O16", "O20", "O22"})
 
     def test_rows_are_complete(self):
         verdicts = {"Supported", "Unsupported", "Contradicted", "Unresolved"}

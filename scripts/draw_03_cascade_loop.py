@@ -48,7 +48,7 @@ ax.text(2.6, 8.9, "repeats" + NL + "under hot lower crust", ha="center", va="cen
 # centre
 ax.add_patch(FancyBboxPatch((6.3, 5.2), 5.4, 2.1, boxstyle="round,pad=0.05,rounding_size=0.25", fc="#fff3e0", ec="#6b3a00", lw=2.5, zorder=3))
 ax.text(9.0, 6.95, "RESULT", ha="center", va="center", fontsize=11, fontweight="bold", color="#6b3a00", zorder=5)
-ax.text(9.0, 6.3, "Highest ground drops 0.5 km (0.3 mi);" + NL + "the ocean covers the land", ha="center", va="center", fontsize=10.2, zorder=5)
+ax.text(9.0, 6.3, "Highest ground drops 0.5 km (0.3 mi);" + NL + "the sea covers this land, not most land (56)", ha="center", va="center", fontsize=10.2, zorder=5)
 ax.text(9.0, 5.5, "keel untouched (P9)", ha="center", va="center", fontsize=9.3, style="italic", zorder=5)
 
 # needs box

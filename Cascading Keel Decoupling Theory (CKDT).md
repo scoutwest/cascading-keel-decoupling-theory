@@ -1,6 +1,6 @@
 # Cascading Keel Decoupling Theory (CKDT): a young-earth Flood model that avoids the CPT "heat problem"
 
-**Status:** working draft. **Goal:** the land floods because the layer at the base of the crust (the Moho layer) collapses until the land above it sinks below sea level, while the deep keels beneath stay in place.
+**Status:** working draft. **Goal:** the land floods because the layer at the base of the crust (the Moho layer) collapses until the land above it sinks below sea level, while the deep keels beneath stay in place. **What it can claim now:** only land with a hot crust base (near 800 °C or more) sank this way; most land is not yet covered (O22).
 **Name:** the crust decouples from a keel that stays in place. The crust-base collapse studied here is the vertical side of that; the sideways slip is DTAT's (DTAT Section 8). Whether they are one event is open (DTAT D10).
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
 
@@ -8,7 +8,7 @@
 | File | Holds |
 |---|---|
 | This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)**, **49 (the mechanism in detail)** and **50 (what DTAT is)** |
-| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-55, and the older front matter |
+| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-56, and the older front matter |
 | `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
@@ -29,7 +29,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Why this version is simple:** the rock carries its own water, so none has to be brought down from above or up from below. The change has been seen in nature (Pakistan) and made in the laboratory in about a week. The heat stays deep, so the ocean does not boil.
 
-**What could still sink it:** two measurements from nature. In Pakistan, where the same rock can be weighed before and after the change, it became 6% denser; the model needs a little more than that, and would like 10%. In New Zealand, at 650-750 °C, the change reached only about 2 cm from each crack and the rock between stayed as it was. A quake would have to shatter kilometres of rock into pieces a few centimetres across, but real quakes at that depth shatter only about 5 cm beside the fault. **As things stand, the model has no way to change rock cooler than about 800 °C, and most of the crust is cooler than that.** In the laboratory wet basalt powder does change in weeks at 700 °C, but it gains little weight. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
+**What could still sink it:** two measurements from nature. In Pakistan, where the same rock can be weighed before and after the change, it became 6% denser; the model needs a little more than that, and would like 10%. In New Zealand, at 650-750 °C, the change reached only about 2 cm from each crack and the rock between stayed as it was. A quake would have to shatter kilometres of rock into pieces a few centimetres across, but real quakes at that depth shatter only about 5 cm beside the fault. **As things stand, the model has no way to change rock cooler than about 800 °C, and most of the crust is cooler than that. So it now claims only that the hot land sank. If that were all that happened, about 60-77% of the land would have stayed dry. What covered the rest is the biggest open question.** In the laboratory wet basalt powder does change in weeks at 700 °C, but it gains little weight. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
 
 ---
 
@@ -37,14 +37,14 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Purpose.** Show one physically possible way Noah's Flood could have covered all the land without Baumgardner's Catastrophic Plate Tectonics (CPT) and its "heat problem" (10²⁸-10²⁹ J into the ocean in about a year, which boils it).
 
-**Goal.** Demonstrate how the whole Earth could flood by collapsing the Moho layer until all land, cratons included, is under water. Hot-based land sinks; cold cratons may simply be covered because they stood low (owner's decision, 2026-12-21). The keels (150-250 km today) are not touched (P9). Where the layer collapses, the land drops by the thickness the layer loses.
+**Goal.** Demonstrate how the whole Earth could flood by collapsing the Moho layer until all land, cratons included, is under water. Hot-based land sinks; cold cratons may simply be covered because they stood low (owner's decision, 2026-12-21). **The goal is not met:** the collapse is claimed only for hot land (owner's decision, 2026-12-22), and the rest has no cause yet (O22, Section 56). The keels (150-250 km today) are not touched (P9). Where the layer collapses, the land drops by the thickness the layer loses.
 
 **The model in one chain**
 1. The lower crust is mafic rock with some hornblende, out of balance at about 1.1 GPa (Section 49.1).
 2. A deep earthquake cracks it. The hornblende breaks down and frees its own water.
 3. Garnet grows. The rock becomes denser and the layer thinner. The land drops about 0.5 km.
 4. The drop loads the rock beside it by about 100-300 MPa, which cracks it in turn. Many places must start, not one (Section 49.5).
-5. The sea covers the land.
+5. The sea covers the land that sank, and land that already stood below about 75-90 m. The rest is not explained (O22).
 
 **What it is not.** It makes no ocean floor, moves no continents and builds no peaks. Sliding crust and peaks are DTAT's; separating the continents belongs to neither (Section 50.6).
 
@@ -202,10 +202,11 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | ID | Problem | Status now |
 |----|---------|------------|
 | **O20** | **Speed in rock with little water.** Does cracked, coarse, hornblende-poor mafic rock make garnet at 575-700 °C and 1.1 GPa within 150 days? | **Half answered.** Wet basalt powder does it in about 24 days at 700 °C. Scaled by temperature, 150 days reaches down to about 575 °C, and 75% of the one mapped region is that hot. **Nature warns against it:** at 650-750 °C in Fiordland, solid rock changed only within about 18 mm of cracks. Cracks would be needed every 7-36 mm, but deep quakes damage only about 5 cm beside a fault, and shearing the whole layer needs too much force. **No known route below about 800 °C, which only 12% of that region has (53.3, 54)** |
+| **O22** | **The cooler land.** What covered land whose crust base was below about 800 °C? | **New, and the main gap.** With only hot land sinking, 60-77% of the land stays dry. Covering it needs 1.5-2.8×10⁸ km³ of net water (the model has about 0.3×10⁸) or a sea floor 380-840 m higher (Section 56) |
 | **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-12 km thick, that becomes at least 6.4% denser (better, 10%), under the land that must sink. (Includes O17: the hornblende is the water supply) | Exists in places; extent unknown. **Gain now measured on a matched pair: 6.0%** (other samples 4.8-6.8%). Mineral counts from Fiordland point to about the same. That needs 11.8-12.2 km of such rock under the highest ground, against a median 11.2 km of lower crust. Just short, unless the hills were below about 570 m or more plagioclase is used up (53.1) |
 | **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, blocks within about 300 MPa of each other in how close they are to failing, and many starts | **Smaller:** a third to two-thirds of the drop cracks the next block, so starts can be 120-160 km apart instead of 80 (about 8,000-15,000 places, not 33,000). What would make them is still not known (49.5, 53.2) |
 | **O16** | **Cold cratons** (up to 19% of Pangea) must have stood low: below 80-110 m at best, 35-74 m in 49.6 | **Smaller:** the margins are answered (49.4). Only the cold cratons are left |
-| O9 | **More net water** | Helpful, no longer pressing |
+| O9 | **More net water** | **Pressing again,** as one way to answer O22 |
 | O11 | Post-Flood ice age (P8) and the 40-day rain | Separate study |
 
 **Closed or moved:** O17 (water at the crust base): the rock carries its own (49.1); what is left is O15. O19 (serpentinite layer) and O21 (vented hot water) went with mode S (DE-17). O18: DE-5. O1, O2, O12, O13: DTAT (DE-14). O3, O5-O8, O10: DE-1.
@@ -222,6 +223,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Land that needs no drop | at best, below about 80-110 m; 13-32% of Pangea |
 | Extra sinking of high ground | 0.4-1.0 m per metre of height (49.6) |
 | Net shallow water | about 3×10⁷ km³ |
+| Land left dry if only hot land sinks | 60-77% at 800 °C; 54-73% at 750 °C; 46-63% at 700 °C (56) |
 | Craton Moho: depth, pressure | 39.0 km, 1.07 GPa (medians, CRUST1.0) |
 | Lower crust thickness | 11.2 km continental, 12.5 km craton (medians) |
 | Reaction conditions seen | 1.1 ± 0.1 GPa, 800 ± 50 °C (Jijal); 1.0 GPa, 825 ± 25 °C, 8 days (laboratory); garnet on cooling to about 600 °C, duration not known (Enderby Land); wet basalt powder, 700 °C, 1.0 GPa, about 24 days (Ernst & Liu 1998) |
@@ -250,19 +252,16 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ## 37. Next steps and pending decisions (present this section when asked "what's next?")
 
-**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. Its density gain has now been measured on one matched pair, and it is only 6%, just under what the model needs. At 650-750 °C natural rock changed only within about 2 cm of cracks. Its extent and its trigger are not shown. **The model is weaker than it was: at its limit on density, and with no known route for rock cooler than about 800 °C (Sections 54 and 55). It can explain hot land sinking, not most land.**
+**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. Its density gain has now been measured on one matched pair, and it is only 6%, just under what the model needs. At 650-750 °C natural rock changed only within about 2 cm of cracks. Its extent and its trigger are not shown. **The model is weaker than it was: at its limit on density, and with no known route for rock cooler than about 800 °C (Sections 54 and 55). It claims only that hot land sank. That leaves most land dry, and nothing in the model covers it yet (Section 56).**
 
 **Decided by the owner (2026-12-21)**
 1. **Cold cratons:** it is enough that they were covered because they stood low. They need not sink (Section 1 gives the cost).
 2. **Serpentinite (mode S) is retired** (DE-17).
 3. **Scour (mode X) is retired** (DE-18; confirmed 2026-12-22).
+4. **The claim is narrowed (2026-12-22):** Moho collapse sank only the hot parts of the land. What covered the rest is an open problem (O22).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
-1. **OWNER DECISION: what does the model do about crust cooler than about 800 °C? (O20)** Jijal most likely changed right through because it was hot enough to **melt a little** (Section 55). Only 12% of the one mapped region is that hot (22% at 750 °C), against 68-87% needed. So this step's own fail condition is met for land-wide sinking. The choices:
-   - **A. Narrow the claim (recommended).** Moho collapse sank only the hot parts of the land. What covered the rest becomes an open problem, stated as one.
-   - **B. Keep the land-wide claim on hold** until the experiment in step 4 is done, and mark it Unsupported meanwhile.
-   - **C. Look for a different way to lower the cooler land,** and move this mechanism to Dead Ends as the main cause.
-   - Not offered: a hotter crust before the Flood. It could not be checked, and the crust has had no time to cool since (49.4).
+1. **What covered the cooler land? (O22, new; now the main gap.)** If only the hot land sank, **60-77% of the land stays dry** (Section 56). Covering it needs 5-8 times the net water the model has, or a sea floor about 400-800 m higher. **Look for** a cool way to raise the sea floor, or a large water source whose space does not become ocean basin. **Fails if** every way to raise the floor needs hot new sea floor (limits H1 and H4), which is the heat problem this model was built to avoid.
 2. **Is there a denser result at the same pressure? (O15)** The one matched pair measured gains 6.0%; the model needs at least 6.4%, and about 10% to be comfortable (Section 53.1). **Look for** matched pairs in which more of the plagioclase is used up, at 1.0-1.2 GPa. **Fails if** 6% is typical and the hills were near 610 m. How common hornblende-poor mafic rock is in the lower crust is also still open.
 3. **What makes the first starts? (O4)** About 8,000-15,000 places, 120-160 km apart, within days of each other (Section 53.2). **Fails if** nothing can, or if blocks differ by well over 300 MPa in how close they are to failing.
 4. **One experiment would settle O20 and most of O15.** Hold a crushed and an uncrushed hornblende-poor gabbronorite at 600-700 °C and 1.1 GPa for 30-150 days, no water added. Measure the garnet and the density before and after. Liu, Bohlen & Ernst (1996) and Poli (1993) have still not been read in full.
@@ -379,7 +378,7 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 Moving rock under the sea floor has one real virtue: it lifts the sea as the land sinks, so the uniform drop falls from about 0.8 km to 0.47 km. But squeezing a 12.5 km channel out from under Pangea in 150 days with 50 MPa of drive needs a viscosity of about 10¹⁰ Pa s. The lowest figure found for weak lower crust, under Tibet, is an upper bound of 10¹⁶. A million times short: DE-18.
 
 ### 49.8 Verdict
-**Unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. Garnet growth within weeks at 700 °C is now shown too, in wet powder. Against it, the measured density gain is at the lower limit, and at 650-750 °C natural rock changed only within about 18 mm of cracks. Quakes and shear do not fix that (Section 54), so rock below about 800 °C has no known route. Jijal most likely changed right through because it melted a little, which most crust is too cool to do (Section 55). What is left is whether a bigger gain occurs, the extent of the rock, and what starts the collapse in many places. Nothing here shows it happened.
+**Narrowed on 2026-12-22 to land with a hot crust base (Sections 55, 56). For that land: unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. Garnet growth within weeks at 700 °C is now shown too, in wet powder. Against it, the measured density gain is at the lower limit, and at 650-750 °C natural rock changed only within about 18 mm of cracks. Quakes and shear do not fix that (Section 54), so rock below about 800 °C has no known route. Jijal most likely changed right through because it melted a little, which most crust is too cool to do (Section 55). What is left is whether a bigger gain occurs, the extent of the rock, and what starts the collapse in many places. Nothing here shows it happened.
 
 **Changes to the claim register (Section 28):**
 | Claim | Was | Now |

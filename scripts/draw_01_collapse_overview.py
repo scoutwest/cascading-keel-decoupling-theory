@@ -23,7 +23,7 @@ KB = 4.9          # keel base (drawn compressed)
 BOT = 8.2
 
 fig, axes = plt.subplots(1, 3, figsize=(18, 10.5), dpi=150)
-fig.suptitle("A thick Moho layer collapses to a thinner, denser layer, the crust drops, and the ocean covers the land",
+fig.suptitle("A thick Moho layer collapses to a thinner, denser layer, and the hot land above it sinks under the sea",
              fontsize=15.5, fontweight="bold", y=0.985)
 titles = ["1. BEFORE" + NL + "Thick Moho layer, 5.5 km (3.4 mi)",
           "2. DURING" + NL + "Collapse spreads as a cascade",
@@ -105,7 +105,7 @@ for i, ax in enumerate(axes):
         ax.plot([0, 10], [0, 0], color="#1f6fb2", lw=2, zorder=6)
         ax.annotate("OCEAN", xy=(5, 0.1), xytext=(5, -0.5), ha="center", va="center", fontsize=13, fontweight="bold",
                     color="#0b3d6e", arrowprops=dict(arrowstyle="-|>", color="#0b3d6e", lw=1.8), zorder=9)
-        ax.text(5, -1.4, "Highest ground 0.5 km (0.3 mi) lower;" + NL + "with released ground water, all land is covered.", ha="center", va="center",
+        ax.text(5, -1.4, "Highest ground 0.5 km (0.3 mi) lower;" + NL + "this land is covered, but most land is not (56).", ha="center", va="center",
                 fontsize=10, zorder=7)
 
 # left depth scale on panel 1
@@ -119,7 +119,7 @@ for y, t in [(CR, "Crust base" + NL + "depth 35 km (21.7 mi)"),
 fig.text(0.5, 0.135,
          "Hoped-for case: rock 10% denser, layer 5.5 km before and 5.0 km after, highest ground drops 0.5 km." + NL +
          "Measured on one rock in Pakistan: 6% denser, which needs a layer about 9-12 km thick (Section 53.1). The rock's own hornblende supplies the water." + NL +
-         "NO KNOWN ROUTE: for solid rock below about 800 C, so most land (Sections 54, 55). NOT SHOWN: that this rock lay under most of the land.",
+         "NO KNOWN ROUTE: for solid rock below about 800 C, so 60-77% of land stays dry (54-56). NOT SHOWN: how common this rock is.",
          ha="center", va="center", fontsize=10.5, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
 fig.text(0.5, 0.045,
          "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed." + NL +

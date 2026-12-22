@@ -1125,6 +1125,39 @@ The middle value for the region is 649 °C, about **150 °C short** of 800 °C. 
 
 ---
 
+## 56. If only the hot land sank, how much stays dry, and what could cover it? (O22) (2026-12-22, FIRST PASS)
+
+**Decision.** After Section 55 the owner narrowed the claim: Moho collapse sank only land with a hot crust base. This section works out what that leaves. Script: `scripts/hot_only.py`.
+
+**Method.** The land heights of Section 35 (0-610 m, average about 200 m, three shapes; invented) and 3.35×10⁷ km³ of net water. The hot share drops 500 m. Water is conserved, and some land may stay dry; the older formula assumed all of it was covered. Two cases: hot land lies at any height, or (**best case**) the hot land is exactly the highest land.
+
+### 56.1 Result
+| Hot enough at | Share that sinks | Sea level | Land left dry, any height | Land left dry, best case |
+|---|---|---|---|---|
+| nothing sinks | 0% | +101 to +106 m | 70-79% | 70-79% |
+| 800 °C | 12% | +75 to +92 m | 68-77% | **60-71%** |
+| 750 °C | 22% | +55 to +80 m | 65-73% | 54-66% |
+| 700 °C | 36% | +29 to +59 m | 59-63% | 46-58% |
+
+- **Sinking the hot land hardly helps the rest.** The new low ground fills with water, so the sea everywhere else ends **lower**.
+- **The dry land is not just hilltops.** Up to 340-610 m of height is left standing.
+
+### 56.2 What could cover the rest?
+| Idea | What it needs (800 °C case) | Verdict |
+|---|---|---|
+| More net water | 1.5-2.8×10⁸ km³ in all, or 11-21% of today's ocean. The model has 5-8 times less | **Unsupported:** no source known (Section 35) |
+| A higher sea floor | The whole floor 380-840 m higher | **Unresolved.** The known way is hot new floor, which H1 limits to about 0.1% of the ocean floor. A cool way has not been looked for |
+| Lower hills before the Flood | No ground above about 56-81 m | Not adopted: it cannot be checked (P4) |
+| Stiff crust sharing the drop | Hot patches drag cool land down with them | **Not enough:** averaged over all land, the drop is only 60 m (180 m at 700 °C) |
+| Shift of the spin axis | The sea moves up to about 190 m per degree, so roughly 2.6 degrees for 500 m | **Unsupported:** no cause known, and it lowers the sea in some regions while raising it in others |
+
+### 56.3 Verdict
+**Hot land sinking alone does not flood the Earth: Contradicted** by the water balance, for any height pattern tried. The narrowed claim itself stays Unresolved. O22 is the main gap. The best lead is **a cool way to raise the sea floor**, because it lifts the sea over all land at once.
+
+**Limits.** The hot share comes from one region today. The heights are invented. The drop is the same everywhere. The axis figure is for water on a rigid Earth. No literature search was made for this section.
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.
