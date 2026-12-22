@@ -875,9 +875,70 @@ Not adopted: it needs water sealed below the Moho layer as an unprovable startin
 ### 51.4 Speed of the cooler reaction
 One web search for garnet growth in mafic rock at 550-650 °C found no figure for days to years. The natural timescales it returned were mostly 10⁴ years or more, partly from methods P1 excludes. That is not a measurement of cracked, water-bearing rock, but it does not help the model. Below the melting point the freed water would not go into melt. Where it goes, and whether any reaches the surface hot (old O21), would need checking.
 
-**Verdict: Unresolved.** O20 changes from "is the crust hot enough?" to "is the reaction fast enough at 550-650 °C?" The first now has a partly favourable answer for one region. The second has none.
+**Verdict: Unresolved.** O20 changes from "is the crust hot enough?" to "is the reaction fast enough at 550-650 °C?" The first now has a partly favourable answer for one region. The second has none. *(Section 52.1 finds one, for wet powder.)*
 
 **Sources.** Listed in Section 49. Abstracts, search summaries and the temperature data file only; no paper was read in full. The 825 ± 25 °C in Section 49.1 was rechecked against the Wolf & Wyllie (1993) abstract and is right; their 1994 abstract gives 850 °C.
+
+---
+
+## 52. Laboratory answers for O20, O15, O4 and O16 (2026-12-22, FIRST PASS)
+
+**Question.** A second review the same day asked for simple, factual answers to the open blockers. Results are used in Sections 4, 9, 37 and 49.
+
+### 52.1 Speed below the melting point (O20)
+**Source read in full text.** Ernst & Liu (1998), *American Mineralogist* 83:952-969: basalt plus water, 650-950 °C, 0.8-2.2 GPa. This is the "no figure found" of Section 51.4.
+- Average run lengths, chosen because reactions were slow: **4, 7, 30 and 50 days at 900, 800, 700 and 650 °C.**
+- Garnet present near the craton Moho pressure: 800 °C and 1.0 GPa; 750 °C and 1.0 GPa (336 h); 700 °C and 1.0 GPa (573 h, from their Figure 1); 700 °C and 1.2 GPa (264-500 h). None at 700 °C and 0.8 GPa.
+- Their Figure 1 (my reading of the graph): garnet starts at about 0.8 GPa at 600 °C and 0.87 GPa at 700 °C. Plagioclase is gone above about 1.1 GPa at 600 °C and 1.3 GPa at 700 °C. Melting starts between 700 and 750 °C.
+- At 28 kN per cubic metre, 0.8 and 1.1 GPa are about 29 and 40 km.
+
+**Scaling** (`scripts/cool_route.py`). The run lengths follow an Arrhenius slope of about 96 kJ/mol, which gives about 100 days at 600 °C, 150 days at about 575 °C and 230 days at 550 °C.
+
+**Limits.** Powdered glass; 4 wt% water added; garnet seeds (under 0.5%) in some runs near boundaries or below melting. Run lengths are choices, not rates. The 600 and 650 °C runs were at 2 GPa or more. Coarse rock with only a trace of free water is not tested.
+
+### 52.2 How much denser (O15)
+**Wet rock, from their mineral analyses.** The mineral mix that best matches the bulk rock at 700 °C (assumed mineral densities; the match is poorest at 1.4 GPa):
+| Pressure | Density | Gain | Garnet | Plagioclase | Hornblende |
+|---|---|---|---|---|---|
+| 0.8 GPa | 3.05 g/cm³ | start | 0 | 26% | 70% |
+| 1.0 GPa | 3.09 | 1.2% | 3% | 19% | 72% |
+| 1.2 GPa | 3.12 | 2.1% | 4% | 16% | 73% |
+| 1.4 GPa | 3.23 | 5.8% | 14% | 0 | 73% |
+
+**This goes against the model.** Where water is plentiful, hornblende survives and little is gained. The gain the model needs comes from plagioclase and pyroxene turning to garnet, in rock with little hornblende. The upside: no melt and no freed water, so the old hot-water problem (O21) does not come back.
+
+**Natural rock, Kohistan.** Two figures, neither for one rock before and after:
+- Garnet adds about 150 kg/m³ to the Jijal granulite over the Sarangar gabbro, about 5% (Almqvist et al. 2013, search summary only). At face value that is at or below the 6% where the model fails.
+- Lower crust 2.90-2.96 and garnet gabbro 3.50 g/cm³, about 18% (Jagoutz & Kelemen 2015, Figure 16, after Jagoutz & Schmidt 2013). These rocks differ in composition.
+
+### 52.3 The push and the start (O4)
+**Method.** `scripts/edge_push.py`; `ckdt/stress.py` now adds the land surface to Section 41 by cancelling the load the full-space answer leaves on it.
+| Collapsed strip | Mean over its neighbour | Over the first 20 km |
+|---|---|---|
+| 20 km | 229 MPa | 230 MPa |
+| 72 km | 100 MPa (105 without the surface) | 296 MPa |
+| 500 km | 97 MPa (first 72 km) | 295 MPa |
+
+So Section 41's largest stated error was small. A 20 km block then feels at least 230 MPa. Share of land collapsed in the end / after five steps, for 75 / 85 / 95% ready:
+| Starts | Spread 200 MPa | 300 MPa | 500 MPa | 750 MPa |
+|---|---|---|---|---|
+| One | 74, 85, 95% / 0% | 22, 84, 95% / 0% | 0, 1, 58% / 0% | 0% / 0% |
+| 1 block in 100 | 74, 85, 95% / 27, 35, 42% | 70, 84, 95% / 19, 26, 33% | 14, 44, 92% / 7, 10, 14% | 4, 5, 8% / 3, 4, 5% |
+| 1 block in 16 | 74, 85, 95% / 70, 81, 92% | 72, 84, 95% / 60, 75, 88% | 47, 72, 93% / 36, 48, 62% | 20, 26, 36% / 19, 23, 29% |
+
+**Reading.** Five steps of about 30 days fill the 150 days. One start needs about 340 steps, so the "single start" of Section 49.5 fails on time once a real reaction time is used. This is a correction. If a small part of the drop is enough to crack the next block, steps are shorter and fewer starts are needed; that is not calculated.
+
+**Limits.** Elastic rock, a sharp edge and the full 0.5 km drop. A gentler edge pushes less. Section 40's toy limits apply.
+
+**Closeness to failure.** Aftershocks of the 2001 Bhuj earthquake (M 7.7, stable India) clustered at about 25-38 km (search summaries). Jamtveit et al. (2018) argue that ordinary upper-crust earthquakes send stress pulses that set off lower-crust aftershocks, and that dry lower crust needs more than 2 GPa of stress difference to break in the lasting, unweakened case.
+
+### 52.4 The margins (O16)
+A floating crust stands lower by 1/(root ratio), about 120-150 m, for each kilometre it is thinner (Section 49.6). Pangea's mean height is 200 m, so crust about 1.5 km thinner than average land is at or below sea level. Thin margins were already sea; thick ones are ordinary land. Only cold cratons are left in O16.
+
+**Tried and not used.** Do cold cratons stand low for their thickness? In CRUST1.0, cratons with crust 44-56 km thick stand 0.2-0.8 km lower than other land of the same thickness, but at 28-44 km they stand about the same or higher. Siberia averages 0.44 km on 43 km of crust. It does not settle O16.
+
+### 52.5 Verdict
+**O20: Unresolved, half answered.** Growth within the window is Supported for wet powder at 700 °C. **O15: Unresolved;** the wet-rock gain is too small and the natural figures disagree. **O4: Unresolved;** the spread allowed is wider, but many starts are needed. **O16:** margins closed, cold cratons open. **O17:** closed into O15.
 
 ---
 

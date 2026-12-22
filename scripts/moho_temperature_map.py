@@ -17,7 +17,7 @@ REPO = os.path.dirname(HERE)
 ROOT = os.environ.get("FLOOD_MODELS_ROOT", os.path.dirname(REPO))
 GRID = os.path.join(REPO, "data", "moho_temperature", "Moho_Temperature.r0.0-n4c.nc")
 CRATONS = os.path.join(ROOT, "Noah's Pangea v2", "data", "hasterok_2022", "cratons.shp")
-LIMITS = (500, 550, 600, 650, 700, 750, 800)
+LIMITS = (500, 550, 575, 600, 650, 700, 750, 800)
 STEP = 4        # use every 4th grid point each way; the map is much smoother than its grid
 
 with h5py.File(GRID) as f:

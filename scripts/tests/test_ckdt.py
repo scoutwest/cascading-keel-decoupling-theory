@@ -1,6 +1,9 @@
 """Run from the scripts folder: python -m unittest discover -s tests -t ."""
 import unittest
 
+import numpy as np
+
+import cool_route
 import ledger
 from ckdt import constants as c
 from ckdt import cascade, flood, flow, heat, mode_s, selfwater, stress
@@ -73,6 +76,29 @@ class StressTests(unittest.TestCase):
         near, far = stress.push_at(18e3, 500, 72e3), stress.push_at(36e3, 500, 72e3)
         self.assertGreater(near, far)
         self.assertGreater(far, 0)
+
+
+    def test_land_surface_carries_no_load(self):
+        x = np.array([-60e3, -20e3, 10e3, 50e3])
+        _, normal = stress.pressure_with_surface(x, 500, 144e3, z=1500.0)
+        self.assertLess(np.abs(normal).max(), 3e6)
+
+    def test_surface_changes_the_72_km_push_little_but_the_edge_feels_far_more(self):
+        whole, near = np.linspace(5.5e3, 72e3, 100), np.linspace(5.5e3, 20e3, 60)
+        mean = stress.pressure_with_surface(whole, 500, 72e3)[0].mean()
+        self.assertAlmostEqual(mean / 1e6, 100, delta=5)
+        self.assertGreater(stress.pressure_with_surface(near, 500, 72e3)[0].mean(), 2.5 * mean)
+
+
+class CoolRouteTests(unittest.TestCase):
+    def test_flood_window_reaches_about_575_c(self):
+        self.assertAlmostEqual(cool_route.temperature_for(150), 575, delta=5)
+        self.assertAlmostEqual(cool_route.days_at(cool_route.temperature_for(150)), 150, places=6)
+
+    def test_wet_rock_gains_too_little_at_moho_pressure(self):
+        start = cool_route.mix(0.8)[1]
+        self.assertLess(cool_route.mix(1.0)[1] / start - 1, 0.03)
+        self.assertLess(cool_route.mix(1.4)[1] / start - 1, 0.07)
 
 
 class DehydrationTests(unittest.TestCase):
@@ -155,7 +181,7 @@ class FloodTests(unittest.TestCase):
 class LedgerTests(unittest.TestCase):
     def test_covers_the_open_problems(self):
         self.assertEqual({r["problem"] for r in ledger.load()},
-                         {"O4", "O9", "O15", "O16", "O17", "O20"})
+                         {"O4", "O9", "O15", "O16", "O20"})
 
     def test_rows_are_complete(self):
         verdicts = {"Supported", "Unsupported", "Contradicted", "Unresolved"}

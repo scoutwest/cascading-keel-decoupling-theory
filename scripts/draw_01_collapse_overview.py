@@ -13,7 +13,7 @@ NL = "\n"
 
 C_CRUST, C_KEEL, C_ASTH, C_WATER, C_SKY, C_LAYER = "#b08a5a", "#5b7aa6", "#e8a35a", "#7fb8e6", "#f4f8fc", "#c0392b"
 
-# schematic units: 1.2 units = 35 km crust. Layer and subsidence drawn 7x too large.
+# schematic units: 1.2 units = 35 km crust. Layer and subsidence drawn 6x too large.
 CR = 1.2
 L_PRE = 1.13      # 5.5 km drawn 6x
 L_POST = 1.03     # 5.0 km drawn 6x
@@ -119,7 +119,7 @@ for y, t in [(CR, "Crust base" + NL + "depth 35 km (21.7 mi)"),
 fig.text(0.5, 0.135,
          "Middle case: rock 10% denser, layer 5.5 km before and 5.0 km after, highest ground drops 0.5 km." + NL +
          "Range: 5-14% denser, layer 4-11 km thick (Section 4.2). The rock's own hornblende supplies the water (Section 49)." + NL +
-         "NOT SHOWN: that the change is quick enough below about 800 C (Section 49.4), or that this rock lay under most of the land.",
+         "NOT SHOWN: that rock with little water changes in time below about 800 C (Section 49.4), or that this rock lay under most of the land.",
          ha="center", va="center", fontsize=10.5, fontweight="bold", bbox=dict(fc="#f1f1f1", ec="#999", boxstyle="round,pad=0.5"))
 fig.text(0.5, 0.045,
          "Schematic, NOT to scale: the layer and the drop are drawn about 6 times too thick compared with the crust, and the keel is compressed." + NL +

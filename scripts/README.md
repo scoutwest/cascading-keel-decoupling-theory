@@ -10,8 +10,10 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `flood_fraction_needed.py` | The Section 34.3 share of Pangea that must be lowered, by released water | none |
 | `water_net_effect.py` | The Section 35 net sea-level effect of the shallow water reservoirs and the flood geometry with net water | none |
 | `post_flood_drift.py` | The Section 50.6 check of drift after the Flood against ocean-floor heat flow | v2's heat-flow table |
-| `moho_temperature_map.py` | The Section 49.4 and 51.1 shares of crust hot enough at its base | `data/moho_temperature/`; Hasterok craton polygons; needs `h5py`, `pyshp`, `shapely` |
+| `moho_temperature_map.py` | The Section 49.4, 51.1 and 52.1 shares of crust hot enough at its base | `data/moho_temperature/`; Hasterok craton polygons; needs `h5py`, `pyshp`, `shapely` |
 | `sea_load_cascade.py` | The Section 51.2 cascade with the sea's weight, and the Section 51.3 lower-hills table | none |
+| `cool_route.py` | The Section 52.1 run-length scaling and the Section 52.2 wet-rock densities; needs `scipy` | none (values from Ernst & Liu 1998 are in the script) |
+| `edge_push.py` | The Section 52.3 push with the land surface included, and the cascade with many starts | none |
 | `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
 | `draw_02_high_ground_sinks_most.py` | `images/02_high_ground_sinks_most` (Section 49.6) | none |
 | `draw_03_cascade_loop.py` | `images/03_cascade_loop` | none |

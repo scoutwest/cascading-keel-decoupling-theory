@@ -6,44 +6,33 @@
    "item": "Layer",
    "problem": "O15",
    "verdict": "Unresolved",
-   "need": "About 4-11 km of hornblende-bearing mafic lower crust converting (0.5 km drop, 5-30% hornblende)",
+   "need": "About 4-11 km of mafic lower crust with 5-20% hornblende (its water supply, old O17) that becomes about 10% denser (0.5 km drop)",
    "supply": "Lower crust median 11.2 km (continental), 12.5 km (craton); average 3.07 g/cm3, lowermost 3.27 g/cm3 today",
-   "gap": "Mafic share and hornblende share not known region by region; the low-gain cases need nearly the whole lower crust",
-   "lever": "Net density gain of a measured rock pair",
-   "source": "4.2, 19, 49"
+   "gap": "Mafic and hornblende shares not known region by region; figures for the gain run from about 5% to 18%; wet rock gains only 1-6%; the low-gain cases need nearly the whole lower crust",
+   "lever": "Density of the same rock before and after",
+   "source": "4.2, 19, 45, 49, 52"
   },
   {
    "mode": "G",
    "item": "Temperature",
    "problem": "O20",
    "verdict": "Unresolved",
-   "need": "A reaction that finishes within 150 days at about 550-650 C; it has been seen fast only near 800 C",
-   "supply": "Own collapse heat {dT} K at 10% denser, enough to pay for melting at 5-15% hornblende or so. Garnet forms on cooling to about 600 C (Enderby Land). Crust base at least 550 / 600 / 750 C under 82 / 66 / 22% of the western and central US",
-   "gap": "No rate found at 550-650 C, and no density gain measured there; at 750-800 C too little crust is hot enough. Siberia (below 400 C) fails either way",
-   "lever": "Speed of garnet growth in cracked, hornblende-bearing rock at 550-650 C",
-   "source": "24.6, 39, 49, 51"
-  },
-  {
-   "mode": "G",
-   "item": "Fluid",
-   "problem": "O17",
-   "verdict": "Unresolved",
-   "need": "About 0.1 wt% water within a grain or so of all the rock",
-   "supply": "5% hornblende holds it; Jijal front and 1.0 GPa lab runs convert with only the rock's own water",
-   "gap": "Hornblende content of the lower crust before the Flood not shown",
-   "lever": "Hornblende in lower-crust xenoliths",
-   "source": "45, 49"
+   "need": "A reaction that finishes within 150 days at about 575-700 C in rock with little water",
+   "supply": "Own collapse heat {dT} K at 10% denser. Wet basalt powder made garnet in about 24 days at 700 C and 1.0 GPa; scaled run lengths reach 150 days at about 575 C. Crust base at least 575 / 600 / 750 C under 75 / 66 / 22% of the western and central US",
+   "gap": "Coarse rock with little water is untested, and wet rock gains too little. Siberia (below 400 C) fails either way",
+   "lever": "One experiment: hornblende-poor gabbronorite, no added water, 600-700 C, 1.1 GPa, 30-150 days",
+   "source": "24.6, 39, 49, 51, 52"
   },
   {
    "mode": "G",
    "item": "Trigger and cascade",
    "problem": "O4",
    "verdict": "Unresolved",
-   "need": "68-87% of land ready; blocks within about 100-150 MPa of each other in closeness to failure (200 MPa with the sea's load and 85% ready)",
-   "supply": "Push about 100 MPa; sea load 0.5-1.4 MPa everywhere; crustal stress drops 0.3-50 MPa",
-   "gap": "How close lower-crust blocks are to failing is unknown (Lofoten stress drops above 1 GPa show the rock can be strong); ready share unknown",
-   "lever": "Stress change that sets off lower-crustal earthquakes",
-   "source": "40, 41, 49, 51"
+   "need": "68-87% of land ready; blocks within about 300 MPa of each other in closeness to failure; about 1 block in 16 starting by itself",
+   "supply": "Push about 100 MPa over 72 km, 230-300 MPa over the first 20 km; sea load 0.5-1.4 MPa everywhere; aftershocks seen at 25-38 km in stable India",
+   "gap": "What starts the collapse in many places is unknown; how close lower-crust blocks are to failing is unknown in general; ready share unknown",
+   "lever": "A source of many starts within weeks",
+   "source": "40, 41, 49, 51, 52"
   }
  ],
  "shared": [
@@ -63,11 +52,11 @@
    "item": "Land that does not convert",
    "problem": "O16",
    "verdict": "Unresolved",
-   "need": "Unconverted land (margins 18%, cold cratons up to 19% of Pangea) must have stood below about 80-110 m at best, 35-74 m if high ground sinks by isostasy",
+   "need": "Cold cratons (up to 19% of Pangea) must have stood below about 80-110 m at best, 35-74 m if high ground sinks by isostasy",
    "supply": "13-32% of land lies that low in the height distributions tried",
-   "gap": "Margins and all cratons together (about 37%) exceed it",
+   "gap": "All cratons fit only toward the upper end. Margins are answered: thin ones were already under water, thick ones convert",
    "lever": "Which cratons are truly too cold",
-   "source": "35, 49.4, 49.6"
+   "source": "35, 49.4, 49.6, 52.4"
   }
  ]
 }
