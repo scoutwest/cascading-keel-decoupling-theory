@@ -253,7 +253,12 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ## 37. Next steps and pending decisions (present this section when asked "what's next?")
 
-**Where the model stands.** One mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. Its density gain has now been measured on one matched pair, and it is only 6%, just under what the model needs. At 650-750 °C natural rock changed only within about 2 cm of cracks. Its extent and its trigger are not shown. **The model is weaker than it was: at its limit on density, and with no known route for rock cooler than about 800 °C (Sections 54 and 55). It claims only that hot land sank. That leaves most land dry, and nothing in the model covers it yet (Section 56).**
+**Pick up here (left 2026-12-22).** The next job is step 1, first bullet: **can the outward push both stretch the crust and shorten the ocean floor?**
+- **Already worked out** in `scripts/spread_route.py`: the push (`push`), the strength it allows with a free ocean side (`strength_allowed`), the stretch and the ocean-floor shortening (1.4-2%; a little less if the cratons do not stretch).
+- **Still missing:** the force needed to shorten ocean floor, or to slide the land's edge over it. No figure has been sourced. The Central Indian Ocean (2.5-4.3% shortening) is the place to look for one.
+- **Then** compare the two costs together with 0.7-1.6×10¹² N/m, and record it as Section 59.
+
+**Where the model stands.** One working mechanism, and one candidate (step 1). The mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. Its density gain has now been measured on one matched pair, and it is only 6%, just under what the model needs. At 650-750 °C natural rock changed only within about 2 cm of cracks. Its extent and its trigger are not shown. **The model is weaker than it was: at its limit on density, and with no known route for rock cooler than about 800 °C (Sections 54 and 55). It claims only that hot land sank. That leaves most land dry, and nothing proven covers it yet (Section 56). The candidate is spreading land (Sections 57, 58): it works on paper for sinking, sea level and heat, but has not passed its strength and fault tests.**
 
 **Decided by the owner (2026-12-21)**
 1. **Cold cratons:** it is enough that they were covered because they stood low. They need not sink (Section 1 gives the cost).
