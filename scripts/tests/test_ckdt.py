@@ -7,6 +7,7 @@ import cool_route
 import crack_spacing
 import ledger
 import same_rock_density
+import shear_route
 from ckdt import constants as c
 from ckdt import cascade, flood, flow, heat, mode_s, selfwater, stress
 
@@ -89,6 +90,20 @@ class CrackSpacingTests(unittest.TestCase):
         self.assertGreater(crack_spacing.crack_cost(.007, 100), crack_spacing.crack_cost(.036, 100))
         layer = heat.converting_thickness(500, 0.06)
         self.assertLess(crack_spacing.crack_cost(.007, 1000), 0.01 * heat.energy_per_area(500, layer) / layer)
+
+
+class ShearRouteTests(unittest.TestCase):
+    def test_stress_gives_back_the_wanted_rate(self):
+        tau = shear_route.shear_stress(1, 700, 100, "wet")
+        rate = shear_route.creep_rate(tau * 3 ** 0.5, 700, 100, "wet") * 3 ** 0.5
+        self.assertAlmostEqual(rate * c.FLOOD_SECONDS, 1, places=5)
+
+    def test_ordinary_lower_crust_is_too_strong_to_shear_in_time(self):
+        self.assertGreater(shear_route.shear_stress(1, 750, 1000, "wet"), 5 * shear_route.affordable(1))
+        self.assertLess(shear_route.shear_stress(1, 750, 1, "wet"), shear_route.affordable(1))
+
+    def test_shattering_needs_a_huge_number_of_faults(self):
+        self.assertGreater(shear_route.faults_needed(), 9e4)
 
 
 class SameRockTests(unittest.TestCase):

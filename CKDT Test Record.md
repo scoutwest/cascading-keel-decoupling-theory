@@ -1039,6 +1039,52 @@ In another Fiordland body, the Malaspina Pluton, zones run from centimetres to m
 
 ---
 
+## 54. Can quakes or shear carry the change through cooler rock? (O20) (2026-12-22, FIRST PASS)
+
+**Question.** Section 53.3 left two ways to change solid rock at 650-750 °C: crack it every 7-36 mm, or shear all of it. Can either happen through a layer about 9 km thick in 150 days? Script: `scripts/shear_route.py`.
+
+### 54.1 Quakes: the shattered zone is far too thin
+**Source.** Jamtveit et al. (2019), *JGR Solid Earth*, doi 10.1029/2018JB016461 (accepted copy, OSTI; relevant parts read), a review of ancient lower-crust earthquake faults in Norway.
+- **The damaged zone gets narrower with depth.** Near the surface it can pass 100 m. At 1.0-1.5 GPa, the pressure this model needs, it is **about 5 cm**, and the finely shattered part is about a millimetre.
+- **Shattering alone was not enough.** At Moskenesøya, without fluid, earthquakes "did not trigger a significant metamorphic transformation of the metastable wall rocks".
+- Single faults at Nusfjord slipped 1-26 cm.
+
+**Reading.** If each fault changes its 5 cm plus 18 mm on each side, a 9 km layer needs about **100,000 faults, 9 cm apart, under every point**. With 1-26 cm of slip on each, that is 1-27 km of slip in total. Nothing seen in nature comes close. Section 37's test for this step was "fails if it is metres". It is centimetres.
+
+### 54.2 Shear: too stiff, and nothing to drive it
+**Force needed** for a shear of 1 (the top moves 9 km past the bottom) in 150 days, for rock as strong as plagioclase (Rybacki & Dresen 2000):
+| Grain size | 650 °C | 700 °C | 750 °C | 800 °C |
+|---|---|---|---|---|
+| Wet, 0.1 mm or coarser | 1,450 MPa | 650 | 320 | 170 |
+| Wet, 0.01 mm | 1,130 | 450 | 190 | 84 |
+| Wet, 0.001 mm | 2 | 0.7 | 0.2 | 0.1 |
+| Dry, any size shown | far above 1,000 | far above 1,000 | far above 1,000 | above 1,000 |
+
+**Force available:**
+| Limit or source | Value |
+|---|---|
+| The most the collapse's own energy could pay for | 54 MPa at a shear of 1; 11 MPa at 5; 5 MPa at 10 |
+| Weight of 610 m hills, on the base of the crust | 6 MPa over 100 km; 0.6 MPa over 1,000 km |
+| Shear from one block dropping 0.5 km beside another, spread over 20 km | 0.025, not 1 |
+
+**Reading.** Ordinary lower crust (grains near a millimetre) is several to tens of times too strong. Only wet rock already ground to a thousandth of a millimetre is weak enough. Faults do make such rock, but in thin bands, and the movement then stays in those bands instead of spreading through the layer.
+
+**DTAT's sliding.** Its 81-268 km would give a shear of 9-30 if spread through the layer. That is plenty, but DTAT needs the slip to stay on a very weak surface, and it comes after Day 150.
+
+**How much shear is enough?** No figure was found. A shear of 1 is a trial value. Real sheared bands are often sheared much more, which makes the case harder.
+
+### 54.3 What is left
+- **Jijal.** Water-poor rock did change right through there, at about 800 °C. Why it did, when Fiordland at about 750 °C did not, is the question to answer.
+- **Cracks from shrinking (CANDIDATE).** Rock that shrinks 6% can crack the rock beside it, and geologists credit fractures at Holsnøy, Norway, to this (Zertani et al. 2019, citing Austrheim 1987). The change could then carry itself forward. **Against it:** Fiordland's zones shrank too, and still stopped after about 18 mm.
+- **Water from outside.** At Holsnøy, large areas changed without shear, where fluid came in (Zertani et al. 2019). That brings back O17, the water supply this model was built to avoid.
+
+### 54.4 Verdict
+**Quakes shattering the layer: Contradicted** by the observed width at this pressure. **Shearing the whole layer before Day 150: Unsupported.** O20 stays Unresolved near 800 °C, but **below about 800 °C the model has no known way to work.** The one mapped region has 12% of its crust that hot, against 68-87% needed.
+
+**Limits.** The 5 cm is from a few ancient faults. Zones could overlap where a fault slips many times, and that is not counted. The flow law is for pure plagioclase at low pressure. Melt would weaken the rock, and the cooler route has none. Whether 800 °C is a true limit rests on one place, Jijal, whose temperature is uncertain by 50 °C.
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.

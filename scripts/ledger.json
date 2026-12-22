@@ -19,9 +19,9 @@
    "verdict": "Unresolved",
    "need": "A reaction that finishes within 150 days at about 575-700 C in rock with little water",
    "supply": "Own collapse heat {dT} K at 10% denser. Wet basalt powder made garnet in about 24 days at 700 C and 1.0 GPa; scaled run lengths reach 150 days at about 575 C. Crust base at least 575 / 600 / 750 C under 75 / 66 / 22% of the western and central US",
-   "gap": "In Fiordland (650-750 C, 1.2-1.4 GPa) solid rock changed only within about 18 mm of cracks (under 20% of the outcrop), so cracks are needed every 7-36 mm through the layer, or shear throughout. Wet rock gains too little. Siberia (below 400 C) fails either way",
-   "lever": "Shear through the layer as a second route; how far from a deep-crust quake the rock is shattered that finely; then the experiment: hornblende-poor gabbronorite, no added water, 600-700 C, 1.1 GPa, 30-150 days",
-   "source": "24.6, 39, 49, 51, 52, 53"
+   "gap": "No known route below about 800 C, which 12% of the western and central US has. In Fiordland (650-750 C) solid rock changed only within about 18 mm of cracks; deep quakes damage only about 5 cm beside a fault; shearing the layer needs hundreds of MPa against 54 at most. Siberia (below 400 C) fails either way",
+   "lever": "Why Jijal changed right through and Fiordland did not: heat, water, melt, or cracks from shrinking",
+   "source": "24.6, 39, 49, 51, 52, 53, 54"
   },
   {
    "mode": "G",
