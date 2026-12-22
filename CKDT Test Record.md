@@ -997,18 +997,45 @@ At a 200 MPa spread and 30 days, starts 200 km apart give 61, 78, 92%. At 500 MP
 
 **Limits.** The Section 40 toy: equal blocks, four neighbours, evenly spread strengths, elastic push. All starts happen on the same day. The slow start is a cube law, chosen to be unhelpful.
 
-### 53.3 Cracks in cooler rock (O20)
-**Sources.** Bradshaw (1989), *J. Geology*, doi 10.1086/629353 (abstract only). Yoshino, thesis on the Kohistan lower crust, University of Tokyo (parts read).
-- **Fiordland, New Zealand, about 1.2 GPa and 650-700 °C:** two-pyroxene granulites are "criss-crossed by garnet-bearing feldspathic veins (and dikes) having associated marginal reaction zones of garnet granulite". Bradshaw credits higher load and carbon-dioxide-rich fluid that came in along fractures, with hornblende breaking down.
-- **Kohistan:** garnet is widespread in the deeper Jijal rock (up to about 800 °C), but lies along veins in the shallower rock above. Yoshino reads Fiordland as showing that the reaction could not run region-wide at about 700 °C.
-- **In the model's favour:** Yoshino argues that water can leave through a crack without any fluid coming in, and that the rock's shrinkage opens space that helps the reaction on. That is the feedback the cascade assumes.
+### 53.3 Cracks in cooler rock (O20) (rewritten the same day, with measured widths)
+**Sources.** Daczko, Clarke & Klepeis (2001), *J. Metamorphic Geology* 19:549-562, Clarke, Klepeis & Daczko (2000), 18:359-374, and Clarke et al. (2005), same journal (relevant parts read). Bradshaw (1989), *J. Geology*, doi 10.1086/629353 (abstract only; the rest is behind a paywall). Yoshino, thesis on the Kohistan lower crust, University of Tokyo (parts read).
 
-**Reading.** These are the model's own pressure and its cooler temperatures, in real rock with little water. The rock between the cracks did not change. So the 575 °C limit of Section 52.1, from wet powder, does not carry over to solid rock. The cooler route now needs cracks close enough for the changed zones to meet. If it fails, the model needs 750-800 °C, found under 12-22% of the western and central United States, against 68-87% needed.
+**Fiordland, New Zealand.** Two-pyroxene hornblende granulite is cut by a grid of cracks filled with thin feldspar-rich veins. Garnet granulite replaced it only beside them.
+| Measured | Value |
+|---|---|
+| Veins measured | more than 200, over about 0.75 km² |
+| Average vein | 4 mm |
+| Average vein plus both changed zones | 40 mm, so about **18 mm on each side** |
+| Most zones / widest | 10-50 mm / 100 mm |
+| Gap between zones | often under 100 mm; some overlap |
+| Garnet in the rock between | none |
+| Share of the outcrop changed (Clarke et al. 2000) | **under 20%** |
+| Conditions | about 750 °C and up to 1.4 GPa (Daczko et al.); 650-700 °C and about 1.2 GPa (Bradshaw) |
 
-**Limits.** An abstract and a thesis. The widths of the zones were not found. How long the rock stayed hot is not used (P1); if the time was short, as this model's own timeline would require, the rock between the cracks had less chance to change.
+In another Fiordland body, the Malaspina Pluton, zones run from centimetres to metres wide (Stowell et al. 2022).
+
+**What crack spacing does the model need?** (`scripts/crack_spacing.py`)
+- **To match nature:** about 36 mm, so that the zones meet.
+- **To finish in 150 days:** about 7 mm, at the speed Section 44 assumed (10⁻¹² m²/s, a reach of 3.6 mm). At that speed 18 mm takes about 10 years. Reaching it in 150 days needs a speed about 25 times higher.
+- **Energy:** not the obstacle. Cracks 7-36 mm apart take 0.001-0.3% of what the collapse releases, for 10-1,000 J per m² of crack (assumed).
+
+**Why the rest did not change.** Clarke et al. (2000) take the rock between the cracks to have been at the same, or nearly the same, pressure and temperature. They say it stayed out of balance most probably because it was hardly strained.
+
+**A second way in: shear (CANDIDATE).** In the same place, narrow sheared bands changed right through. The first set (their D3) formed garnet-bearing rock at conditions like those of the crack zones. The surrounding Milford Gneiss was sheared so thoroughly that its older make-up is mostly gone. So strain can do what heat alone did not. Three cautions:
+- The later sheared rock (D4) took up water and kept more hornblende and less garnet, so it would gain less density.
+- The collapse itself strains the layer by only about 6%. Something else would have to shear it.
+- DTAT slides the crust on this same layer, but after Day 150, and shear would have to run through 9-12 km of rock, not along one slip surface.
+
+**In the model's favour.** Fiordland shows that deep crust can crack at close to this spacing over an area of outcrop. Daczko et al. infer that melt opened those cracks. Yoshino argues that water can leave through a crack without any fluid coming in, and that shrinkage opens space that helps the reaction on.
+
+**Against it.** This is the model's own kind of rock, at its pressure or deeper and at 650-750 °C, and between the cracks it did not change. So the 575 °C limit of Section 52.1, from wet powder, does not carry over to solid rock. The Daczko temperature also weakens the fallback: 750 °C was not enough either. Only Jijal, at about 800 °C, changed right through, and 800 °C is found under 12% of the western and central United States, against 68-87% needed. Even in Fiordland the cracks were not close enough to change all the rock.
+
+**Density, a second place (O15).** Mineral counts for the rock beside and inside the zones give gains of 8.1% and 9.2% (point counts, 200 points each) and 6.7% (image analysis, zone only partly changed). The same method gave 9.0% at Jijal where the measured figure was 6.0%. Scaled the same way, Fiordland gives about 5-6%. So 6% looks typical, not unlucky.
+
+**Limits.** The crack spacing assumes parallel cracks. How long the rock stayed hot is not used (P1); if it was short, as this model's own timeline would require, the rock between the cracks had less chance to change. The Fiordland zones lost water to melt in the veins, and the model has no such melt on the cooler route. No measured densities were found for Fiordland.
 
 ### 53.4 Verdict
-**O15: Unresolved,** measured for the first time, and just short of the need. **O4: Unresolved,** eased by two to four times. **O20: Unresolved,** and harder: the cooler route is **Unsupported** for uncracked rock. Overall the model is weaker than before this section.
+**O15: Unresolved,** measured for the first time, and just short of the need. **O4: Unresolved,** eased by two to four times. **O20: Unresolved,** and harder: the cooler route is **Unsupported** unless rock kilometres thick is cracked every 7-36 mm, or sheared throughout. Overall the model is weaker than before this section.
 
 ---
 

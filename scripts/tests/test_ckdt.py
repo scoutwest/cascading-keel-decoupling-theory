@@ -4,6 +4,7 @@ import unittest
 import numpy as np
 
 import cool_route
+import crack_spacing
 import ledger
 import same_rock_density
 from ckdt import constants as c
@@ -77,6 +78,17 @@ class TimedCascadeTests(unittest.TestCase):
     def test_given_time_it_ends_where_the_untimed_toy_does(self):
         timed = cascade.run_timed(0.95, 0.8, 5, react_days=2, limit=600, size=50)[0]
         self.assertAlmostEqual(timed, cascade.run(0.95, 0.8, starters=5, size=50)[0])
+
+
+class CrackSpacingTests(unittest.TestCase):
+    def test_zone_reach_and_time(self):
+        self.assertAlmostEqual(crack_spacing.reach(), 0.018)
+        self.assertLess(selfwater.grain_reach(), crack_spacing.reach())
+
+    def test_closer_cracks_cost_more_but_far_less_than_the_collapse_gives(self):
+        self.assertGreater(crack_spacing.crack_cost(.007, 100), crack_spacing.crack_cost(.036, 100))
+        layer = heat.converting_thickness(500, 0.06)
+        self.assertLess(crack_spacing.crack_cost(.007, 1000), 0.01 * heat.energy_per_area(500, layer) / layer)
 
 
 class SameRockTests(unittest.TestCase):

@@ -9,7 +9,7 @@ NATURE, LAB, ZONE, BAND = "#2a78d6", "#c0392b", "#f6dfb0", "#dcdcdc"
 INK, MUTED = "#1f1f1f", "#555555"
 
 fig, (a, b) = plt.subplots(2, 1, figsize=(18, 11), dpi=150, sharex=True, gridspec_kw=dict(height_ratios=[1.25, 1], hspace=0.2))
-fig.suptitle("The pressure fits, but at 650-700 °C solid rock changed only beside cracks", fontsize=19, fontweight="bold", y=0.975)
+fig.suptitle("The pressure fits, but at 650-750 °C solid rock changed only within 2 cm of cracks", fontsize=19, fontweight="bold", y=0.975)
 for ax in (a, b):
     ax.axvspan(750, 850, color=ZONE, lw=0, zorder=0)
     ax.axvspan(575, 750, color=ZONE, alpha=0.4, lw=0, zorder=0)
@@ -40,8 +40,9 @@ a.text(712, 1.2, "11-21 days", fontsize=13, color=WET, ha="left", va="center")
 a.text(712, 0.8, "no garnet", fontsize=13, color=WET, va="center")
 a.text(862, 1.33, "Green: laboratory runs\non wet basalt powder", fontsize=13, color=WET, va="center")
 a.errorbar(675, 1.2, xerr=25, fmt="o", ms=12, mfc="white", color=NATURE, lw=2.5, capsize=5, zorder=4)
-a.text(640, 1.2, "Nature: Fiordland, New Zealand\nabout 1.2 GPa, 650-700 °C: only beside cracks", fontsize=13, color=INK, ha="right", va="center")
-a.set_ylim(1.4, 0.75)
+a.plot([750], [1.4], "o", ms=12, mfc="white", mec=NATURE, mew=2.5, zorder=4)
+a.text(590, 1.37, "Nature: Fiordland, New Zealand (open circles, two estimates)\nonly within about 2 cm of cracks, or where sheared", fontsize=13, color=INK, ha="right", va="center")
+a.set_ylim(1.45, 0.75)
 a.set_ylabel("Pressure (GPa), deeper is down", fontsize=13)
 
 b.set_title("Measured temperature at the base of the crust (from rocks carried up by eruptions)", fontsize=14, fontweight="bold", loc="left", pad=8)
@@ -65,12 +66,12 @@ for i, (name, lo, hi, note) in enumerate(rows):
 b.set_yticks(range(len(rows)), [r[0] for r in rows][::-1], fontsize=13, color=INK)
 b.set_ylim(-0.6, len(rows) - 0.15)
 b.text(800, len(rows) - 0.2, "low-water rock seen", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
-b.text(662, len(rows) - 0.2, "only if finely cracked", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
+b.text(662, len(rows) - 0.2, "only if cracked every 7-36 mm", ha="center", va="top", fontsize=13, fontweight="bold", color=INK)
 b.set_xlabel("Temperature (°C)", fontsize=13)
 
 fig.text(0.5, 0.04,
          "Heat has moved only about 370 m through rock since the Flood, so a thick layer is still close to its temperature then (Section 49.4). Wet rock gains only 1-6% in density (52.2).\n"
-         "Arrows are limits: the true value lies somewhere along them or beyond. Sources: CRUST1.0; Ernst & Liu 1998; and abstracts of Bradshaw 1989, Garrido et al. 2016, Wolf & Wyllie 1993, Rudnick et al. 2024.",
+         "Arrows are limits: the true value lies somewhere along them or beyond.\nSources: CRUST1.0; Ernst & Liu 1998; Daczko et al. 2001; and abstracts of Bradshaw 1989, Garrido et al. 2016, Wolf & Wyllie 1993, Rudnick et al. 2024.",
          ha="center", va="center", fontsize=12, color=MUTED)
 fig.subplots_adjust(left=0.115, right=0.98, top=0.89, bottom=0.14)
 for ext in ("png", "svg"):

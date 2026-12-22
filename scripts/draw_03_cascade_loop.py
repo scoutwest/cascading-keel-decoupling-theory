@@ -53,7 +53,7 @@ ax.text(9.0, 5.5, "keel untouched (P9)", ha="center", va="center", fontsize=9.3,
 
 # needs box
 ax.add_patch(FancyBboxPatch((0.4, 0.35), 8.2, 1.15, boxstyle="round,pad=0.05,rounding_size=0.15", fc="#f1f1f1", ec="#999", lw=1.5, zorder=3))
-ax.text(4.5, 0.92, "Needs: rock cracked finely enough to react in time at 575-700 C (O20);" + NL +
+ax.text(4.5, 0.92, "Needs: cracks every 7-36 mm for rock at 575-750 C to react in time (O20);" + NL +
         "enough mafic rock that gains at least 6.4% in density (O15);" + NL + "many starts at once, about 120-160 km apart (O4)", ha="center", va="center", fontsize=9.6, fontweight="bold", zorder=5)
 
 # legend

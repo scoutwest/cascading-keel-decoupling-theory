@@ -15,6 +15,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `cool_route.py` | The Section 52.1 run-length scaling and the Section 52.2 wet-rock densities; needs `scipy` | none (values from Ernst & Liu 1998 are in the script) |
 | `edge_push.py` | The Section 52.3 push with the land surface included, and the cascade with many starts | none |
 | `same_rock_density.py` | The Section 53.1 density of one rock before and after, and the layer it implies | none (values from Kono et al. 2009 are in the script) |
+| `crack_spacing.py` | The Section 53.3 crack spacing, time and energy, and the Fiordland densities | none (values from Daczko et al. 2001 are in the script) |
 | `partial_drop.py` | The Section 53.2 share of the drop that cracks the next block, and how far apart the starts may be (about 30 s) | none |
 | `draw_01_collapse_overview.py` | `images/01_collapse_overview` (.png, .svg) | none |
 | `draw_02_high_ground_sinks_most.py` | `images/02_high_ground_sinks_most` (Section 49.6) | none |
