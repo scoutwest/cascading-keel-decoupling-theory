@@ -13,12 +13,14 @@ import cooling_time
 import crack_spacing
 import crust_conductivity
 import draining
+import erosion_route
 import hot_layer
 import hot_only
 import jijal_heat
 import ledger
 import ocean_side
 import same_rock_density
+import self_breaking
 import shear_route
 import spread_route
 from ckdt import constants as c
@@ -188,6 +190,18 @@ class DrainingTests(unittest.TestCase):
         self.assertLessEqual(z.max() + flood.CUBITS, sea + 1e-6)
         self.assertAlmostEqual(flood.sea_level(z, draining.WATER + melt), sea, places=2)
         self.assertLess(melt, draining.uniform(shape)[1] / 4)
+
+
+class DominoAndErosionTests(unittest.TestCase):
+    def test_no_laboratory_run_pays_for_itself(self):
+        for strain, stress, changed in self_breaking.RUNS.values():
+            if stress:
+                self.assertGreater(self_breaking.cost(strain, stress), 100 * self_breaking.paid_back(changed))
+
+    def test_rock_kept_on_sunken_land_means_less_must_reach_the_ocean(self):
+        shape = draining.SHAPES[0]
+        self.assertLess(erosion_route.to_ocean(shape), draining.tailored(shape)[1])
+        self.assertGreater(erosion_route.to_ocean(shape), 0)
 
 
 class HotOnlyTests(unittest.TestCase):

@@ -1409,6 +1409,85 @@ If the melt comes out on the sea floor, the land sinks and the sea rises. No roc
 
 ---
 
+## 65. Can the hot land topple the rest? Shock, push and self-breaking rock (O20, O22) (2026-12-23)
+
+**The owner's idea.** The cooler rock is already out of balance, so perhaps the collapse of the hot 12% could set it off, as a few rebels brought down the Soviet Union. Script: `scripts/self_breaking.py`.
+
+### 65.1 Shock and push alone
+| From the hot land | Reach |
+|---|---|
+| Energy to crack all the cooler rock | **Enough:** 1-5% of what the collapse releases |
+| Heat | About 3 °C, against roughly 150 °C needed |
+| Shock | Even a free fall of 540 m gives about 1 GPa. The changes found reported for shocked plagioclase start at about 15 GPa |
+| Push | 100-300 MPa, within about 72 km: 1-4% of the cooler land, for 1 to 30 hot patches |
+
+The energy is there. But cracked cool rock changes only beside the crack and does not sink, so it cannot push its neighbour. The chain stops at the edge of the hot land.
+
+### 65.2 Rock that breaks itself
+Granulite can turn brittle **because** it starts to change: the new grains are tiny and weak, so the rock slips there. Could that feed itself? Two laboratory studies were read directly (Incel et al. 2019, results and discussion; Shi et al. 2018, relevant parts).
+
+| Run (Incel et al.; 2.5-3 GPa, about 2 hours) | Changed | Behaviour |
+|---|---|---|
+| **750 °C** | **under 1%** | "strong and ductile"; almost no quakes |
+| 900 °C | about 2.5% | brittle, 794 small quakes |
+| 722 rising to 952 °C | about 5% | brittle |
+| the same, at 3 GPa | about 10% | weak and flowing |
+
+**It fails four ways.**
+1. **It needs heat too.** The effect was missing at 750 °C and began near 800 °C (Shi et al., at laboratory speed). That is the limit the model already has.
+2. **It did not run away.** Samples squashed by 34-40% changed by 10% at most. The collapse squashes rock by about 6%.
+3. **It costs far more than it returns.** Squashing the samples took 140-440 times the energy that their changed share would give back by sinking. The load was 6-8 times the best push a collapsing block gives (0.3 GPa).
+4. **The bands join up.** Shi et al. report that the bands thicken and merge into large faults. So slip gathers on a few surfaces instead of filling the rock.
+
+**In its favour:** the tests lasted hours, not 150 days, and longer runs would change more. But Fiordland had far longer than hours, at 650-750 °C, and still changed only within about 18 mm of its cracks.
+
+**Verdict: Unsupported.** DE-22. **It comes back if** a test at 600-700 °C and about 1.1 GPa shows the change spreading through the rock with little squashing.
+
+**Limits.** The rock was powder, mostly plagioclase, at 2-3 times the model's pressure. The energy cost uses the peak load throughout, so it is an upper figure; even a tenth of it is still 14-44 times too much.
+
+**Sources.** Incel et al. 2019, *Geology* 47, doi 10.1130/G45527.1. Shi et al. 2018, *Nature Communications* 9:3483. Shock figures: search summaries.
+
+---
+
+## 66. Hot land sinks, and the Flood cuts the hills down (O22) (2026-12-23)
+
+**The idea.** The hot 12% sinks about 540 m. The Flood strips the hills of the cooler land and drops the rock into the new low ground and the sea. It works at any temperature. Script: `scripts/erosion_route.py`.
+
+### 66.1 What works
+| Check | Result |
+|---|---|
+| Rock to cut | 1.8-2.0×10⁷ km³ |
+| **Where it goes** | Over half (1.1×10⁷ km³) fits in the hot land that has just sunk. **Only about 5×10⁶ km³ has to reach the ocean,** because rock lifts the water wherever it is put under it |
+| Heat | No hot rock is involved |
+| **Is it a lot, for a Flood?** | No. The layered rock above the Great Unconformity is about 6.7×10⁸ km³ worldwide, scaled up from North America. In this model the Flood laid most of it, so it already moved **about 36 times** as much |
+| Average speed | 0.9-1.1 m a day. Canyon Lake, Texas, cut 7 m in 3 days, in one channel |
+| Flat old surface | Parts of the Baltic Shield have under 20 m of relief (Section 61.3) |
+
+### 66.2 What does not
+1. **Tall hills survived, over cool crust.** This is the main evidence against it.
+| Buried hills | Height | Its foot must lie this far below the old sea | Crust base there today (Section 51.1 map, about ±70-90 °C) |
+|---|---|---|---|
+| Ozarks, Missouri | 450 m | 334 m | about 635 °C |
+| Illinois Basin (Decatur) | 305-549 m | 189-433 m | about 530 °C |
+| Pike County, Illinois | 240 m | 124 m | about 565 °C |
+
+   The hills were not cut away, yet Flood layers buried most of them. For the sea to cover them, their feet had to be well below the old sea level. The crust there is too cool to have sunk by this model's mechanism. Either that ground was already low, which cannot be checked, or **something lowered cool land by 120-430 m.**
+2. **Hilltops need 3.1-3.3 m a day, and they gather no water.** Fast cutting is seen in channels, not on summits.
+3. **Not enough running water.** The sky can shed only enough heat for about 35 mm of steady rain a day, or 5 m in 150 days. Groundwater released once would have to carry a flow that is 47% rock. Sea water would have to do most of the work, and it starts at the bottom of the hills.
+4. **Sound rock is too tough.** That groundwater falling 200 m has about 460 times too little energy to wear hard rock away grain by grain. It could work only where the rock was already cracked into blocks that could be lifted out, or was soft.
+
+### 66.3 Verdict
+**As the whole answer: Contradicted** where the tall hills survived, unless that ground was already low. **As a helper: the best found so far.** Its volume, heat and dumping ground all work, and flat old surfaces are real. O22 stays open.
+
+### 66.4 What this gives the search
+**A target.** Missouri and Illinois are places where the separate cause can be checked: tall hills, cool crust, and Flood layers on top. **Whatever covered the cooler land must explain 120-430 m of lowering there,** or show that the ground was low.
+
+**Limits.** Heights are invented, and hill heights are above nearby ground. Crust temperatures are today's, from below the crust (Section 62). The energy to wear rock and the rain limit are round figures from memory. The worldwide rock volume scales one continent by land area, and some of it would be later than the Flood.
+
+**Sources.** Peters & Husson 2017, *Geology*; Keller et al. 2019, *PNAS* (scaling factor 6.1). Lamb & Fonstad 2010. Illinois State Geological Survey, "Precambrian Hills"; Iowa Geological Survey MP-40. All as abstracts or search summaries. Schutt et al. 2018 map (data).
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.
