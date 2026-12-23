@@ -1316,6 +1316,63 @@ In the Mojave set only **about 25%** of the pieces are mafic. The model needs ne
 
 ---
 
+## 63. Is the lower crust under ordinary land hot or slightly melted? (O22, O15) (2026-12-23, FIRST PASS)
+
+**Question.** Section 62 found almost no rock samples from ordinary land. Electricity can look there instead. Hot rock conducts better than cool rock, and melt conducts much better.
+
+**Method: a one-sided test.** Script: `scripts/crust_conductivity.py`.
+- A laboratory formula gives the conductivity of dry, iron-rich granulite from its heat and iron content (Jennings et al. 2023).
+- Two published models give the conductivity under the lower 48 states (Kelbert et al. 2026; Murphy et al. 2023). They read **the lower crust itself**, not the mantle below it.
+- Melt, salty water and graphite can only **raise** conductivity. So a place that conducts too poorly cannot be **both** 800 °C **and** the rock the model needs. A place that conducts well proves nothing by itself.
+
+### 63.1 Result
+| Area | Conducts well enough for 800 °C (average iron, 8.6%) | With the iron of the Jijal rock (10.7%) | As conductive as 2% melt |
+|---|---|---|---|
+| **Lower 48 states** | **56-64%** | 28-30% | 40-46% |
+| West of 105° W | 74-81% | 46-47% | 61-65% |
+| East of it, outside cratons (ordinary land) | 48-55% | 18-22% | 30-36% |
+| Cratons | 55-62% | 32-33% | 44-46% |
+| Rio Grande Rift (known to be hot) | 91-100% | 66-87% | 79-97% |
+
+(The two figures are the two models.) With less iron (8.0%) the first line is 66-75%.
+
+### 63.2 How much is a "pass" worth?
+Compared with the heat map of Section 51.1, in the region both cover:
+| The heat map says | Passes the 800 °C test |
+|---|---|
+| below 600 °C | **49%** |
+| 600-700 °C | 64% |
+| 700-800 °C | 84% |
+| 800 °C or more | 87% |
+
+**The test does respond to heat** (correlation 0.37). But about half of the places mapped as cool pass too, and cratons pass as often as ordinary land. In the east the good conductors are mostly narrow stripes along old seams between crust blocks, where graphite or minerals are the usual explanation. **So 56-64% is a ceiling, not an estimate.**
+
+### 63.3 What it means
+1. **No broad sign of melting under ordinary land.** The wide conductive region is the west. Another study finds melt common in the uppermost mantle under the western states and absent under the central and eastern ones.
+2. **The hot share could be more than 12%, but not most of the land.** At least 36-44% of the lower 48 is too resistive to be hot, average-iron mafic rock.
+3. **Even the ceiling does not flood the Earth** (`scripts/hot_layer.py`):
+
+| Hot share | Density gain needed | Land left dry |
+|---|---|---|
+| 12% | 5.1% | 61-78% |
+| 30% | 5.6% | 53-69% |
+| 56% | 6.3% | 44% |
+| 64% | 6.6% | 36% |
+
+   Above roughly 45% the gain needed also passes the 6.0% that has been measured. So **a hotter Pangea cannot close O22 by itself.** A separate cause is still needed.
+
+### 63.4 A result in the model's favour
+Li, Hibbard, Gao & Williams find a widespread fast, dense layer in the lower crust of eastern North America, on the craton and in the Grenville Province. They explain it by **garnet growing in the lower crust**. That is the leftover this model predicts (Section 4.6), under land that is cool today. **It is consistent, not proof:** the authors place the garnet growth during and after mountain building, as the crust cooled, and give no sign that it was fast. If it grew while cooling, it may help with O20, so the paper is worth reading in full.
+
+### 63.5 Verdict
+**Slight melting under most ordinary land: Unsupported.** **A hot share large enough to flood the Earth: Contradicted** for the lower 48 states, if they stand for Pangea. The true hot share stays unknown, between what the west shows and a ceiling near 60%.
+
+**Limits.** One country, today. The formula was fitted at 500-700 °C and is stretched to 800. One percent more iron moves the limit by about 50 °C. Conductivity surveys blur what lies under good conductors and see poor conductors least well. The figure for melt assumes 0.5 S/m, connected (from memory). Average iron content is from memory. The Jennings and Li papers were read as abstracts and search summaries. If most of the lower crust is iron-poor it could be hot and still resistive, but then it is not the rock the model needs.
+
+**Sources.** Jennings, Hasterok, Hand & Bhowany 2023, *Phys. Earth Planet. Inter.* 344:107092. Kelbert et al. 2026, *Reviews of Geophysics*, doi 10.1029/2024RG000850; models CONUS-MT-2026 and CONUS-MT-2023, EarthScope data archive. Li, Hibbard, Gao & Williams, "Seismic Evidence for Metamorphic Densification of the Lower Continental Crust in Eastern North America" (NSF record 10426710). Melt in the upper mantle: NSF record 10368824 (search summary).
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.

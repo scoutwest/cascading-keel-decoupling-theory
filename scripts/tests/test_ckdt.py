@@ -11,6 +11,7 @@ import cool_route
 import cooler_land_routes
 import cooling_time
 import crack_spacing
+import crust_conductivity
 import hot_layer
 import hot_only
 import jijal_heat
@@ -170,6 +171,13 @@ class CoolingTests(unittest.TestCase):
         self.assertAlmostEqual(cooling_time.middle(1e4, 1e9), cooling_time.SIDES, places=3)
         self.assertGreater(cooling_time.middle(1e4, cooling_time.SINCE_FLOOD), 849)
         self.assertAlmostEqual(cooling_time.years_to_cool(1e4) / cooling_time.years_to_cool(5e3), 4, places=3)
+
+
+class ConductivityTests(unittest.TestCase):
+    def test_heat_iron_and_melt_all_raise_conductivity(self):
+        self.assertGreater(crust_conductivity.log_sigma(800, 8.6), crust_conductivity.log_sigma(700, 8.6))
+        self.assertGreater(crust_conductivity.log_sigma(700, 10), crust_conductivity.log_sigma(700, 8))
+        self.assertGreater(crust_conductivity.with_melt(.05), crust_conductivity.with_melt(.01))
 
 
 class HotOnlyTests(unittest.TestCase):

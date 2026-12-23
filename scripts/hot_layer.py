@@ -2,7 +2,7 @@
 import numpy as np
 
 from ckdt import flood
-from hot_only import HOT, WATER, surface
+from hot_only import HOT, WATER, dry, surface
 from same_rock_density import AFTER, BEFORE, MEDIAN_LAYER
 
 SHAPES = ((1.5, 3.0), (1.0, 2.0), (2.0, 4.0))
@@ -33,3 +33,7 @@ if __name__ == "__main__":
                   f"layer at {gain:.1%}: {min(d) * (1 + gain) / gain / 1e3:.1f}-{max(d) * (1 + gain) / gain / 1e3:.1f} km of {MEDIAN_LAYER}")
     for name, share in HOT.items():
         print(f"starts for {name}: " + ", ".join(f"{share * flood.PANGEA / s ** 2:.0f} at {s} km" for s in (120, 160)))
+    for share in (0.12, 0.30, 0.56, 0.64, 0.75):            # Section 63: what a larger hot share would do
+        d = [drop_for_hot(share, s) for s in SHAPES]
+        left = [dry(surface(flood.heights(*s, n=20000), share, best, x))[1] for s, x in zip(SHAPES, d) for best in (False, True)]
+        print(f"hot share {share:.0%}: gain needed {gain_needed(min(d)):.1%}-{gain_needed(max(d)):.1%}, land left dry {min(left):.0%}-{max(left):.0%}")

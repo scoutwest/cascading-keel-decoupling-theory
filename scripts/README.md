@@ -18,6 +18,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `crack_spacing.py` | The Section 53.3 crack spacing, time and energy, and the Fiordland densities | none (values from Daczko et al. 2001 are in the script) |
 | `hot_layer.py` | Section 60.1, 60.3: drop, density gain and number of starts if only hot land sinks | none |
 | `hot_crust_thickness.py` | Section 60.2: thickness of the lower crust under hot land | CRUST1.0 and `data/moho_temperature/`; needs `h5py` |
+| `crust_conductivity.py` | Section 63: is the lower crust conductive enough to be hot mafic rock? | CRUST1.0, craton polygons, `data/conductivity/`, `data/moho_temperature/`; needs `h5py`, `pyshp`, `shapely` |
 | `cooling_time.py` | Section 62: how long a hot lower crust takes to cool | none |
 | `cooler_land_routes.py` | Section 61: other routes for the cooler land, and water in crystalline rock | CRUST1.0 for the last line only |
 | `hot_only.py` | Section 56: land left dry if only the hot land sinks, and the water or sea-floor rise needed to cover it | none (heights are invented, Section 35) |
@@ -95,3 +96,5 @@ The data are not in this repository. The scripts look for them in the folder tha
 `data/moho_temperature/Moho_Temperature.r0.0-n4c.nc` (git-ignored): Schutt, Lowry & Buehler 2018, doi:10.1130/G39507.1, from https://data.earthscope.org/archive/seismology/products/emc/netcdf/.
 
 `data/` (git-ignored, not in the repository) also holds the Lucazeau (2019) supplement files for `craton_heatflow.py`: `2019gc008389-sup-0003-data_set_si-s01.zip` (grid `HFgrid14.csv`), `-sup-0004-...-s02.zip` (point data `NGHF.csv`) and the figure PDF. Source: doi:10.1029/2019GC008389, Supporting Information.
+
+`data/conductivity/CONUS-MT-2026.r0.2-n4c.nc` and `CONUS-MT-2023.r0.0-n4c.nc` (git-ignored): from https://data.earthscope.org/archive/seismology/products/emc/netcdf/.

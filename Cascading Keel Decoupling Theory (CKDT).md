@@ -8,7 +8,7 @@
 | File | Holds |
 |---|---|
 | This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)**, **49 (the mechanism in detail)** and **50 (what DTAT is)** |
-| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-56, 59-62, and the older front matter |
+| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-56, 59-63, and the older front matter |
 | `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47, 57, 58. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
@@ -183,10 +183,12 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 - **One rock has been measured before and after.** At Jijal, two samples from either side of the reaction boundary, with nearly the same chemistry, are 3.01 and 3.19 g/cm³. The starting rock held only about 0.06% water by weight (Kono et al. 2009; Section 53.1). So nature does turn water-poor rock to garnet granulite.
 - **Depth controls the change.** In those runs garnet starts at about 0.8 GPa (29 km) at 600 °C and plagioclase is gone by about 1.1 GPa (40 km), the depth range this model uses (49.6).
 - **Hot lower crust was once widespread.** Rock from under the Siberian, Kaapvaal and Karelian cratons records 800 °C or more at some time in its past (Section 62).
+- **Garnet-bearing lower crust is widespread in eastern North America,** as this model predicts. The authors explain it by slower growth during and after mountain building, so it is consistent, not proof (Section 63.4).
 - Keels are intact today; the collapse does not touch them.
 
 ### 7.2 Cuts against
 - **Cold cratons.** Measured Moho temperatures are below 400 °C (Siberia) and 500-600 °C (Tanzania), far under 800 °C. Siberia fails; Tanzania is borderline (49.4).
+- **A hotter Pangea would not be enough.** At least 36-44% of the lower crust under the lower 48 states conducts too poorly to be both hot and the right rock (Section 63).
 - **At least one old core was already cool.** Lower-crust rock from the Slave craton was at 500 °C or less when brought up. A thick layer cannot have cooled that far since the Flood (Section 62).
 - **Most measured crust is below 750 °C** (78% of the western and central United States), so the model needs the cooler route (49.4).
 - **The margin on density is thin.** The measured gain is 6.0%. Hot land needs about 5.1-5.7% (Section 60); if all land had to sink it would need 6.4%.
@@ -228,7 +230,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Extra sinking of high ground | 0.4-1.0 m per metre of height (49.6) |
 | Net shallow water | about 3×10⁷ km³ |
 | Push of land on ocean / cost of moving the ocean floor aside | 0.7-1.6×10¹² / 7-37×10¹² N/m (59) |
-| Hot share of Pangea | not known; 12% is a stand-in from one region today (62) |
+| Hot share of Pangea | not known; 12% is a stand-in from one region today (62); ceiling about 56-64% from conductivity, lower 48 states (63) |
 | Land left dry if only hot land sinks | 60-77% at 800 °C; 54-73% at 750 °C; 46-63% at 700 °C (56) |
 | Craton Moho: depth, pressure | 39.0 km, 1.07 GPa (medians, CRUST1.0) |
 | Lower crust thickness | 11.2 km continental, 12.5 km craton (medians) |
@@ -259,7 +261,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ## 37. Next steps and pending decisions (present this section when asked "what's next?")
 
-**Pick up here (left 2026-12-23).** The ocean-side test is done, and spreading land **failed** (Section 59, DE-20). The main gap, O22, now has no candidate. The next job is step 1, already begun (Section 62).
+**Pick up here (left 2026-12-23).** The ocean-side test is done, and spreading land **failed** (Section 59, DE-20). The main gap, O22, now has no candidate. A hotter Pangea was tested next and cannot close it alone (Sections 62, 63). The next job is step 1.
 
 **Where the model stands.** One working mechanism, claimed for hot land only: hornblende-bearing lower crust turns to garnet granulite, using its own water. For that land its density gain is now enough, narrowly (Section 60), its trigger problem is about eight times smaller, and its water supply no longer depends on Flood sediments (Section 61.2). **It does not flood the Earth: 60-77% of the land stays dry, and nothing found so far covers it.** Seven ideas have been tested against that gap in Sections 59 and 61, on top of those in Section 56.
 
@@ -271,14 +273,15 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 5. **Goal and claim (2026-12-23):** the whole-Earth goal stays, with the gap stated openly. CKDT is presented as how the hot land sank. A **separate cause** is sought for the cooler land; it need not involve the Moho layer, but it must obey the same rules (Section 2) and heat limits (Section 3).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
-1. **How hot was the lower crust itself? (O22, O20; begun, Section 62.)** The 12% comes from a map of the mantle just below the crust, today, in one region. If slabs slid, that is the wrong place to look. Heat travels with the slab, so the lower crust can still be tested. **Found so far:** several cratons were once at 800 °C or more, but the Slave craton was at 500 °C or less when its rock was brought up, and it cannot have cooled that far since the Flood. **Look next at** electrical and seismic surveys for slight melting under ordinary land, between the cratons and the volcanic regions. **If it is widespread,** the hot share grows and O22 shrinks. **Fails if** most ordinary lower crust is well below 800 °C.
-2. **Map the old land surface (O22, P5).** Replace the invented heights with measured ones: the buried surface under the lowest Flood layers. **Look at** published basement maps for North America, the Baltic and Africa. It would show how much land was nearly flat and how much was hilly, and so how much really needs covering. **Fails if** tall hills are common everywhere, or if height above the old sea cannot be told from height above nearby ground. It cannot close O22 alone: hills of 240-549 m are already known.
-3. **Find a separate cause for the cooler land (O22).** It must do the work of 1.5-2.8×10⁸ km³ of net water, or raise the sea floor 380-840 m, within 150 days and the heat budget. **Check first** the routes that already failed (Sections 56, 59, 61; Dead Ends). Steps 1 and 2 may shrink the need. **Fails if** it needs a starting condition that cannot be checked.
-4. **How much of the lower crust under hot land is the right rock? (O15)** Nearly all of about 10 km is needed. **Look at** rock samples brought up by volcanoes in the western United States. **Fails if** much of it is light, silica-rich rock. **First sign, against:** only about 25% of the pieces from the Mojave are mafic (62.3).
-5. **One experiment for O20.** Hold solid, coarse, hornblende-poor gabbronorite at about **800 °C** and 1.1 GPa for 30-150 days, no water added. Jijal changed right through at that heat, but how long it took is not known. **Fails if** the change reaches only the grain edges. A second run at 700 °C, crushed and uncrushed, would show whether cooler land can be won back.
-6. **What makes about 1,000-1,750 starts within days? (O4)**
-7. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
-8. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
+1. **Map the old land surface (O22, P5).** Replace the invented heights with measured ones: the buried surface under the lowest Flood layers. **Look at** published basement maps for North America, the Baltic and Africa. It would show how much land was nearly flat and how much was hilly, and so how much really needs covering. **Fails if** tall hills are common everywhere, or if height above the old sea cannot be told from height above nearby ground. It cannot close O22 alone: hills of 240-549 m are already known.
+2. **Find a separate cause for the cooler land (O22).** It must do the work of 1.5-2.8×10⁸ km³ of net water, or raise the sea floor 380-840 m, within 150 days and the heat budget. **Check first** the routes that already failed (Sections 56, 59, 61; Dead Ends). Step 1 may shrink the need. **Fails if** it needs a starting condition that cannot be checked.
+3. **How much of the lower crust under hot land is the right rock? (O15)** Nearly all of about 10 km is needed. **Look at** rock samples brought up by volcanoes in the western United States. **Fails if** much of it is light, silica-rich rock. **First sign, against:** only about 25% of the pieces from the Mojave are mafic (62.3).
+4. **One experiment for O20.** Hold solid, coarse, hornblende-poor gabbronorite at about **800 °C** and 1.1 GPa for 30-150 days, no water added. Jijal changed right through at that heat, but how long it took is not known. **Fails if** the change reaches only the grain edges. A second run at 700 °C, crushed and uncrushed, would show whether cooler land can be won back.
+5. **What makes about 1,000-1,750 starts within days? (O4)**
+6. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
+7. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
+
+**Done 2026-12-23 (Sections 62, 63): how hot was the crust base?** The true hot share of Pangea is unknown. Under the lower 48 states at most about 56-64% of the lower crust can be both hot enough and the right rock, and even that leaves 36-44% of the land dry.
 
 **Done 2026-12-22 (Section 53):** the partial-drop calculation, and a density for the same rock before and after. Almqvist et al. (2013) could not be opened (blocked at the publisher and at ETH Zurich). Its 5% is no longer needed, because Kono et al. (2009) measured a matched pair from the same place.
 

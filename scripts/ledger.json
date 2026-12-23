@@ -43,9 +43,9 @@
    "verdict": "Unresolved",
    "need": "A cause that covers land with a crust base below about 800 C: 1.5-2.8e8 km3 of net water, or a sea floor 380-840 m higher",
    "supply": "About 3e7 km3 of net water; sinking the hot 12% of land",
-   "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere. The 12% is a stand-in: the hot share of Pangea is not known (Section 62)",
+   "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere. The 12% is a stand-in: the hot share of Pangea is not known (Section 62). Ceiling about 56-64% (lower 48 states), which still leaves 36-44% dry (Section 63)",
    "lever": "None known. Spreading land failed (Section 59, DE-20); six other routes failed (Section 61)",
-   "source": "56, 59, 61, 62"
+   "source": "56, 59, 61, 62, 63"
   },
   {
    "mode": "all",
