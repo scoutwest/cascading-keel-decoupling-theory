@@ -19,6 +19,8 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `hot_layer.py` | Section 60.1, 60.3: drop, density gain and number of starts if only hot land sinks | none |
 | `hot_crust_thickness.py` | Section 60.2: thickness of the lower crust under hot land | CRUST1.0 and `data/moho_temperature/`; needs `h5py` |
 | `crust_conductivity.py` | Section 63: is the lower crust conductive enough to be hot mafic rock? | CRUST1.0, craton polygons, `data/conductivity/`, `data/moho_temperature/`; needs `h5py`, `pyshp`, `shapely` |
+| `volcano_chain.py` | Section 67: heat of garnet growth, crack widths and magma in the cracks | none |
+| `missouri_stack.py` | Section 68: layers over the Missouri hills against the sea's rise | none (USGS thicknesses are in the script) |
 | `self_breaking.py` | Section 65: energy and load of rock that weakens as it changes | none (values from Incel et al. 2019 are in the script) |
 | `erosion_route.py` | Section 66: hills cut down into the sunken hot land | none |
 | `draining.py` | Section 64: supervolcano heat, and melt drained from under the cooler land | none |

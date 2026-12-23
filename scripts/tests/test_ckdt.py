@@ -16,6 +16,8 @@ import draining
 import erosion_route
 import hot_layer
 import hot_only
+import missouri_stack
+import volcano_chain
 import jijal_heat
 import ledger
 import ocean_side
@@ -190,6 +192,20 @@ class DrainingTests(unittest.TestCase):
         self.assertLessEqual(z.max() + flood.CUBITS, sea + 1e-6)
         self.assertAlmostEqual(flood.sea_level(z, draining.WATER + melt), sea, places=2)
         self.assertLess(melt, draining.uniform(shape)[1] / 4)
+
+
+class VolcanoAndMissouriTests(unittest.TestCase):
+    def test_garnet_heat_carries_only_rock_that_is_nearly_hot_enough(self):
+        self.assertGreater(volcano_chain.chain_number(775), 1)
+        self.assertLess(volcano_chain.chain_number(700), 1)
+
+    def test_a_sinking_block_opens_metres_not_kilometres(self):
+        self.assertAlmostEqual(volcano_chain.crack_width(), 540 ** 2 / (2 * 72e3), places=2)
+
+    def test_missouri_layers_outgrow_the_sea_unless_the_ground_sinks(self):
+        lo, hi = missouri_stack.stack()
+        self.assertGreater(lo, missouri_stack.room(missouri_stack.SEA, False))
+        self.assertGreater(missouri_stack.extra_sinking(lo, False), missouri_stack.extra_sinking(lo, True))
 
 
 class DominoAndErosionTests(unittest.TestCase):

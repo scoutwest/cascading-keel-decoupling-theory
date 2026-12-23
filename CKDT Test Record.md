@@ -1488,6 +1488,77 @@ Granulite can turn brittle **because** it starts to change: the new grains are t
 
 ---
 
+## 67. A chain of small volcanoes, fed by the heat of garnet growth (O22) (2026-12-23)
+
+**The owner's idea.** Hot rock makes garnet at its cracks. That gives off heat, sets off small volcanoes, and heats the cold rock next door until it cracks and does the same. Script: `scripts/volcano_chain.py`.
+
+**What is right.** Garnet growth does give off heat, and the model had not counted it. Eclogite forming from granulite gives about 15 kJ per 100 cm³ (Jamtveit et al. 1990, abstract). That warms the rock by **about 52 °C**. Part of that heat comes from taking up water, so rock that frees its own water would give less.
+
+**The chain test.** One mass of changed rock can bring this much equal rock up to 800 °C. Below 1, the chain dies out.
+| Neighbour at | Chain number |
+|---|---|
+| 775 °C | 2.1 |
+| 750 °C | 1.03 |
+| 700 °C | 0.5 |
+| 650 °C | 0.3 |
+| 550 °C | 0.2 |
+
+**Why it fails for cold rock**
+1. **Too little heat.** All the hot land's garnet heat, spread through the cooler layer, warms it about 7 °C.
+2. **Heat is slow.** It spreads about 3.6 m through rock in 150 days. Magma-filled cracks would be needed every few metres.
+3. **The cracks are narrow.** A block sinking 540 m opens about 2 m at its edge, or about 7 m if the bend is only 20 km wide. A gap as wide as Maine needs the land to pull apart, which is separation, not sinking.
+4. **Maine-sized gaps would not be enough.** One, 40 km deep and full of magma, holds about 3.7×10⁶ km³. Heating the cooler layer takes about **90 of them**, about ten times the heat budget (DE-21).
+5. **Garnet growth does not make the magma.** Its heat is too small to melt cool rock. Magma would have to come from the mantle, as in DE-21.
+
+**Best case.** If all land at 750-800 °C joined in, the hot share would rise from 12% to 22% and dry land would fall by only 3-4 points, to 65-73%. Even that needs the heat to cross rock faster than it can. **A cost to carry:** the garnet heat of the hot land is about 3.6×10²⁵ J, 26% of the heat budget. It stays deep in the rock, so it is not surface heat.
+
+**Verdict: Contradicted** as a cause for cold land. DE-23.
+
+---
+
+## 68. The buried hills of Missouri: did the ground sink as the layers built up? (O22, P5) (2026-12-23)
+
+Script: `scripts/missouri_stack.py`. Main source, searched directly: USGS Water-Resources Investigations Report 2000-4037 (Mark Twain National Forest, southeast Missouri).
+
+### 68.1 What is there
+- Most buried knobs rise under 200 ft (61 m) above the surface around them. Some rise more than 500 ft (152 m).
+- The knobs were **islands in a shallow sea** while the first layers were laid. Fans of debris and mud flowed off them.
+- **Shallow-water rock recurs up the stack.** The report finds "whiterock", formed above wave base, in much of the Lamotte to Eminence of southern Missouri. Higher up, the Roubidoux and Jefferson City are described as near-tidal (search summary).
+
+### 68.2 What it means
+If the top and bottom of a stack both formed near sea level, the ground dropped by the stack's thickness compared with the sea.
+| Layers | Thickness | Room made by the model's own sea rise (123 m) |
+|---|---|---|
+| Lamotte to Eminence | 297-422 m | 123 m |
+| Lamotte to Jefferson City | **472-666 m** | 123 m |
+
+| If the ground | Another cause must lower it by |
+|---|---|
+| stayed stiff under the new layers | 174-299 m (to Eminence); **349-543 m** (to Jefferson City) |
+| sank fully under their weight | nothing (to Eminence); 2-53 m (to Jefferson City) |
+
+**So this cool land did go down compared with the sea, while the layers were being laid.** The starting height cannot remove this: low ground would have given deep water at the bottom, not islands and shallows.
+
+**The simple candidate is the weight of the layers.** It needs no heat and no garnet. But the mantle must flow out of the way within 150 days. After the Ice Age that has taken thousands of years, and the mantle must have somewhere to go (compare DE-20). Section 61 found that sediment over all the land leaves its surface higher, not lower. Weight can keep a shallow basin filling; it cannot by itself flood high ground.
+
+### 68.3 Against the model
+1. **Stromatolites.** The report describes mounds up to 1 ft (30 cm) high. Living ones at Shark Bay grow 0.5 mm a year or less, so 30 cm takes about 600 years. **They do not fit inside a Flood year** unless they grew hundreds of times faster or are not what they seem. This is a problem for any one-year Flood that laid these layers. Tracked as part of P5's evidence; not solved.
+2. **No sign of a collapsed root under the Ozarks.** One study finds the crust of the Ozark Uplift normal (search summary).
+
+### 68.4 For the model: Illinois
+- The crust under the central and southeastern Illinois Basin is up to **62 km thick** (Yang et al. 2017, abstract). Another study finds unusually fast deep crust under the southern basin and the Reelfoot Rift.
+- Basin studies already blame part of the sinking on **a dense mass in the lower crust** (Treworgy et al. 1989, 1992, abstracts read directly). They place it under the Reelfoot Rift and credit rifting and cooling first.
+- **A lead: pressure instead of heat.** At 50-62 km the pressure is about 1.4-1.75 GPa, not 1.1. At Bergen, Norway, rock at about 700 °C and 1.8-2.1 GPa changed along bands from centimetres **to tens of metres** wide where water got in, against 18 mm at Fiordland. So thick, wet crust might collapse at lower heat. **Not tested.** Illinois is cooler still (about 530 °C), and the crust may have been this thick only in some places.
+
+### 68.5 Verdict
+**Supported:** cool land in Missouri went down compared with the sea by 470-670 m while layers built up. **Not known:** the cause. O22 stays open.
+
+**Limits.** The thicknesses are from one area. Shallow water at the top rests on a search summary. The 123 m sea rise assumes the hills were also lowered; without that it is less, and the gap is bigger. No layer ages are used.
+
+**Sources.** USGS WRI 2000-4037. Jamtveit et al. 1990, *Contributions to Mineralogy and Petrology*. Yang et al. 2017, *JGR Solid Earth* 122:6323. Treworgy et al. 1989, 1992, AAPG abstracts. Chivas et al. 1990; Collins & Jahnert 2014 (Shark Bay growth). Abstracts or search summaries unless stated.
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.
