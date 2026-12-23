@@ -1274,6 +1274,48 @@ The heights used so far (0-610 m) were assumed. But the surface under the lowest
 
 ---
 
+## 62. How hot was Pangea's crust base? Lower-crust rock instead of the heat map (O20, O22) (2026-12-23, FIRST PASS)
+
+**The owner's objection.** Everything was probably different before the Flood. If craton slabs slid onto new keels, today's heat map says little about the crust that collapsed.
+
+**What is right about it.** The map behind the 12% (Schutt et al. 2018) uses waves that run just **below** the Moho. That is the top of the mantle, not the crust. If the crust slid afterwards, the map shows the new keel. It is also one region, today (P10). **So 12% is a stand-in, not a measurement of Pangea.** The true share could be larger or smaller.
+
+**What still holds.** The need for about 800 °C comes from how rock behaves (Sections 53-55), not from the map. And a slab carries its own heat: conduction reaches only about 370 m in 4,370 years. **So look at the lower crust itself.**
+
+### 62.1 What rock from the lower crust records
+These pieces were carried up by volcanoes, so they travelled with the crust.
+| Place | Hottest stage recorded | Temperature when brought up | Reads as |
+|---|---|---|---|
+| Slave craton, Canada (Diavik) | not found | **500 °C at most**, probably less | Cool |
+| Siberian craton | 800-900 °C | below 400 °C at the Moho (rests on uranium-lead dating, which P1 does not accept) | Was hot, then cool |
+| Tanzanian craton | not found | 500-600 °C (dating also used) | Cool |
+| Kaapvaal craton, South Africa | above 1,000 °C | not found | Was hot; later state unknown |
+| Karelian craton, Finland | about 800 °C | not found | Was hot; later state unknown |
+| Rio Grande Rift, New Mexico | 860-1,000 °C | lowest 10 km described as granulite conditions **today**, lowest 2 km above 900 °C (dating also used; others argue it has cooled) | Hot |
+| Middle Atlas, Morocco | about 1,050 °C | about 800 °C | Hot |
+| Central Mexico | 950-1,050 °C | not below 850-900 °C | Hot |
+| Mojave Desert, California | 750-800 °C, 1.0-1.2 GPa, rich in garnet | not clear | Was hot |
+
+### 62.2 What this says
+1. **For the idea: hot lower crust was once widespread, even under cold cratons.** Siberia, Kaapvaal and Finland all record about 800 °C or more.
+2. **Against it: at least some of it was already cool.** Pairs of minerals keep adjusting until the rock drops below a set temperature. In the Slave rocks they had adjusted down to 500 °C.
+3. **It cannot have cooled since the Flood by conduction** (`scripts/cooling_time.py`). The middle of a 10 km layer starting at 850 °C would still be 850 °C today. Reaching 500 °C takes about 560,000 years, even with its top and bottom held at 400 °C from the start. Only a layer under about 0.9 km thick could do it. So whether those rocks came up during the Flood or after it, a thick layer there was not hot when the Flood began. **Sliding onto a new keel does not change this.**
+4. **Most ordinary land is not sampled.** Volcanoes that carry such rock mostly rise through hot crust, or through cratons. The land in between, which matters most, is missing.
+
+### 62.3 A warning for O15
+In the Mojave set only **about 25%** of the pieces are mafic. The model needs nearly all of the lower crust under hot land to be the right rock (Section 60.2). Hacker et al. (2015) also conclude that much of the lower crust could be silica-rich, and that such pieces may not represent it. One place, but it points the wrong way.
+
+### 62.4 Verdict
+**"Pangea's crust base was hot everywhere": Contradicted** for the Slave craton, and by dated evidence for Siberia. **The hot share of Pangea: Unknown.** The 12% is kept only as a placeholder. O22 stays open.
+
+**What would settle more:** signs of slight melting in the lower crust under ordinary land, from electrical and seismic surveys. Crust at 800 °C with a little water should show them. Such signs are reported under Tibet and the central Andes; ordinary land has not been searched yet.
+
+**Limits.** Abstracts and search summaries, except Hacker et al. (relevant parts read). Several papers' pages blocked reading. The cooling sum is conduction only; water moving through rock could cool it faster, but no evidence for that at this depth was looked for.
+
+**Sources.** Slave: University of Alberta thesis and 2019 AGU abstract T13E-0235 (Diavik A-154). Siberia: Apen et al. 2022, *G-cubed*, doi 10.1029/2022GC010497. Siberia and Tanzania at the Moho: 12th International Kimberlite Conference abstract 177 (2024). Kaapvaal: *Contrib. Mineral. Petrol.* 2024, doi 10.1007/s00410-024-02121-4. Finland: University of Helsinki thesis on Lahtojoki. Rio Grande: Cipar et al. 2020, *Nature Geoscience*, doi 10.1038/s41561-020-0640-z. Morocco: *Solid Earth* 16:1 (2025). Mojave: Hanchar et al. 1994, *J. Petrology* 35:1377. Central Mexico: from a search summary; paper not identified.
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.

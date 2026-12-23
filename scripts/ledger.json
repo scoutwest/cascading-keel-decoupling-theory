@@ -8,9 +8,9 @@
    "verdict": "Unresolved",
    "need": "About 9.6 km of hornblende-poor mafic lower crust under the highest hot ground, at least 5.1-5.7% denser after the change",
    "supply": "Measured on one matched pair (Jijal): 3.01 to 3.19 g/cm3, 6.0%, with 2.6% hornblende. Lower crust median 11.2 km (continental), 12.5 km (craton)",
-   "gap": "Density: closed for hot land, narrowly. Extent: nearly all of the lower crust under hot land (median 10.0 km today) must be the right rock; not shown",
+   "gap": "Density: closed for hot land, narrowly. Extent: nearly all of the lower crust under hot land (median 10.0 km today) must be the right rock; not shown. First sign is against: about 25% mafic in Mojave samples",
    "lever": "Rock samples from under hot land",
-   "source": "4.2, 19, 45, 49, 52, 53, 60"
+   "source": "4.2, 19, 45, 49, 52, 53, 60, 62"
   },
   {
    "mode": "G",
@@ -43,9 +43,9 @@
    "verdict": "Unresolved",
    "need": "A cause that covers land with a crust base below about 800 C: 1.5-2.8e8 km3 of net water, or a sea floor 380-840 m higher",
    "supply": "About 3e7 km3 of net water; sinking the hot 12% of land",
-   "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere",
+   "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere. The 12% is a stand-in: the hot share of Pangea is not known (Section 62)",
    "lever": "None known. Spreading land failed (Section 59, DE-20); six other routes failed (Section 61)",
-   "source": "56, 59, 61"
+   "source": "56, 59, 61, 62"
   },
   {
    "mode": "all",

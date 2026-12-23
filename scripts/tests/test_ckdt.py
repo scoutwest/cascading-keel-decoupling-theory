@@ -9,6 +9,7 @@ sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 
 import cool_route
 import cooler_land_routes
+import cooling_time
 import crack_spacing
 import hot_layer
 import hot_only
@@ -162,6 +163,13 @@ class CoolerLandTests(unittest.TestCase):
         d = cooler_land_routes.pore_drop()
         sea = hot_only.WATER / flood.A_EARTH * 1000 + flood.F * cooler_land_routes.MEAN     # water squeezed out replaces the land's lost height
         self.assertAlmostEqual(flood.HMAX - d + flood.CUBITS, sea, places=6)
+
+
+class CoolingTests(unittest.TestCase):
+    def test_slab_cooling_limits(self):
+        self.assertAlmostEqual(cooling_time.middle(1e4, 1e9), cooling_time.SIDES, places=3)
+        self.assertGreater(cooling_time.middle(1e4, cooling_time.SINCE_FLOOD), 849)
+        self.assertAlmostEqual(cooling_time.years_to_cool(1e4) / cooling_time.years_to_cool(5e3), 4, places=3)
 
 
 class HotOnlyTests(unittest.TestCase):

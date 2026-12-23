@@ -18,6 +18,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `crack_spacing.py` | The Section 53.3 crack spacing, time and energy, and the Fiordland densities | none (values from Daczko et al. 2001 are in the script) |
 | `hot_layer.py` | Section 60.1, 60.3: drop, density gain and number of starts if only hot land sinks | none |
 | `hot_crust_thickness.py` | Section 60.2: thickness of the lower crust under hot land | CRUST1.0 and `data/moho_temperature/`; needs `h5py` |
+| `cooling_time.py` | Section 62: how long a hot lower crust takes to cool | none |
 | `cooler_land_routes.py` | Section 61: other routes for the cooler land, and water in crystalline rock | CRUST1.0 for the last line only |
 | `hot_only.py` | Section 56: land left dry if only the hot land sinks, and the water or sea-floor rise needed to cover it | none (heights are invented, Section 35) |
 | `jijal_heat.py` | Section 55: how far short of about 800 °C ordinary crust is, and the magma needed to make it up | none (shares are copied from `moho_temperature_map.py`) |
