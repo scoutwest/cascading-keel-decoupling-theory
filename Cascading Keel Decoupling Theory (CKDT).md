@@ -1,6 +1,6 @@
 # Cascading Keel Decoupling Theory (CKDT): a young-earth Flood model that avoids the CPT "heat problem"
 
-**Status:** working draft. **Goal:** the land floods because the layer at the base of the crust (the Moho layer) collapses until the land above it sinks below sea level, while the deep keels beneath stay in place. **What it can claim now:** only land with a hot crust base (near 800 °C or more) sank this way; most land is not yet covered (O22).
+**Status:** working draft. **Goal:** the land floods because the layer at the base of the crust (the Moho layer) collapses until the land above it sinks below sea level, while the deep keels beneath stay in place. **What it claims now:** how the **hot** land sank (crust base near 800 °C or more). **The stated gap:** 60-77% of the land is not covered by this, and needs a separate cause that has not been found (O22).
 **Name:** the crust decouples from a keel that stays in place. The crust-base collapse studied here is the vertical side of that; the sideways slip is DTAT's (DTAT Section 8). Whether they are one event is open (DTAT D10).
 **Nature:** a speculative young-earth creation-science model. Mainstream geoscience rejects its premises. Where a number fails, the failure is stated.
 
@@ -39,7 +39,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 
 **Purpose.** Show one physically possible way Noah's Flood could have covered all the land without Baumgardner's Catastrophic Plate Tectonics (CPT) and its "heat problem" (10²⁸-10²⁹ J into the ocean in about a year, which boils it).
 
-**Goal.** Demonstrate how the whole Earth could flood by collapsing the Moho layer until all land, cratons included, is under water. Hot-based land sinks; cold cratons may simply be covered because they stood low (owner's decision, 2026-12-21). **The goal is not met:** the collapse is claimed only for hot land (owner's decision, 2026-12-22), and the rest has no cause yet (O22, Section 56). The keels (150-250 km today) are not touched (P9). Where the layer collapses, the land drops by the thickness the layer loses.
+**Goal.** Demonstrate how the whole Earth could flood by collapsing the Moho layer until all land, cratons included, is under water. Hot-based land sinks; cold cratons may simply be covered because they stood low (owner's decision, 2026-12-21). **The goal is not met:** the collapse is claimed only for hot land (owner's decision, 2026-12-22), and the rest has no cause yet (O22, Section 56). **The whole-Earth goal is kept, with that gap stated openly.** CKDT is presented as the account of how the hot land sank, and a separate cause is sought for the rest (owner's decision, 2026-12-23). The keels (150-250 km today) are not touched (P9). Where the layer collapses, the land drops by the thickness the layer loses.
 
 **The model in one chain**
 1. The lower crust is mafic rock with some hornblende, out of balance at about 1.1 GPa (Section 49.1).
@@ -265,10 +265,11 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 2. **Serpentinite (mode S) is retired** (DE-17).
 3. **Scour (mode X) is retired** (DE-18; confirmed 2026-12-22).
 4. **The claim is narrowed (2026-12-22):** Moho collapse sank only the hot parts of the land. What covered the rest is an open problem (O22).
+5. **Goal and claim (2026-12-23):** the whole-Earth goal stays, with the gap stated openly. CKDT is presented as how the hot land sank. A **separate cause** is sought for the cooler land; it need not involve the Moho layer, but it must obey the same rules (Section 2) and heat limits (Section 3).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
 1. **Map the old land surface (O22, P5).** Replace the invented heights with measured ones: the buried surface under the lowest Flood layers. **Look at** published basement maps for North America, the Baltic and Africa. It would show how much land was nearly flat and how much was hilly, and so how much really needs covering. **Fails if** tall hills are common everywhere, or if height above the old sea cannot be told from height above nearby ground. It cannot close O22 alone: hills of 240-549 m are already known.
-2. **Owner decision: what does the model claim if O22 stays open?** Choices: keep the goal and leave the gap stated, or present CKDT as an account of how the hot land sank and look for a separate cause for the rest.
+2. **Find a separate cause for the cooler land (O22).** It must do the work of 1.5-2.8×10⁸ km³ of net water, or raise the sea floor 380-840 m, within 150 days and the heat budget. **Check first** the routes that already failed (Sections 56, 59, 61; Dead Ends). Step 1 may shrink the need. **Fails if** it needs a starting condition that cannot be checked.
 3. **How much of the lower crust under hot land is the right rock? (O15)** Nearly all of about 10 km is needed. **Look at** rock samples brought up by volcanoes in the western United States. **Fails if** much of it is light, silica-rich rock.
 4. **One experiment for O20.** Hold solid, coarse, hornblende-poor gabbronorite at about **800 °C** and 1.1 GPa for 30-150 days, no water added. Jijal changed right through at that heat, but how long it took is not known. **Fails if** the change reaches only the grain edges. A second run at 700 °C, crushed and uncrushed, would show whether cooler land can be won back.
 5. **What makes about 1,000-1,750 starts within days? (O4)**
