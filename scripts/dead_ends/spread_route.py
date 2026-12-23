@@ -1,6 +1,9 @@
 """Section 57: can the land sink by spreading outward a little, while the mantle is too stiff to refill it? (O22; cratons in Section 58)"""
 import math
+import os
+import sys
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from ckdt import constants as c
 from ckdt import flood
 

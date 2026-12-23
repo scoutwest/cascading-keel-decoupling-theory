@@ -6,11 +6,11 @@
    "item": "Layer",
    "problem": "O15",
    "verdict": "Unresolved",
-   "need": "About 4-11 km of mafic lower crust with 5-20% hornblende (its water supply, old O17) that becomes at least 6.4% denser, better 10% (0.5 km drop)",
+   "need": "About 9.6 km of hornblende-poor mafic lower crust under the highest hot ground, at least 5.1-5.7% denser after the change",
    "supply": "Measured on one matched pair (Jijal): 3.01 to 3.19 g/cm3, 6.0%, with 2.6% hornblende. Lower crust median 11.2 km (continental), 12.5 km (craton)",
-   "gap": "At 6.0% the highest ground needs 11.8-12.2 km, just over the median lower crust, if hills reached 610 m. Extent of the right rock not known region by region; wet rock gains only 1-6%",
-   "lever": "Matched pairs in which more plagioclase is used up",
-   "source": "4.2, 19, 45, 49, 52, 53"
+   "gap": "Density: closed for hot land, narrowly. Extent: nearly all of the lower crust under hot land (median 10.0 km today) must be the right rock; not shown",
+   "lever": "Rock samples from under hot land",
+   "source": "4.2, 19, 45, 49, 52, 53, 60"
   },
   {
    "mode": "G",
@@ -28,11 +28,11 @@
    "item": "Trigger and cascade",
    "problem": "O4",
    "verdict": "Unresolved",
-   "need": "68-87% of land ready; blocks within about 300 MPa of each other in closeness to failure; starts about 120-160 km apart (8,000-15,000 places)",
+   "need": "Blocks within about 300 MPa of each other in closeness to failure; starts about 120-160 km apart (1,000-1,750 places for hot land)",
    "supply": "Push about 100 MPa over 72 km, 230-300 MPa over the first 20 km; sea load 0.5-1.4 MPa everywhere; aftershocks seen at 25-38 km in stable India; a third to two-thirds of the drop cracks the next block",
    "gap": "What starts the collapse in many places is unknown; how close lower-crust blocks are to failing is unknown in general; ready share unknown",
    "lever": "A source of many starts within weeks",
-   "source": "40, 41, 49, 51, 52, 53"
+   "source": "40, 41, 49, 51, 52, 53, 60"
   }
  ],
  "shared": [
@@ -44,8 +44,8 @@
    "need": "A cause that covers land with a crust base below about 800 C: 1.5-2.8e8 km3 of net water, or a sea floor 380-840 m higher",
    "supply": "About 3e7 km3 of net water; sinking the hot 12% of land",
    "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere",
-   "lever": "CANDIDATE: land around the cratons spreads about 2-3% while the mantle is too stiff to refill it (Sections 57, 58). Cratons stay whole. Needs crust under about 10-36 MPa on average, faults every 5-15 km outside cratons, and an ocean floor that gives way",
-   "source": "56, 57, 58"
+   "lever": "None known. Spreading land failed (Section 59, DE-20); six other routes failed (Section 61)",
+   "source": "56, 59, 61"
   },
   {
    "mode": "all",
@@ -53,10 +53,10 @@
    "problem": "O9",
    "verdict": "Unsupported",
    "need": "Water not under the ocean floor, to shrink the drop",
-   "supply": "About 3e7 km3 net",
+   "supply": "About 3e7 km3 net, an upper figure; now from crystalline rock to 10 km, not Flood sediments",
    "gap": "Up to 0.5 km of drop still needed at the highest ground",
    "lever": "Pressing again: one way to answer O22",
-   "source": "35"
+   "source": "35, 61"
   },
   {
    "mode": "all",
@@ -66,8 +66,8 @@
    "need": "Cold cratons (up to 19% of Pangea) must have stood below about 80-110 m at best, 35-74 m if high ground sinks by isostasy",
    "supply": "13-32% of land lies that low in the height distributions tried",
    "gap": "All cratons fit only toward the upper end. Margins are answered: thin ones were already under water, thick ones convert",
-   "lever": "If the land around them spread, cratons need only have stood below about 130-155 m (Section 58)",
-   "source": "35, 49.4, 49.6, 52.4, 58"
+   "lever": "None; waits on O22",
+   "source": "35, 49.4, 49.6, 52.4"
   }
  ]
 }

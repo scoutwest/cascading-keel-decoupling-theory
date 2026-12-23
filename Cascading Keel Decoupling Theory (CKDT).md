@@ -8,8 +8,8 @@
 | File | Holds |
 |---|---|
 | This file | The model as it stands: Sections 1-7, 9, 12, 13, **37 (what's next)**, **49 (the mechanism in detail)** and **50 (what DTAT is)** |
-| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-58, and the older front matter |
-| `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47. **Check it before starting new work** |
+| `CKDT Test Record.md` | Every test that still bears on the model, in the order run: Sections 8, 10, 14-19, 23-25, 28-31, 33-36, 39-41, 44-46, 48, 51-56, 59-61, and the older front matter |
+| `CKDT Dead Ends.md` | Everything tried and dropped, with why and what would bring it back: Section 38, and Sections 20-22, 26, 27, 32, 42, 43, 47, 57, 58. **Check it before starting new work** |
 | `scripts/`, `images/` | Calculations and pictures; each has a `dead_ends` folder |
 
 Section numbers never change, so older citations still work.
@@ -25,11 +25,13 @@ Section numbers never change, so older citations still work.
 
 The Bible describes a Flood that covered the entire earth. The best-known scientific model for it moves the continents so fast that the heat would boil the oceans. CKDT tries a gentler route: **lower the land instead of moving it.**
 
-The continents are a crust of rock about 35-40 km thick. The bottom of that crust can hold a dark, heavy rock containing a little water locked inside one of its minerals, hornblende. At the pressure found there, that rock is out of balance: it "wants" to become a denser rock full of garnet. When it changes, it shrinks, and the land above settles by the same amount. High ground sits on thicker crust that reaches deeper, so it sinks the most. A drop of about half a kilometre under most of the land, plus water from underground, covers the low hills of the world before the Flood. The deep roots of the continents (keels) never move.
+The continents are a crust of rock about 35-40 km thick. The bottom of that crust can hold a dark, heavy rock containing a little water locked inside one of its minerals, hornblende. At the pressure found there, that rock is out of balance: it "wants" to become a denser rock full of garnet. When it changes, it shrinks, and the land above settles by the same amount. High ground sits on thicker crust that reaches deeper, so it sinks the most. A drop of about half a kilometre, plus water from underground, covers the low hills of the world before the Flood wherever the crust base was hot enough. For the rest of the land, see "the biggest gap" below. The deep roots of the continents (keels) never move.
 
 **Why this version is simple:** the rock carries its own water, so none has to be brought down from above or up from below. The change has been seen in nature (Pakistan) and made in the laboratory in about a week. The heat stays deep, so the ocean does not boil.
 
-**What could still sink it:** two measurements from nature. In Pakistan, where the same rock can be weighed before and after the change, it became 6% denser; the model needs a little more than that, and would like 10%. In New Zealand, at 650-750 °C, the change reached only about 2 cm from each crack and the rock between stayed as it was. A quake would have to shatter kilometres of rock into pieces a few centimetres across, but real quakes at that depth shatter only about 5 cm beside the fault. **As things stand, the model has no way to change rock cooler than about 800 °C, and most of the crust is cooler than that. So it now claims only that the hot land sank. If that were all that happened, about 60-77% of the land would have stayed dry. What covered the rest is the biggest open question.** The best idea so far: the land **spread outward** by about 2%, like dough settling. Thinner crust sits lower, and the rock pushed out to sea lifts the water. It works on paper; whether the crust was weak enough, and broken finely enough, is not known. The oldest parts of the continents did not break this way; they would have stayed whole and been covered because they were low (Sections 57 and 58). In the laboratory wet basalt powder does change in weeks at 700 °C, but it gains little weight. The coldest parts of the continents would have to be covered because they were low, not because they sank. And no one has shown that the right rock lay under most of the land, or what would start the collapse in thousands of places at once.
+**What could still sink it:** the change needs heat. In Pakistan, at about 800 °C, the rock changed right through. In New Zealand, at 650-750 °C, it changed only within about 2 cm of each crack, and nothing found so far gets round that. So the model claims only that the **hot** land sank. For that land the numbers now fit: the rock becomes 6% denser when weighed before and after, and about 5-6% is needed. No one has shown that the right rock lay under all the hot land, or what would start the collapse in about 1,000-1,750 places at once.
+
+**The biggest gap:** if only the hot land sank, about 60-77% of the land would have stayed dry. What covered the rest is not known. Seven or more ideas have been tried and none works yet. The latest, land spreading outward like dough, failed because the push is at least four times too weak to move the ocean floor aside.
 
 ---
 
@@ -44,7 +46,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 2. A deep earthquake cracks it. The hornblende breaks down and frees its own water.
 3. Garnet grows. The rock becomes denser and the layer thinner. The land drops about 0.5 km.
 4. The drop loads the rock beside it by about 100-300 MPa, which cracks it in turn. Many places must start, not one (Section 49.5).
-5. The sea covers the land that sank, and land that already stood below about 75-90 m. The rest is not explained (O22); spreading is the candidate (Section 57).
+5. The sea covers the land that sank, and land that already stood below about 75-90 m. The rest is not explained, and there is no candidate (O22; Section 61).
 
 **What it is not.** It makes no ocean floor, moves no continents and builds no peaks. Sliding crust and peaks are DTAT's; separating the continents belongs to neither (Section 50.6).
 
@@ -60,7 +62,7 @@ The continents are a crust of rock about 35-40 km thick. The bottom of that crus
 | P2 | Flood at Ussher's AM 1656. Present about AM 6030, so the Flood is about 4,370 years ago. Genesis 7-8 timeline: 371 days in total, 150 days of prevailing waters. |
 | P3 | **No "God just did it" steps.** Every step needs a physical mechanism and a documented real-world analogue. |
 | P4 | **All science must match known data.** A mechanism that contradicts measured data is rejected or flagged, not rescued by an unstated assumption. |
-| P5 | Pre-Flood Pangea is low (mountains under 610 m, about 2,000 ft). The pre-Flood ocean may be shallower than today's. |
+| P5 | Pre-Flood Pangea is low (mountains under 610 m, about 2,000 ft). Buried hills measured so far reach about 549 m above the ground around them, which fits (Section 61.3). The pre-Flood ocean may be shallower than today's. |
 | P6 | Target end state: seven continents, today's ten highest peaks, isostatic uplift with overshoot and rebound, and a post-Flood ice age (P8). DTAT aims at the peaks and uplift; **neither theory now delivers seven continents** (Section 50.6). CKDT must not prevent any of them. |
 | P7 | CPT runaway subduction is rejected as a mechanism. Its heat figure is kept only to show the scale of the problem. |
 | P8 | The model must leave room for a post-Flood ice age (warm oceans, volcanic aerosols). Not built yet. |
@@ -146,7 +148,7 @@ A dense, fast layer at the base of the crust wherever land sank. Hacker et al. (
 ### 5.1 Released water (net, Section 35)
 | Reservoir | Gross | Net to sea level | Status |
 |---|---|---|---|
-| Continental groundwater to 2 km (Gleeson et al. 2016) | 2.3×10⁷ km³ | 2.3×10⁷ km³ | sourced; a present-day size |
+| Water in crystalline rock to 10 km (1% pores; Ferguson et al. 2021) | 2.1×10⁷ km³ (1.1-4.2) | up to 2.1×10⁷ km³ | sourced pore space; assumes it all gets out. Replaces groundwater to 2 km (2.3×10⁷), most of which is in Flood sediments (Section 61.2) |
 | Ocean-sediment pore water (LaRowe et al. 2017) | 8.5×10⁷ km³ | about 0 | the sediment compacts and the basin gains the volume |
 | Serpentinized oceanic lithosphere | 5×10⁷ km³ | 0.5-1.6×10⁷ km³ | assumed |
 
@@ -185,7 +187,7 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 ### 7.2 Cuts against
 - **Cold cratons.** Measured Moho temperatures are below 400 °C (Siberia) and 500-600 °C (Tanzania), far under 800 °C. Siberia fails; Tanzania is borderline (49.4).
 - **Most measured crust is below 750 °C** (78% of the western and central United States), so the model needs the cooler route (49.4).
-- **The measured gain is only 6.0%,** just under the 6.4% needed if the highest hills were 610 m (Section 53.1).
+- **The margin on density is thin.** The measured gain is 6.0%. Hot land needs about 5.1-5.7% (Section 60); if all land had to sink it would need 6.4%.
 - **Between cracks, cooler rock did not change.** In Fiordland, New Zealand, at 650-750 °C and 1.2-1.4 GPa, garnet granulite formed only in zones about 18 mm wide on each side of cracks (Daczko et al. 2001; Bradshaw 1989; Section 53.3).
 - **Deep quakes do not shatter enough rock.** At 1.0-1.5 GPa the damaged zone beside a fault is about 5 cm wide, and without water even that rock did not change (Jamtveit et al. 2019; Section 54.1).
 - **The clearest natural case needed melting.** The Jijal team describes garnet growing from a water-rich melt made as hornblende broke down, and slowing as the hornblende ran out (Section 55.1). Typical mapped crust is about 150 °C too cool for that.
@@ -202,11 +204,11 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | ID | Problem | Status now |
 |----|---------|------------|
 | **O20** | **Speed in rock with little water.** Does cracked, coarse, hornblende-poor mafic rock make garnet at 575-700 °C and 1.1 GPa within 150 days? | **Half answered.** Wet basalt powder does it in about 24 days at 700 °C. Scaled by temperature, 150 days reaches down to about 575 °C, and 75% of the one mapped region is that hot. **Nature warns against it:** at 650-750 °C in Fiordland, solid rock changed only within about 18 mm of cracks. Cracks would be needed every 7-36 mm, but deep quakes damage only about 5 cm beside a fault, and shearing the whole layer needs too much force. **No known route below about 800 °C, which only 12% of that region has (53.3, 54)** |
-| **O22** | **The cooler land.** What covered land whose crust base was below about 800 °C? | **New, and the main gap.** With only hot land sinking, 60-77% of the land stays dry. Covering it needs 1.5-2.8×10⁸ km³ of net water (the model has about 0.3×10⁸) or a sea floor 380-840 m higher (Section 56). **Candidate answer:** the land around the cratons spread outward by about 2-3% (Sections 57, 58). The drop, sea level and heat work; strength, fault spacing outside the cratons and the ocean side are not shown |
-| **O15** | **The right rock.** Mafic lower crust with about 5-20% hornblende, 4-12 km thick, that becomes at least 6.4% denser (better, 10%), under the land that must sink. (Includes O17: the hornblende is the water supply) | Exists in places; extent unknown. **Gain now measured on a matched pair: 6.0%** (other samples 4.8-6.8%). Mineral counts from Fiordland point to about the same. That needs 11.8-12.2 km of such rock under the highest ground, against a median 11.2 km of lower crust. Just short, unless the hills were below about 570 m or more plagioclase is used up (53.1) |
-| **O4** | **Trigger and cascade.** Needs 68-87% of the land ready, blocks within about 300 MPa of each other in how close they are to failing, and many starts | **Smaller:** a third to two-thirds of the drop cracks the next block, so starts can be 120-160 km apart instead of 80 (about 8,000-15,000 places, not 33,000). What would make them is still not known (49.5, 53.2) |
-| **O16** | **Cold cratons** (up to 19% of Pangea) must have stood low: below 80-110 m at best, 35-74 m in 49.6. **If the land around them spread, below about 130-155 m (58)** | **Smaller:** the margins are answered (49.4). Only the cold cratons are left |
-| O9 | **More net water** | **Pressing again,** as one way to answer O22 |
+| **O22** | **The cooler land.** What covered land whose crust base was below about 800 °C? | **The main gap, with no candidate.** 60-77% of the land stays dry. Covering it needs 1.5-2.8×10⁸ km³ of net water (the model has about 0.3×10⁸) or a sea floor 380-840 m higher (Section 56). Spreading land failed: the push is 4-56 times too weak (59, DE-20). Six other routes fail too (61.1) |
+| **O15** | **The right rock.** Mafic lower crust, poor in hornblende (about 3-20%), under the hot land. (Includes O17: the hornblende is the water supply) | **Density: answered for hot land, narrowly.** Needs 5.1-5.7%; measured 6.0% on a matched pair (60.1, 60.2). **Extent: open.** About 9.6 km of it is needed under the highest hot ground, against a median 10.0 km of lower crust there today, so nearly all of it must be this rock |
+| **O4** | **Trigger and cascade.** Blocks within about 300 MPa of each other in how close they are to failing, and many starts | **About eight times smaller:** hot land alone needs about 1,000-1,750 starts, 120-160 km apart (60.3). Great quakes can set off others worldwide within days (2012), but by tens, not a thousand. How close blocks are to failing is not known |
+| **O16** | **Cold cratons** (up to 19% of Pangea) must have stood low: below 80-110 m at best, 35-74 m in 49.6 | The margins are answered (49.4). Those limits assume all other land sank, so this now waits on O22. The easier 130-155 m limit went with spreading (DE-20) |
+| O9 | **More net water** | The supply of about 3×10⁷ km³ no longer rests on Flood sediments (61.2), but it is an upper figure. O22 needs 5-8 times more |
 | O11 | Post-Flood ice age (P8) and the 40-day rain | Separate study |
 
 **Closed or moved:** O17 (water at the crust base): the rock carries its own (49.1); what is left is O15. O19 (serpentinite layer) and O21 (vented hot water) went with mode S (DE-17). O18: DE-5. O1, O2, O12, O13: DTAT (DE-14). O3, O5-O8, O10: DE-1.
@@ -223,17 +225,18 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 | Land that needs no drop | at best, below about 80-110 m; 13-32% of Pangea |
 | Extra sinking of high ground | 0.4-1.0 m per metre of height (49.6) |
 | Net shallow water | about 3×10⁷ km³ |
-| Stretch that would sink all the land (candidate, 57) | 1.7% at the least; 2.0-2.8% with faults 5-15 km apart |
+| Push of land on ocean / cost of moving the ocean floor aside | 0.7-1.6×10¹² / 7-37×10¹² N/m (59) |
 | Land left dry if only hot land sinks | 60-77% at 800 °C; 54-73% at 750 °C; 46-63% at 700 °C (56) |
 | Craton Moho: depth, pressure | 39.0 km, 1.07 GPa (medians, CRUST1.0) |
 | Lower crust thickness | 11.2 km continental, 12.5 km craton (medians) |
 | Reaction conditions seen | 1.1 ± 0.1 GPa, 800 ± 50 °C (Jijal); 1.0 GPa, 825 ± 25 °C, 8 days (laboratory); garnet on cooling to about 600 °C, duration not known (Enderby Land); wet basalt powder, 700 °C, 1.0 GPa, about 24 days (Ernst & Liu 1998) |
 | Crust base at least 550 / 575 / 600 / 750 °C | 82% / 75% / 66% / 22% of the western and central United States |
 | Net density gain | **6.0% measured, one matched pair (Jijal)**; 5-14% calculated for 5-30% hornblende; about 1-6% in wet basalt at 700 °C |
-| Least gain that works with 610 m hills | 6.4% (11.2 km of lower crust) |
+| Least gain that works with 610 m hills | **hot land only: 5.1%** (11.2 km of lower crust), 5.5-5.7% (10.0-10.5 km, as under hot land); all land: 6.4% |
+| Tallest buried hills found | 450 m (Ozarks), up to 549 m (Illinois Basin), above nearby ground (61.3) |
 | Reach of the change beside a crack | about 18 mm at 650-750 °C (Fiordland, more than 200 veins) |
 | Damaged rock beside a deep fault | about 5 cm at 1.0-1.5 GPa |
-| Distance between starts | about 120-160 km, for a 30-day reaction and a 300 MPa spread |
+| Distance between starts | about 120-160 km, for a 30-day reaction and a 300 MPa spread; about 1,000-1,750 starts for hot land |
 | Layer needed for 0.5 km | 4-11 km |
 | Hornblende that holds enough water | 5% (0.1 wt% water in the rock) |
 | Measured Moho temperatures | below 400 °C (Siberia), 500-600 °C (Tanzania), above 650 °C (Mozambique Belt) |
@@ -253,12 +256,9 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 
 ## 37. Next steps and pending decisions (present this section when asked "what's next?")
 
-**Pick up here (left 2026-12-22).** The next job is step 1, first bullet: **can the outward push both stretch the crust and shorten the ocean floor?**
-- **Already worked out** in `scripts/spread_route.py`: the push (`push`), the strength it allows with a free ocean side (`strength_allowed`), the stretch and the ocean-floor shortening (1.4-2%; a little less if the cratons do not stretch).
-- **Still missing:** the force needed to shorten ocean floor, or to slide the land's edge over it. No figure has been sourced. The Central Indian Ocean (2.5-4.3% shortening) is the place to look for one.
-- **Then** compare the two costs together with 0.7-1.6×10¹² N/m, and record it as Section 59.
+**Pick up here (left 2026-12-23).** The ocean-side test is done, and spreading land **failed** (Section 59, DE-20). The main gap, O22, now has no candidate. The next job is step 1.
 
-**Where the model stands.** One working mechanism, and one candidate (step 1). The mechanism: hornblende-bearing lower crust turns to garnet granulite, using its own water. The reaction, its pressure and its water are shown to be real. Garnet is also shown to grow within weeks at 700 °C in wet rock. Its density gain has now been measured on one matched pair, and it is only 6%, just under what the model needs. At 650-750 °C natural rock changed only within about 2 cm of cracks. Its extent and its trigger are not shown. **The model is weaker than it was: at its limit on density, and with no known route for rock cooler than about 800 °C (Sections 54 and 55). It claims only that hot land sank. That leaves most land dry, and nothing proven covers it yet (Section 56). The candidate is spreading land (Sections 57, 58): it works on paper for sinking, sea level and heat, but has not passed its strength and fault tests.**
+**Where the model stands.** One working mechanism, claimed for hot land only: hornblende-bearing lower crust turns to garnet granulite, using its own water. For that land its density gain is now enough, narrowly (Section 60), its trigger problem is about eight times smaller, and its water supply no longer depends on Flood sediments (Section 61.2). **It does not flood the Earth: 60-77% of the land stays dry, and nothing found so far covers it.** Seven ideas have been tested against that gap in Sections 59 and 61, on top of those in Section 56.
 
 **Decided by the owner (2026-12-21)**
 1. **Cold cratons:** it is enough that they were covered because they stood low. They need not sink (Section 1 gives the cost).
@@ -267,15 +267,13 @@ B = 1.4×10²⁶ J. Motion is DTAT's.
 4. **The claim is narrowed (2026-12-22):** Moho collapse sank only the hot parts of the land. What covered the rest is an open problem (O22).
 
 **Steps, most decisive first.** Each can fail the model, so each is worth doing.
-1. **Did the land spread around the old cores? (O22, the main gap; CANDIDATE, Sections 57 and 58.)** If the crust stretched outward by about 2-3%, and the mantle was too stiff to refill it within 150 days, the land sinks about 470 m and the displaced rock lifts the sea. No heat problem, no special rock, no 800 °C. **The seismic check is done (Section 58):** old cores (cratons) did not break up this way, so they must have stayed whole, like rafts. They are still covered if their ground stood below about 130-155 m. **Tests left, each able to fail it:**
-   - **The ocean side and strength. Do this first; it needs only calculation.** The push is only 0.7-1.6×10¹² N/m. It must stretch crust averaging under about 10-36 MPa **and** shorten the ocean floor. **Fails if** the two together cost more than the push.
-   - **Fault spacing outside the cratons.** Needed about every 5-15 km. Alberta has unbroken stretches of up to 40 km, which is against it. **Look at** the offsets on published lines there and in the US Midcontinent. **Fails if** unbroken stretches this long are normal.
-   - **Owner decision, after those tests:** adopt spreading as the main cause, with Moho collapse as a helper, or drop it.
-2. **Is there a denser result at the same pressure? (O15)** The one matched pair measured gains 6.0%; the model needs at least 6.4%, and about 10% to be comfortable (Section 53.1). **Look for** matched pairs in which more of the plagioclase is used up, at 1.0-1.2 GPa. **Fails if** 6% is typical and the hills were near 610 m. How common hornblende-poor mafic rock is in the lower crust is also still open.
-3. **What makes the first starts? (O4)** About 8,000-15,000 places, 120-160 km apart, within days of each other (Section 53.2). **Fails if** nothing can, or if blocks differ by well over 300 MPa in how close they are to failing.
-4. **One experiment would settle O20 and most of O15.** Hold a crushed and an uncrushed hornblende-poor gabbronorite at 600-700 °C and 1.1 GPa for 30-150 days, no water added. Measure the garnet and the density before and after. Liu, Bohlen & Ernst (1996) and Poli (1993) have still not been read in full.
-5. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
-6. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
+1. **Map the old land surface (O22, P5).** Replace the invented heights with measured ones: the buried surface under the lowest Flood layers. **Look at** published basement maps for North America, the Baltic and Africa. It would show how much land was nearly flat and how much was hilly, and so how much really needs covering. **Fails if** tall hills are common everywhere, or if height above the old sea cannot be told from height above nearby ground. It cannot close O22 alone: hills of 240-549 m are already known.
+2. **Owner decision: what does the model claim if O22 stays open?** Choices: keep the goal and leave the gap stated, or present CKDT as an account of how the hot land sank and look for a separate cause for the rest.
+3. **How much of the lower crust under hot land is the right rock? (O15)** Nearly all of about 10 km is needed. **Look at** rock samples brought up by volcanoes in the western United States. **Fails if** much of it is light, silica-rich rock.
+4. **One experiment for O20.** Hold solid, coarse, hornblende-poor gabbronorite at about **800 °C** and 1.1 GPa for 30-150 days, no water added. Jijal changed right through at that heat, but how long it took is not known. **Fails if** the change reaches only the grain edges. A second run at 700 °C, crushed and uncrushed, would show whether cooler land can be won back.
+5. **What makes about 1,000-1,750 starts within days? (O4)**
+6. **DTAT:** its five open problems, starting with whether crust can settle to its floating level in months (Section 50.4; DTAT Section 15).
+7. **Separation of the continents:** no theory covers it. The Arphaxadian idea fails on ocean-floor heat unless a way is found to make that floor cold (Section 50.6).
 
 **Done 2026-12-22 (Section 53):** the partial-drop calculation, and a density for the same rock before and after. Almqvist et al. (2013) could not be opened (blocked at the publisher and at ETH Zurich). Its 5% is no longer needed, because Kono et al. (2009) measured a matched pair from the same place.
 
@@ -375,7 +373,7 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 
 (3.35×10⁷ km³ of net water; crust 2.8-2.9, mantle 3.3 g/cm³; smallest layer that covers all land. The highest ground ends up sinking a little more than the 0.5 km minimum of 4.1: 0.61 km at 10% and 0.68 km at 6%, the two cases drawn below.)
 
-- **At about 14% the land levels itself** and almost nothing else is needed. At 10% this does 60-75% of the work. At 6% it is not enough: the layer is thicker than the median lower crust. **It has now been measured on one matched pair: 6.0% (Section 53.1).** At that figure the layer under the highest ground (11.8-12.2 km) is slightly thicker than the median lower crust (11.2 km). It fits from 6.4% up, or with hills below about 570 m.
+- **At about 14% the land levels itself** and almost nothing else is needed. At 10% this does 60-75% of the work. At 6% it is not enough: the layer is thicker than the median lower crust. **It has now been measured on one matched pair: 6.0% (Section 53.1).** At that figure the layer under the highest ground (11.8-12.2 km) is slightly thicker than the median lower crust (11.2 km). It fits from 6.4% up, or with hills below about 570 m. **This is for all land sinking. For hot land alone 6.0% is enough (Section 60).**
 - **It predicts something seen today.** The dense, fast basal layer should lie under thick crust and be missing under thin crust. North America shows that pattern: common under 35-50 km crust, commonly missing under 20-35 km crust (Mooney et al. 2002). Standard geology has its own reasons for it.
 - **It costs some of the free land.** The 80-110 m of 49.4 is a best case in which land sinks exactly as far as needed. Here, land that does not sink must have stood below the final sea level, 35-74 m at best, and at gains of 10% or less perhaps none is spared.
 
@@ -387,7 +385,7 @@ The 0.5 km target needs the highest ground to sink far more than the low ground.
 Moving rock under the sea floor has one real virtue: it lifts the sea as the land sinks, so the uniform drop falls from about 0.8 km to 0.47 km. But squeezing a 12.5 km channel out from under Pangea in 150 days with 50 MPa of drive needs a viscosity of about 10¹⁰ Pa s. The lowest figure found for weak lower crust, under Tibet, is an upper bound of 10¹⁶. A million times short: DE-18.
 
 ### 49.8 Verdict
-**Narrowed on 2026-12-22 to land with a hot crust base (Sections 55, 56). For that land: unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. Garnet growth within weeks at 700 °C is now shown too, in wet powder. Against it, the measured density gain is at the lower limit, and at 650-750 °C natural rock changed only within about 18 mm of cracks. Quakes and shear do not fix that (Section 54), so rock below about 800 °C has no known route. Jijal most likely changed right through because it melted a little, which most crust is too cool to do (Section 55). What is left is whether a bigger gain occurs, the extent of the rock, and what starts the collapse in many places. Nothing here shows it happened.
+**Narrowed on 2026-12-22 to land with a hot crust base (Sections 55, 56). For that land: unresolved, and simpler.** The reaction and its water supply move from "no source" to "seen in nature and in the laboratory at the right pressure". High ground sinking most now has a reason. Garnet growth within weeks at 700 °C is now shown too, in wet powder. Against it, the measured density gain is at the lower limit, and at 650-750 °C natural rock changed only within about 18 mm of cracks. Quakes and shear do not fix that (Section 54), so rock below about 800 °C has no known route. Jijal most likely changed right through because it melted a little, which most crust is too cool to do (Section 55). For hot land the measured gain is enough after all (Section 60). What is left is the extent of the rock and what starts the collapse in many places. Nothing here shows it happened.
 
 **Changes to the claim register (Section 28):**
 | Claim | Was | Now |

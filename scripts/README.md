@@ -16,8 +16,9 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `edge_push.py` | The Section 52.3 push with the land surface included, and the cascade with many starts | none |
 | `same_rock_density.py` | The Section 53.1 density of one rock before and after, and the layer it implies | none (values from Kono et al. 2009 are in the script) |
 | `crack_spacing.py` | The Section 53.3 crack spacing, time and energy, and the Fiordland densities | none (values from Daczko et al. 2001 are in the script) |
-| `spread_route.py` | Section 57 (candidate): stretch, spring-back, refilling, fault spacing and push if the land spreads outward | none (values are in the script) |
-| `draw_05_spreading_land.py` | Image 05 | none |
+| `hot_layer.py` | Section 60.1, 60.3: drop, density gain and number of starts if only hot land sinks | none |
+| `hot_crust_thickness.py` | Section 60.2: thickness of the lower crust under hot land | CRUST1.0 and `data/moho_temperature/`; needs `h5py` |
+| `cooler_land_routes.py` | Section 61: other routes for the cooler land, and water in crystalline rock | CRUST1.0 for the last line only |
 | `hot_only.py` | Section 56: land left dry if only the hot land sinks, and the water or sea-floor rise needed to cover it | none (heights are invented, Section 35) |
 | `jijal_heat.py` | Section 55: how far short of about 800 °C ordinary crust is, and the magma needed to make it up | none (shares are copied from `moho_temperature_map.py`) |
 | `shear_route.py` | Section 54: faults needed to shatter the layer, and the force needed to shear it | none (flow law from Rybacki & Dresen 2000 is in the script) |
@@ -59,10 +60,13 @@ These serve ideas in `CKDT Dead Ends.md`. They still run, so a result can be rep
 | `free_water_layer.py` | The Section 27.1 free-water-layer checks (buoyant crack height, ascent time, density-inversion time) | none |
 | `vent_steam.py` | The Section 27.2-27.3 steam-state and heat calculation (IAPWS-95) | needs `iapws` (`pip install iapws`) |
 | `province_suture_distance.py` | The Section 22 distances from continental crust to province boundaries (`python province_suture_distance.py strict` for different-type boundaries only) | Hasterok provinces (`global_gprv.shp`); needs `scipy` too |
+| `spread_route.py` | Sections 57, 58: stretch, spring-back, refilling, fault spacing and push if the land spreads outward | none |
+| `ocean_side.py` | Section 59: cost of moving the ocean floor aside, against that push | none |
+| `draw_05_spreading_land.py` | `images/dead_ends/05_spreading_land` | none |
 | `draw_02_craton_vs_margin.py` | `images/dead_ends/02_craton_vs_margin` | none |
 | `draw_04_craton_moho_pressure.py` | `images/dead_ends/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
 
-**Dead End for each:** geotherm, heat-flow, craton table and selection scripts: DE-6, DE-7. `coverage_modes.py`: DE-6. `gas_volume.py`: DE-9. `free_water_layer.py`: DE-10. `province_suture_distance.py`: DE-11. `serpentinite_volume.py`, `vent_water_heat.py`, `vent_steam.py`: DE-17. `draw_02`, `draw_04`: DE-5 (images in `images/dead_ends/`). In `section_arithmetic.py`, the Arrhenius part is DE-4.
+**Dead End for each:** geotherm, heat-flow, craton table and selection scripts: DE-6, DE-7. `coverage_modes.py`: DE-6. `gas_volume.py`: DE-9. `free_water_layer.py`: DE-10. `province_suture_distance.py`: DE-11. `serpentinite_volume.py`, `vent_water_heat.py`, `vent_steam.py`: DE-17. `spread_route.py`, `ocean_side.py`, `draw_05`: DE-20. `draw_02`, `draw_04`: DE-5 (images in `images/dead_ends/`). In `section_arithmetic.py`, the Arrhenius part is DE-4.
 
 ## Running
 

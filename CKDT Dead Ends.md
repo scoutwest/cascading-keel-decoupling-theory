@@ -11,7 +11,7 @@ Ideas tried and dropped from `Cascading Keel Decoupling Theory (CKDT).md`, with 
 | ID | Dead end | Why | Resurrect if |
 |----|----------|-----|--------------|
 | DE-1 | Keel drip and Moho peeling | Remove keel; conflict with today's 150-250 km keels (P9). A net-dense keel would raise the surface when removed | Pre-Flood keels are shown to have been thicker than any observed today |
-| DE-2 | Stretching as a flood source. **Reopened 2026-12-22 in a new form: Section 57** (all the land stretches, and the mantle has no time to refill it) | Withdrawn: lowering the margins lowers sea level, so the interior must drop 60-147 m more | **Worth reconsidering for O16.** Stretching covers the margins (18% of Pangea) by itself, which no collapse mode is shown to do; the cost is 60-147 m more for the interior. Needs a stretching rate that fits the Flood and its heat checked (DTAT) |
+| DE-2 | Stretching as a flood source. Reopened 2026-12-22 in a new form (all the land stretches, and the mantle has no time to refill it), and closed again on 2026-12-23: DE-20 | Withdrawn: lowering the margins lowers sea level, so the interior must drop 60-147 m more | **Worth reconsidering for O16.** Stretching covers the margins (18% of Pangea) by itself, which no collapse mode is shown to do; the cost is 60-147 m more for the interior. Needs a stretching rate that fits the Flood and its heat checked (DTAT) |
 | DE-3 | Reaction durations of 20 thousand to 4 million years and the "4.7-7 orders too slow" gap | Partly from age-based methods (P1); indirect, not rates | A lab or diffusion-based rate for the reaction at 500-700 °C shows it |
 | DE-4 | Arrhenius scaling of the 820 °C time to craton temperature | Activation energies borrowed from feldspar dissolution at 60-300 °C; the result (12 days to 15 years) spans the window and decides nothing | Measured activation energy for garnet-granulite or eclogite growth |
 | DE-5 | Eclogite as the required product, and the eclogite pressure boundary (1.3-1.9 GPa) as the gate (old O18, K9) | The model needs only about a 10% density gain, which garnet granulite gives; the garnet-granulite transition spans about 0.34-1.2 GPa (Section 34.8) | The garnet-granulite gain proves too small, so a 15-20% eclogite gain is needed again |
@@ -29,6 +29,7 @@ Ideas tried and dropped from `Cascading Keel Decoupling Theory (CKDT).md`, with 
 | DE-17 | **Mode S: a serpentinite layer that dries out and shrinks** (O19, O21, K10, K11, K17, K18; Sections 21, 22, 26, 27, 32, 42, 43, 47) | Fails or is unshown on every count but volume: no such layer is known under cratons; its collapse pays only about a third of the heat it needs; magma that pays the rest lifts the land again; its water would overheat the ocean; no leftover fits under Kimberley. Mode G needs none of this | A serpentinite layer (or its olivine-talc leftover) is found under continental interiors **and** a heat source that adds no rock is shown |
 | DE-18 | **Mode X: scour, the layer squeezed out sideways** (K23; old Section 4.5) | Needs a viscosity of about 10¹⁰ Pa s to clear Pangea in 150 days; the lowest figure found for weak lower crust is an upper bound of 10¹⁶ (Section 49.7) | Lower crust as runny as about 10¹⁰ Pa s is shown, or a driving pressure a million times larger. It is worth having: it cuts the uniform drop by 41% |
 | DE-19 | The search for the eclogite boundary (Section 20) | Served the eclogite gate (DE-5) | As DE-5 |
+| DE-20 | **Spreading land:** the land stretches outward 2-3% while the mantle is too stiff to refill it (O22; Sections 57, 58) | The push (0.7-1.6×10¹² N/m) must also shorten the ocean floor. That alone costs 14-37×10¹² by published models, and the whole job costs 7×10¹² even if every fault is as slippery as the weakest one measured (record Section 59) | A push at least 4-10 times larger is found, or friction below about 0.02 is shown through a whole ocean plate. Fault spacing (Section 58) would then still have to be passed. **Worth having:** its sinking, sea level and heat all work |
 
 ### DE-1 Keel drip and Moho peeling
 
@@ -1033,3 +1034,103 @@ If the layer must first be warmed 100 K to reach breakdown, the central case com
 **Verdict: Unresolved.** The leftover layer is not found and not ruled out. O19 stays open, now with a stated thing to look for. No Section 28 verdict changes.
 
 **Sources (search summaries, papers not opened).** Bernstein et al. 2007, *Geology*; Birch 1960 as cited by a 2019 study by Nakatani and others, *JGR*; USGS compilation (Mooney) on continental seismic velocities; Kaapvaal Pn study, *Tectonophysics*.
+
+---
+
+## 57. Spreading land: can a small stretch sink everything? (O22) (2026-12-22, FIRST PASS, CANDIDATE)
+
+**The idea.** Nothing has to shrink and nothing has to heat up. **The crust spreads outward by about 2%.** It gets thinner, so its top sinks. The rock that leaves goes to the ocean side, takes up room there and lifts the sea. One movement does both jobs. Script: `scripts/dead_ends/spread_route.py`; image 05.
+
+**Why it was missed.** Stretching was dropped (DE-2) with a formula that lets the mantle rise and refill the gap at once. Then only 14% of the thinning shows as a drop, and the land would need to stretch 10%. But refilling takes time. DTAT lists that slowness as a problem (its D4); here it is what makes the idea work. DE-2 also stretched only the margins; this stretches all the land. Scour (DE-18) needed rock to flow up to 8,000 km as a runny layer; here each piece moves only a short way relative to the next.
+
+### 57.1 What works
+| Step | Result |
+|---|---|
+| Drop needed, with the rock going to sea | **469 m** everywhere (798 m if it did not) |
+| Spring-back: lighter land rises a little at once, because the Earth is elastic | Raises the thinning needed to 530-610 m, **1.5-1.7% of a 35 km crust** |
+| Refilling by day 150 | 7% at 8×10¹⁸ Pa s; 0.1-0.5% at 10²⁰-10²¹; **42% at 10¹⁸, which would spoil it** |
+| Movement of the land's edges | 71 km at least; about 80-115 km with real faults. DTAT's slides average 81-268 km |
+| Heat | At most 0.04 of the budget B, spread through the crust. No hot new sea floor |
+| Keels (P9) | Not touched: only crust above them stretches |
+
+**The mantle figures are measured, not dated.** They come from how the ground moves after great earthquakes, so P1 allows them: 8×10¹⁸ Pa s at 220-660 km depth after Sumatra 2004 (Panet et al.); across about 40 studies, about 10¹⁸-10²¹ for steady flow and 10¹⁶-10¹⁹ for a brief early phase (Pollitz 2019). The brief phase would help refilling and is not modelled.
+
+![The land spreads outward, sinks and lifts the sea](images/dead_ends/05_spreading_land.png)
+
+### 57.2 Nature does each part
+| Part | Example |
+|---|---|
+| Stretching lowers land at once | Central Italy, 2016: 0.12 km³ sank and 0.016 km³ rose, **7.5 to 1** (Bignami et al. 2019) |
+| Crust breaks into tilted blocks | Great Basin, USA: faults 15-20 km apart on average (USGS report) |
+| A continent spreads by its own weight and pushes the ocean plate under its edge | Computer models of thick early continents (Rey et al. 2014, *Nature*) |
+| Ocean floor shortens | Central Indian Ocean: **2.5-4.3%**, on faults 5-10 km apart. Needed here: 1.4-2% |
+| The old core of a continent was stretched **before** the flat sediments covered it | US Midcontinent: fault zones thought to have begun as stretching faults that broke it into blocks (Marshak & Paulsen 1996). If Flood sediments are the cover, the order is right |
+
+These show that each part can happen. None shows it happening in 150 days.
+
+### 57.3 What could kill it
+1. **The faults must be close together.** A wide block tilts and its high edge stays dry.
+| Faults apart | Stretch | Drop on each fault |
+|---|---|---|
+| 5 km | 2.0% | 170 m |
+| 10 km | 2.3% | 400 m |
+| 15 km | 2.8% | 720 m |
+| 20 km | 3.5% | 1,200 m |
+| 30 km | 6.8% | 3,500 m |
+
+   Midcontinent faults usually have drops of tens to hundreds of metres, and up to 2 km in places, which fits. But the **known** zones outline large blocks, and basement depth between them changes gradually. **This is the strongest evidence against the idea** (tested in Section 58). Smaller faults may be buried and unmapped, but that has not been shown. Letting deep rock flow into the gaps under a 100 km block instead would need about 3×10¹⁴ Pa s, far runnier than any lower crust measured (10¹⁶ or more).
+2. **The push is weak.** Land pushes on ocean with 0.7-1.6×10¹² N/m (deeper ocean, more push). So the crust must average under **10-36 MPa**, and its base under 0.08-0.19 MPa. Earthquakes release a median of about 4 MPa, which suggests weak faults; mountain studies argue for ten times more. DTAT's D1 asks for even weaker crust, so this adds no new kind of weakness, but it needs it **earlier, and under cold land too**.
+3. **The ocean side must give way.** The push also has to shorten the ocean floor or shove it under the edges. That cost is not included above, and it may be larger than the push.
+4. **What starts it, and what keeps the stretch even?** Stretching usually gathers in a few rifts. Even stretching is not shown.
+5. **The way back.** At 8×10¹⁸ Pa s, refilling lifts the land about 95 m by day 371. That is the size of DTAT's unexplained last 24-125 m of sea-level fall (D15). Encouraging, but most of the return would take years to decades.
+
+### 57.4 Verdict
+**CANDIDATE. The sinking, the sea level and the heat: Supported (arithmetic only).** Strength, even faulting and the ocean side: **Unresolved.** It is the first idea found that could cover cold and hot land alike without the heat problem and without special rock. If it stands, Moho collapse becomes a helper: a source of energy and early quakes, and of melt for the slip layer under hot land.
+
+**Also tried, and weaker**
+| Idea | Result |
+|---|---|
+| **The Flood cut the hills down.** Rock washed off the hills fills the ocean, so the sea ends near 140 m and only land above that must be cut | Needs only about 1.8×10⁷ km³ of rock. Water can cut fast: about 7 m of bedrock in 3 days at Canyon Lake, Texas, 2002 (Lamb & Fonstad 2010). But the hilltops need about 470 m, and no source puts that much moving water on high ground. **A helper only:** it could trim the raised edges of tilted blocks |
+| **Sea floor swelling as rock takes in sea water** | The rock swells, but uses up slightly more water than the room it makes. No gain (volumes from memory) |
+| **Tilting the spin axis by the collapse** | Moves it by about 0.004 degrees; 2.6 are needed. **Contradicted** |
+
+**Limits.** Pangea is treated as one disc with one crust thickness. The elastic figures are textbook values from memory. Papers were read as abstracts or search summaries, except the Midcontinent textbook chapter and Rey et al., of which the relevant parts were read. No computer model of the spreading has been run.
+
+**Sources.** Bignami et al. 2019, *Sci. Rep.*, doi 10.1038/s41598-019-40958-z. Rey, Coltice & Flament 2014, *Nature*, doi 10.1038/nature13728. Marshak & Paulsen 1996, *Geology*. *Earth Structure* (2nd ed.) section 22.7. Central Indian Ocean: *Geology* 21:1043 (1993). Pollitz 2019 and Panet et al. (USGS publication pages). Lamb & Fonstad 2010, *Nature Geoscience*, doi 10.1038/ngeo894. USGS Open-File Report 79-1239.
+
+---
+
+## 58. Are the old cores cut by closely spaced faults? (O22, O16) (2026-12-22, FIRST PASS)
+
+**Question.** Section 57 needs faults every 5-15 km, each dropping the crust 170-720 m, across all the land. Do deep seismic surveys show that? Thin sheets of once-molten rock inside old crust make good markers: if the crust was cut after a sheet formed, the sheet is cut too. At about 6 km/s and 25 Hz, steps of more than about 60 m should show (my estimate).
+
+### 58.1 What the surveys show
+| Place | On a mapped craton? | What was seen | For or against |
+|---|---|---|---|
+| **Wollaston Lake, Saskatchewan** | Yes | One narrow band followed for **about 160 km**, changing depth by only about 7 km and "smoothly dipping". Needed: at least 10 steps | **Strongly against** |
+| **Central Kaapvaal, South Africa** | Yes | 500 km of lines show a "locally flat, sharp" crust base | Against, weakly: the boundary is 1-3 km thick, so small steps could hide |
+| **Winagami, Alberta** | No | Sheets under about 120,000 km². Single reflections run up to 40 km. In places they are cut and offset | **Against,** in part |
+| **Decatur, Illinois** (3-D survey) | No | A sheet in the basement "disrupted by a coherent pattern" of breaks at right angles, read as small faults | **For,** but the area is small and the offsets are small |
+| **Nemaha zone, Kansas** | No | Drops of 0-760 m on one fault zone | Right size; spacing not given |
+| **Siljan, Sweden, and others** | No | Many sheets described as "largely undeformed" since they formed | Against |
+
+"Craton" means inside the Hasterok et al. (2022) craton polygons.
+
+### 58.2 The way round: cratons stay whole
+**Cratons do not have to break. They can sit still, like rafts, while the land around them stretches.**
+- **It costs nothing in sea level.** Once all land is covered, the sea's height depends only on the water added and the average height of the land at the start, not on which land sank. It ends 139-160 m above the old sea.
+- **So a craton that never moves is covered if its ground stood below about 132-154 m** (2.8-3.9×10⁷ km³ of water). The best limit before was 80-110 m (Section 49.4). In the height patterns tried, 30-44% of land lies that low, and cratons are 19%.
+- **It suits the keels (P9).** Nothing above a keel has to stretch.
+- **It fits the owner's rule** (2026-12-21) that cold cratons may be covered because they stood low. As before, that they were low is a requirement, not a result.
+
+### 58.3 What it does not fix
+1. **Alberta.** Unbroken runs of up to 40 km lie **outside** the craton polygons. Blocks that wide would tilt too far to be covered (Section 57.3). If such runs are common outside cratons, the idea fails.
+2. **Spacing in ordinary crust is still not measured.** No paper found gives it for basement under flat sediments.
+3. **"The sheets came later" is not used as an escape.** If a sheet formed after the stretching, it would not be cut. That may be so, but it has not been shown.
+
+### 58.4 Verdict
+**Even stretching of all land, cratons included: Contradicted** at Wollaston Lake. **Stretching of the land around the cratons: Unresolved,** weakened by Alberta, helped a little by Illinois. O16 gets easier if it holds.
+
+**Limits.** Few surveys, and none designed to look for this. Read in full or in relevant part: Brown & Kim (2020), the Alberta chapter, Abbott et al. (2013) on crust bases. Read as abstracts or search summaries: Wollaston Lake (2007 study), Decatur, Kansas. The Wollaston Lake band may be fluid-filled or a sheared zone instead of a single sheet; its smoothness counts either way.
+
+**Sources.** Brown & Kim 2020, *Geosciences* 10:449. Wollaston Lake: *Tectonophysics* 2007 (S0040195107001588). Alberta: IntechOpen, doi 10.5772/intechopen.72766. Abbott et al. 2013, *Tectonophysics* 609:690. McBride et al. 2018, AAPG abstract 90323. Kansas: GSA Connects 2024, abstract 405424.

@@ -1,13 +1,20 @@
 """Run from the scripts folder: python -m unittest discover -s tests -t ."""
+import os
+import sys
 import unittest
 
 import numpy as np
 
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dead_ends"))
+
 import cool_route
+import cooler_land_routes
 import crack_spacing
-import ledger
+import hot_layer
 import hot_only
 import jijal_heat
+import ledger
+import ocean_side
 import same_rock_density
 import shear_route
 import spread_route
@@ -123,6 +130,38 @@ class SpreadRouteTests(unittest.TestCase):
     def test_soft_mantle_spoils_it_and_measured_mantle_does_not(self):
         self.assertGreater(spread_route.returned(1e18, 150), 0.4)
         self.assertLess(spread_route.returned(8e18, 150), 0.1)
+
+
+class OceanSideTests(unittest.TestCase):
+    def test_no_friction_costs_nothing_and_more_friction_costs_more(self):
+        self.assertAlmostEqual(ocean_side.shorten(0) + ocean_side.stretch_cost(0), 0)
+        self.assertGreater(ocean_side.shorten(.2), ocean_side.shorten(.08))
+
+    def test_push_cannot_pay_even_on_the_weakest_measured_fault(self):
+        cost = ocean_side.shorten(ocean_side.WEAKEST) + ocean_side.stretch_cost(ocean_side.WEAKEST)
+        self.assertGreater(cost, 4 * spread_route.push(4500))
+        self.assertLess(ocean_side.friction_allowed(spread_route.push(4500)), .02)
+
+
+class HotLayerTests(unittest.TestCase):
+    def test_drop_just_covers_the_highest_hot_hill(self):
+        shape = hot_layer.SHAPES[0]
+        d = hot_layer.drop_for_hot(.12, shape)
+        h = flood.heights(*shape, n=20000)
+        sea = flood.sea_level(hot_only.surface(h, .12, False, d), hot_only.WATER)
+        self.assertAlmostEqual(flood.HMAX - d + flood.CUBITS, sea, places=2)
+
+    def test_measured_gain_is_enough_for_hot_land_and_not_for_all_land(self):
+        need = hot_layer.gain_needed(hot_layer.drop_for_hot(.12, hot_layer.SHAPES[0]))
+        self.assertLess(need, same_rock_density.AFTER / same_rock_density.BEFORE - 1)
+        self.assertGreater(same_rock_density.layers(.06)[1], same_rock_density.MEDIAN_LAYER)
+
+
+class CoolerLandTests(unittest.TestCase):
+    def test_closing_pores_covers_the_highest_hill(self):
+        d = cooler_land_routes.pore_drop()
+        sea = hot_only.WATER / flood.A_EARTH * 1000 + flood.F * cooler_land_routes.MEAN     # water squeezed out replaces the land's lost height
+        self.assertAlmostEqual(flood.HMAX - d + flood.CUBITS, sea, places=6)
 
 
 class HotOnlyTests(unittest.TestCase):

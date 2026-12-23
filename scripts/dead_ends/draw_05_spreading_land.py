@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "images", "05_spreading_land")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "images", "dead_ends", "05_spreading_land")
 LAND, CORE, SEA, FLOOR, MANTLE, INK = "#b08a5b", "#7d5a35", "#7fb2de", "#4f5b66", "#e6a45a", "#1f1f1f"
 
 fig, axes = plt.subplots(2, 1, figsize=(16, 10), dpi=150)

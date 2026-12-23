@@ -1158,103 +1158,119 @@ The middle value for the region is 649 °C, about **150 °C short** of 800 °C. 
 
 ---
 
-## 57. Spreading land: can a small stretch sink everything? (O22) (2026-12-22, FIRST PASS, CANDIDATE)
-
-**The idea.** Nothing has to shrink and nothing has to heat up. **The crust spreads outward by about 2%.** It gets thinner, so its top sinks. The rock that leaves goes to the ocean side, takes up room there and lifts the sea. One movement does both jobs. Script: `scripts/spread_route.py`; image 05.
-
-**Why it was missed.** Stretching was dropped (DE-2) with a formula that lets the mantle rise and refill the gap at once. Then only 14% of the thinning shows as a drop, and the land would need to stretch 10%. But refilling takes time. DTAT lists that slowness as a problem (its D4); here it is what makes the idea work. DE-2 also stretched only the margins; this stretches all the land. Scour (DE-18) needed rock to flow up to 8,000 km as a runny layer; here each piece moves only a short way relative to the next.
-
-### 57.1 What works
-| Step | Result |
-|---|---|
-| Drop needed, with the rock going to sea | **469 m** everywhere (798 m if it did not) |
-| Spring-back: lighter land rises a little at once, because the Earth is elastic | Raises the thinning needed to 530-610 m, **1.5-1.7% of a 35 km crust** |
-| Refilling by day 150 | 7% at 8×10¹⁸ Pa s; 0.1-0.5% at 10²⁰-10²¹; **42% at 10¹⁸, which would spoil it** |
-| Movement of the land's edges | 71 km at least; about 80-115 km with real faults. DTAT's slides average 81-268 km |
-| Heat | At most 0.04 of the budget B, spread through the crust. No hot new sea floor |
-| Keels (P9) | Not touched: only crust above them stretches |
-
-**The mantle figures are measured, not dated.** They come from how the ground moves after great earthquakes, so P1 allows them: 8×10¹⁸ Pa s at 220-660 km depth after Sumatra 2004 (Panet et al.); across about 40 studies, about 10¹⁸-10²¹ for steady flow and 10¹⁶-10¹⁹ for a brief early phase (Pollitz 2019). The brief phase would help refilling and is not modelled.
-
-![The land spreads outward, sinks and lifts the sea](images/05_spreading_land.png)
-
-### 57.2 Nature does each part
-| Part | Example |
-|---|---|
-| Stretching lowers land at once | Central Italy, 2016: 0.12 km³ sank and 0.016 km³ rose, **7.5 to 1** (Bignami et al. 2019) |
-| Crust breaks into tilted blocks | Great Basin, USA: faults 15-20 km apart on average (USGS report) |
-| A continent spreads by its own weight and pushes the ocean plate under its edge | Computer models of thick early continents (Rey et al. 2014, *Nature*) |
-| Ocean floor shortens | Central Indian Ocean: **2.5-4.3%**, on faults 5-10 km apart. Needed here: 1.4-2% |
-| The old core of a continent was stretched **before** the flat sediments covered it | US Midcontinent: fault zones thought to have begun as stretching faults that broke it into blocks (Marshak & Paulsen 1996). If Flood sediments are the cover, the order is right |
-
-These show that each part can happen. None shows it happening in 150 days.
-
-### 57.3 What could kill it
-1. **The faults must be close together.** A wide block tilts and its high edge stays dry.
-| Faults apart | Stretch | Drop on each fault |
-|---|---|---|
-| 5 km | 2.0% | 170 m |
-| 10 km | 2.3% | 400 m |
-| 15 km | 2.8% | 720 m |
-| 20 km | 3.5% | 1,200 m |
-| 30 km | 6.8% | 3,500 m |
-
-   Midcontinent faults usually have drops of tens to hundreds of metres, and up to 2 km in places, which fits. But the **known** zones outline large blocks, and basement depth between them changes gradually. **This is the strongest evidence against the idea** (tested in Section 58). Smaller faults may be buried and unmapped, but that has not been shown. Letting deep rock flow into the gaps under a 100 km block instead would need about 3×10¹⁴ Pa s, far runnier than any lower crust measured (10¹⁶ or more).
-2. **The push is weak.** Land pushes on ocean with 0.7-1.6×10¹² N/m (deeper ocean, more push). So the crust must average under **10-36 MPa**, and its base under 0.08-0.19 MPa. Earthquakes release a median of about 4 MPa, which suggests weak faults; mountain studies argue for ten times more. DTAT's D1 asks for even weaker crust, so this adds no new kind of weakness, but it needs it **earlier, and under cold land too**.
-3. **The ocean side must give way.** The push also has to shorten the ocean floor or shove it under the edges. That cost is not included above, and it may be larger than the push.
-4. **What starts it, and what keeps the stretch even?** Stretching usually gathers in a few rifts. Even stretching is not shown.
-5. **The way back.** At 8×10¹⁸ Pa s, refilling lifts the land about 95 m by day 371. That is the size of DTAT's unexplained last 24-125 m of sea-level fall (D15). Encouraging, but most of the return would take years to decades.
-
-### 57.4 Verdict
-**CANDIDATE. The sinking, the sea level and the heat: Supported (arithmetic only).** Strength, even faulting and the ocean side: **Unresolved.** It is the first idea found that could cover cold and hot land alike without the heat problem and without special rock. If it stands, Moho collapse becomes a helper: a source of energy and early quakes, and of melt for the slip layer under hot land.
-
-**Also tried, and weaker**
-| Idea | Result |
-|---|---|
-| **The Flood cut the hills down.** Rock washed off the hills fills the ocean, so the sea ends near 140 m and only land above that must be cut | Needs only about 1.8×10⁷ km³ of rock. Water can cut fast: about 7 m of bedrock in 3 days at Canyon Lake, Texas, 2002 (Lamb & Fonstad 2010). But the hilltops need about 470 m, and no source puts that much moving water on high ground. **A helper only:** it could trim the raised edges of tilted blocks |
-| **Sea floor swelling as rock takes in sea water** | The rock swells, but uses up slightly more water than the room it makes. No gain (volumes from memory) |
-| **Tilting the spin axis by the collapse** | Moves it by about 0.004 degrees; 2.6 are needed. **Contradicted** |
-
-**Limits.** Pangea is treated as one disc with one crust thickness. The elastic figures are textbook values from memory. Papers were read as abstracts or search summaries, except the Midcontinent textbook chapter and Rey et al., of which the relevant parts were read. No computer model of the spreading has been run.
-
-**Sources.** Bignami et al. 2019, *Sci. Rep.*, doi 10.1038/s41598-019-40958-z. Rey, Coltice & Flament 2014, *Nature*, doi 10.1038/nature13728. Marshak & Paulsen 1996, *Geology*. *Earth Structure* (2nd ed.) section 22.7. Central Indian Ocean: *Geology* 21:1043 (1993). Pollitz 2019 and Panet et al. (USGS publication pages). Lamb & Fonstad 2010, *Nature Geoscience*, doi 10.1038/ngeo894. USGS Open-File Report 79-1239.
+## 57-58. Moved
+Spreading land failed its first test (Section 59). Both sections are now in `CKDT Dead Ends.md`, DE-20.
 
 ---
 
-## 58. Are the old cores cut by closely spaced faults? (O22, O16) (2026-12-22, FIRST PASS)
+## 59. Can the push of the land also shorten the ocean floor? (O22) (2026-12-23)
 
-**Question.** Section 57 needs faults every 5-15 km, each dropping the crust 170-720 m, across all the land. Do deep seismic surveys show that? Thin sheets of once-molten rock inside old crust make good markers: if the crust was cut after a sheet formed, the sheet is cut too. At about 6 km/s and 25 Hz, steps of more than about 60 m should show (my estimate).
+**Question.** Section 57 needs the land to stretch about 2% and the ocean floor to give way by about the same volume. The push is 0.7-1.6×10¹² N/m. Is that enough for both? Script: `scripts/dead_ends/ocean_side.py`.
 
-### 58.1 What the surveys show
-| Place | On a mapped craton? | What was seen | For or against |
+| Cost | N/m | Against the push |
+|---|---|---|
+| **Published:** starting to push one plate under another at a quiet continental edge (Candioti et al. 2022; they quote Kiss et al. 2020 for the high end) | 14-37×10¹², ocean side only | **9-56 times too much** |
+| Ordinary rock friction (0.6), both sides | 67×10¹² | 42-101 times |
+| **Best case:** every fault as slippery as the Tohoku fault in the 2011 earthquake (0.08; Fulton et al. 2013), both sides | 7.0×10¹² | **4-11 times** |
+| The same, with ocean plate only 20 km thick | 3.6×10¹² | 2.3 times, at the largest push |
+
+Friction would have to be below about 0.008-0.018 on every fault, through the whole crust and ocean plate.
+
+**Ways round that were tried**
+| Idea | Result |
+|---|---|
+| Use ocean trenches that already exist, so nothing has to break | The edge must move about 6 mm a second. Even the strongest pull of a sinking plate (35×10¹² N/m) can do that only in mantle below about 6×10¹⁵ Pa s. Mantle that runny would refill the thinned land at once, which cancels the drop |
+| Stretch into the hot land that has already sunk, not into the ocean | The rock stays on the land, so the average height does not change and the sea gains nothing |
+| Stretch less, and let other causes do part of the work | Does not help. The force is a threshold: below it nothing moves |
+
+**The costs are low estimates.** Speed is ignored, though the edge would move about 10 million times faster than in the published models, and flowing rock resists more at speed. Drag under the land is left out too.
+
+**Verdict: Contradicted** at published strengths, and **Unsupported** even with the weakest fault yet measured. Section 57's fault-spacing problem no longer needs testing. Spreading is DE-20.
+
+**Limits.** Well-placed faults; ocean plate brittle to 40 km (assumed); Candioti et al. read in part (abstract, introduction and method), the 35×10¹² from a summary of its later sections; Fulton et al. as abstract and summaries.
+
+**Sources.** Candioti, Duretz & Schmalholz 2022, *Front. Earth Sci.* 10:785418. Fulton et al. 2013, *Science* 342:1214.
+
+---
+
+## 60. What narrowing the claim fixes (O15, O4) (2026-12-23)
+
+**Question.** Several needs were worked out for a collapse under **all** the land. Since Section 56 the claim is only for hot land. Do they still apply?
+
+### 60.1 The density gap closes for hot land
+When all land sinks, the sea falls with it. When only the hot 12% sinks, the sea stays 75-92 m **above** its old level, so the land has less far to go. Script: `scripts/hot_layer.py` (hills to 610 m, hot land at any height).
+
+| Net water | Drop needed | Gain needed (11.2 km of lower crust) | Layer needed at the measured 6.0% |
 |---|---|---|---|
-| **Wollaston Lake, Saskatchewan** | Yes | One narrow band followed for **about 160 km**, changing depth by only about 7 km and "smoothly dipping". Needed: at least 10 steps | **Strongly against** |
-| **Central Kaapvaal, South Africa** | Yes | 500 km of lines show a "locally flat, sharp" crust base | Against, weakly: the boundary is 1-3 km thick, so small steps could hide |
-| **Winagami, Alberta** | No | Sheets under about 120,000 km². Single reflections run up to 40 km. In places they are cut and offset | **Against,** in part |
-| **Decatur, Illinois** (3-D survey) | No | A sheet in the basement "disrupted by a coherent pattern" of breaks at right angles, read as small faults | **For,** but the area is small and the offsets are small |
-| **Nemaha zone, Kansas** | No | Drops of 0-760 m on one fault zone | Right size; spacing not given |
-| **Siljan, Sweden, and others** | No | Many sheets described as "largely undeformed" since they formed | Against |
+| 3.7×10⁷ km³ | 531-534 m | 5.0% | 9.4-9.5 km |
+| **3.35×10⁷** | **541-544 m** | **5.1%** | **9.6 km** |
+| 2.6×10⁷ | 565-567 m | 5.3% | 10.0 km |
+| 1.6×10⁷ | 598 m | 5.6% | 10.6 km |
 
-"Craton" means inside the Hasterok et al. (2022) craton polygons.
+With all land sinking, the need was 6.4%. **The measured 6.0% is now enough.** It would still be enough at 750 °C (22% of land, 5.4%).
 
-### 58.2 The way round: cratons stay whole
-**Cratons do not have to break. They can sit still, like rafts, while the land around them stretches.**
-- **It costs nothing in sea level.** Once all land is covered, the sea's height depends only on the water added and the average height of the land at the start, not on which land sank. It ends 139-160 m above the old sea.
-- **So a craton that never moves is covered if its ground stood below about 132-154 m** (2.8-3.9×10⁷ km³ of water). The best limit before was 80-110 m (Section 49.4). In the height patterns tried, 30-44% of land lies that low, and cratons are 19%.
-- **It suits the keels (P9).** Nothing above a keel has to stretch.
-- **It fits the owner's rule** (2026-12-21) that cold cratons may be covered because they stood low. As before, that they were low is a requirement, not a result.
+### 60.2 Is the crust thick enough under hot land? A test that could have undone this
+Script: `scripts/hot_crust_thickness.py` (CRUST1.0 under the map of Section 51.1).
+- Under land at 800 °C or more, the lower crust today is a median **10.0 km**. If it collapsed by about 0.5 km it was about 10.5 km before.
+- On 10.0-10.5 km the gain needed is about 5.5-5.7%. **It passes at the median, narrowly.** At the lowest water figure (1.6×10⁷) it needs 6.0-6.4%, and does not clearly pass.
+- About 53% of that land has at least 9.6 km today. The thinner half passes only where its hills were lower than 610 m.
+- Nearly all of the lower crust there has to be the right rock. That is **not shown**, and is what is left of O15.
 
-### 58.3 What it does not fix
-1. **Alberta.** Unbroken runs of up to 40 km lie **outside** the craton polygons. Blocks that wide would tilt too far to be covered (Section 57.3). If such runs are common outside cratons, the idea fails.
-2. **Spacing in ordinary crust is still not measured.** No paper found gives it for basement under flat sediments.
-3. **"The sheets came later" is not used as an escape.** If a sheet formed after the stretching, it would not be cut. That may be so, but it has not been shown.
+### 60.3 Far fewer starts
+The spacing of 120-160 km (Section 53.2) is unchanged, but the area is 12% of what it was: **about 1,000-1,750 starts, not 8,000-15,000.**
 
-### 58.4 Verdict
-**Even stretching of all land, cratons included: Contradicted** at Wollaston Lake. **Stretching of the land around the cratons: Unresolved,** weakened by Alberta, helped a little by Illinois. O16 gets easier if it holds.
+**A real example of quakes starting far apart within days.** After the magnitude 8.6 Indian Ocean earthquake of 11 April 2012, the worldwide rate of quakes of magnitude 5.5 or more rose about **five times for six days** (Pollitz et al. 2012, abstract and news summaries). So one great quake can set off others around the world. It is the right kind of cause, but not the right number: normal rates are roughly one or two such quakes a day (from memory), so this gives tens, not a thousand. It was also very unusual, and those quakes were not shown to be in hot lower crust.
 
-**Limits.** Few surveys, and none designed to look for this. Read in full or in relevant part: Brown & Kim (2020), the Alberta chapter, Abbott et al. (2013) on crust bases. Read as abstracts or search summaries: Wollaston Lake (2007 study), Decatur, Kansas. The Wollaston Lake band may be fluid-filled or a sheared zone instead of a single sheet; its smoothness counts either way.
+### 60.4 Verdict
+**O15, density: Supported at the median for hot land, narrowly.** O15, extent of the rock: Unresolved. **O4: Unresolved, about eight times smaller.** None of this covers any more land: 60-77% still stays dry.
 
-**Sources.** Brown & Kim 2020, *Geosciences* 10:449. Wollaston Lake: *Tectonophysics* 2007 (S0040195107001588). Alberta: IntechOpen, doi 10.5772/intechopen.72766. Abbott et al. 2013, *Tectonophysics* 609:690. McBride et al. 2018, AAPG abstract 90323. Kansas: GSA Connects 2024, abstract 405424.
+**Source.** Pollitz, Stein, Sevilgen & Bürgmann 2012, *Nature* 490:250.
+
+---
+
+## 61. The cooler land: other simple routes, the water supply and the old hills (O22, O9, P5) (2026-12-23)
+
+### 61.1 Routes tried
+Script: `scripts/cooler_land_routes.py`. The need is 1.5-2.8×10⁸ km³ of net water, or the same effect.
+
+| Idea | Why it looked good | Result |
+|---|---|---|
+| **Water from deep in the mantle** | There may be plenty | Arriving at 800-1,000 °C it brings 4-8 times the heat budget B. **Contradicted** by H5 |
+| **Shallow water from under the land; pores stay open** | Cool | 11-23% of the top 5 km would have to be water. Crystalline rock holds about 1% |
+| **The same, but the pores close as it leaves** | The best idea on paper: cool, and the land sinks by exactly what the sea gains | The land must lose 469 m, or 9.4% of its top 5 km. With 1-2% pores it gives 11-21% of that. It needs a thick, porous, wet layer under most land. Many places have Flood layers sitting directly on granite, so no such layer is seen there. **Unsupported** |
+| **Warmer ocean swells** | Free, and P8 wants a warm ocean | 18 m at 40 °C, using the whole heat budget. A small helper |
+| **Weight of Flood sediment presses the land down** | The old surface does sink, by about 73% of the sediment's thickness | The new surface on top ends 27% **higher**. Wrong direction |
+| **The land was simply low** | No mechanism needed | Needs no hill above 51-76 m. Buried hills are far taller (61.3). **Contradicted** as a full answer |
+
+**None covers the cooler land. O22 stays open.**
+
+### 61.2 A hidden flaw in the water supply, found and repaired (O9)
+**The flaw.** 21 of the 22.6 million km³ in the Gleeson figure sits in sediments. In this model the Flood laid most of those down, so that water cannot be counted as there beforehand (P10).
+
+**The repair.** Leave the sediments out and go deeper. Ferguson et al. (2021) find groundwater down to at least 10 km and use 1% pore space for crystalline rock at all depths (0.5-2%; the Kola hole measured 0.6% below 11 km). Under Pangea that is **1.1-4.2×10⁷ km³, middle 2.1×10⁷**, against the 2.3×10⁷ used before. With the oceanic serpentinite, the net supply is 2.6-3.7×10⁷ km³ at 1% pores, against 2.8-3.9. **The total hardly changes, and it no longer rests on Flood sediments.** Its heat is about 0.07 B.
+
+**Limits.** This is an upper figure: it assumes all of that water gets out. The authors describe the deep water as largely cut off from the rest of the water cycle, and nothing here shows what would drive it out. The pore space is today's. If half stays behind, the low rows of 60.1 apply.
+
+### 61.3 The old hills can be measured (P5)
+The heights used so far (0-610 m) were assumed. But the surface under the lowest Flood layers is still there, buried, and its hills can be measured.
+
+| Place | Height of buried hills above the ground around them |
+|---|---|
+| Ozarks, Missouri | up to 450 m |
+| Illinois Basin | about 305 m or 549 m (two reports by the same authors) |
+| Pike County | about 240 m between two wells 13 km apart |
+| Baltic Shield, exposed parts | under 20 m over wide areas; hillier farther south |
+
+- **For the model:** the tallest found, 549 m, is **under the 610 m limit of P5**. The limit now has measured support. Much of the old surface was also very flat.
+- **Against an easy way out:** hills this tall rule out "all the land was low" (61.1).
+- **Limits.** These are heights above nearby ground, not above the old sea, so true heights were greater by an unknown amount. The surface may have been cut down early in the Flood. A few places, from summaries.
+
+**Also measured (CRUST1.0):** under 52% of today's dry land, the rock floor beneath the sediments is now below sea level, and under 39% it is more than 500 m below. The sediment's own weight can explain that, so it is not evidence for this model.
+
+### 61.4 Verdict
+**O22: Unresolved, no candidate.** O9: the 3×10⁷ km³ supply stands on better ground, as an upper figure. P5: Supported in part.
+
+**Sources.** Ferguson et al. 2021, *Geophys. Res. Lett.* 48:e2021GL093549 (introduction, methods and first results read). Iowa Geological Survey MP-40, citing Chenoweth 1968; Illinois State Geological Survey, "Precambrian Hills"; Leetaru & McBride 2009, *Environmental Geosciences*, and their GSA abstract; "Sub-Cambrian peneplain", Wikipedia (search summaries for all four). Heat of water, swelling of sea water and sediment density are textbook values from memory.
 
 ---
 
