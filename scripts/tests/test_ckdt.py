@@ -12,6 +12,7 @@ import cooler_land_routes
 import cooling_time
 import crack_spacing
 import crust_conductivity
+import draining
 import hot_layer
 import hot_only
 import jijal_heat
@@ -178,6 +179,15 @@ class ConductivityTests(unittest.TestCase):
         self.assertGreater(crust_conductivity.log_sigma(800, 8.6), crust_conductivity.log_sigma(700, 8.6))
         self.assertGreater(crust_conductivity.log_sigma(700, 10), crust_conductivity.log_sigma(700, 8))
         self.assertGreater(crust_conductivity.with_melt(.05), crust_conductivity.with_melt(.01))
+
+
+class DrainingTests(unittest.TestCase):
+    def test_draining_only_as_needed_covers_all_land_and_moves_far_less(self):
+        shape = draining.SHAPES[0]
+        sea, melt, z = draining.tailored(shape)
+        self.assertLessEqual(z.max() + flood.CUBITS, sea + 1e-6)
+        self.assertAlmostEqual(flood.sea_level(z, draining.WATER + melt), sea, places=2)
+        self.assertLess(melt, draining.uniform(shape)[1] / 4)
 
 
 class HotOnlyTests(unittest.TestCase):

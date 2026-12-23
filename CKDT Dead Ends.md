@@ -30,6 +30,7 @@ Ideas tried and dropped from `Cascading Keel Decoupling Theory (CKDT).md`, with 
 | DE-18 | **Mode X: scour, the layer squeezed out sideways** (K23; old Section 4.5) | Needs a viscosity of about 10¹⁰ Pa s to clear Pangea in 150 days; the lowest figure found for weak lower crust is an upper bound of 10¹⁶ (Section 49.7) | Lower crust as runny as about 10¹⁰ Pa s is shown, or a driving pressure a million times larger. It is worth having: it cuts the uniform drop by 41% |
 | DE-19 | The search for the eclogite boundary (Section 20) | Served the eclogite gate (DE-5) | As DE-5 |
 | DE-20 | **Spreading land:** the land stretches outward 2-3% while the mantle is too stiff to refill it (O22; Sections 57, 58) | The push (0.7-1.6×10¹² N/m) must also shorten the ocean floor. That alone costs 14-37×10¹² by published models, and the whole job costs 7×10¹² even if every fault is as slippery as the weakest one measured (record Section 59) | A push at least 4-10 times larger is found, or friction below about 0.02 is shown through a whole ocean plate. Fault spacing (Section 58) would then still have to be passed. **Worth having:** its sinking, sea level and heat all work |
+| DE-21 | **Heating the cooler rock with magma or supervolcanoes** (O20, O22; record Sections 55.3, 64.1) | Needs about 3.3×10⁸ km³ of magma; twenty Yellowstones hold 300 times less. Heat moves only metres through rock in 150 days, and added magma lifts the land | Magma sheets no more than about 14 m apart are shown all through the lower crust under most land |
 
 ### DE-1 Keel drip and Moho peeling
 

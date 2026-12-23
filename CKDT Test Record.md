@@ -1373,6 +1373,42 @@ Li, Hibbard, Gao & Williams find a widespread fast, dense layer in the lower cru
 
 ---
 
+## 64. Supervolcanoes and draining magma (O22, O4) (2026-12-23, FIRST PASS)
+
+**The owner's questions.** Could the world's twenty or so supervolcanoes heat the cooler rock? If not, could draining magma from under only the cooler land sink it? Script: `scripts/draining.py`.
+
+### 64.1 Heating: no
+Warming the cooler 88% of the land to 800 °C takes about 3.3×10⁸ km³ of magma (Section 55.3). Twenty systems the size of Yellowstone's hold about 1.1×10⁶ km³, **about 300 times too little**, enough for 0.3% of the land. That is generous, because Yellowstone's deep reservoir is only about 2% melt. Heat also moves only a few metres through rock in 150 days. **DE-21.**
+
+### 64.2 Draining: land really does sink this way
+In 2018 the summit of Kīlauea, Hawaii, dropped **more than 500 m in about 78 days** as magma drained away, with 62 collapse events, near-daily and each about magnitude 5. The hot land here must drop about 540 m in 150 days. So the size and speed are seen in nature, though over 0.8 km³, not millions.
+
+If the melt comes out on the sea floor, the land sinks and the sea rises. No rock has to change, and no ocean floor has to be pushed aside (the failure in Section 59).
+
+| Under the cooler land | Melt to drain | Heat, if it all reaches the sea |
+|---|---|---|
+| The same drop everywhere (494 m) | 9.1×10⁷ km³ | 2.7 B: **fails** |
+| **Only as much as each place needs** | **1.8-2.0×10⁷ km³** | **0.5-0.6 B: passes** |
+
+**This is useful beyond draining.** Whatever the separate cause is, it need move only about 1.9×10⁷ km³ of rock from high ground to the sea, once the hot 12% has sunk. That is close to the 1.8×10⁷ km³ found for erosion in Section 57.4.
+
+### 64.3 What stops it
+1. **Cold rock holds no melt.** Wet rock starts to melt at about 700-750 °C (Section 52.1). So draining can help only land at 700-800 °C, about 24% of the mapped region. **The 64% below 700 °C is out of reach.** With the lukewarm land drained, **47-53% of the land is still dry** (68-77% without).
+2. **No melt seen.** There is no broad sign of it under ordinary land today (Section 63). Drained melt would be gone, but assuming it was there before the Flood is an uncheckable start.
+3. **The hills would have to drain most.** Nothing known arranges that.
+4. **Getting there.** From inside Pangea the melt must travel up to thousands of kilometres to the sea. If it erupts on land, nothing is gained.
+5. **The wrong rock on the sea floor.** Melt from the crust would be rich in silica. Today's ocean floor is mostly basalt from the mantle.
+6. **Melt from below the keels** (150-250 km) would put the keels at risk (P9).
+
+### 64.4 Verdict
+**Heating by supervolcanoes: Contradicted** (DE-21). **Draining: a possible helper for land at 700-800 °C, otherwise Unsupported.** O22 stays open. Volcanic haze would help the ice age (P8), and collapses like Kīlauea's are a kind of trigger for O4, but mostly shallow and far too few.
+
+**Limits.** Shares from the one mapped region (Section 62). Heights are invented. Magma heat values are round figures. That there are about twenty supervolcanoes is the owner's figure and was not checked. The Yellowstone and Kīlauea papers were read as abstracts and summaries.
+
+**Sources.** Huang et al. 2015, *Science* (Yellowstone). U.S. Geological Survey, "2018 lower East Rift Zone Eruption and Summit Collapse"; Anderson et al. 2019 (Kīlauea).
+
+---
+
 ## Appendix. Front matter as it stood before 2026-12-21
 
 Replaced by the shorter main file. Kept unchanged; headings are pushed down two levels.

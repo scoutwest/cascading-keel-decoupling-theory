@@ -19,6 +19,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `hot_layer.py` | Section 60.1, 60.3: drop, density gain and number of starts if only hot land sinks | none |
 | `hot_crust_thickness.py` | Section 60.2: thickness of the lower crust under hot land | CRUST1.0 and `data/moho_temperature/`; needs `h5py` |
 | `crust_conductivity.py` | Section 63: is the lower crust conductive enough to be hot mafic rock? | CRUST1.0, craton polygons, `data/conductivity/`, `data/moho_temperature/`; needs `h5py`, `pyshp`, `shapely` |
+| `draining.py` | Section 64: supervolcano heat, and melt drained from under the cooler land | none |
 | `cooling_time.py` | Section 62: how long a hot lower crust takes to cool | none |
 | `cooler_land_routes.py` | Section 61: other routes for the cooler land, and water in crystalline rock | CRUST1.0 for the last line only |
 | `hot_only.py` | Section 56: land left dry if only the hot land sinks, and the water or sea-floor rise needed to cover it | none (heights are invented, Section 35) |
