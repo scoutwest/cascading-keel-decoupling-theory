@@ -16,7 +16,7 @@ Section numbers never change, so older citations still work.
 **Companion theory:** Differential Terrane Accretion Theory (DTAT), `..\Differential Terrane Accretion Theory (DTAT)\Differential Terrane Accretion Theory (DTAT).md`, takes over motion, collisions, uplift and recession. **Section 50 explains it.**
 
 **Author:** Ray White  
-**Contact:** strdtime@hotmail.com  
+**Contact:** strdtime@outlook.com  
 **Copyright 2026. All Rights Reserved.**
 
 ---

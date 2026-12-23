@@ -3,7 +3,7 @@
 **A plain-language overview of CKDT and DTAT**
 
 **Author:** Ray White  
-**Contact:** strdtime@hotmail.com  
+**Contact:** strdtime@outlook.com  
 **Copyright 2026. All Rights Reserved.**
 
 *Please note: these ideas are speculative and unverified. This is a picture of how the Flood might have happened, not proof that it did.*
