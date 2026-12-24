@@ -7,7 +7,9 @@ import numpy as np
 
 sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dead_ends"))
 
+import common_push
 import cool_route
+import cool_wet_route
 import cooler_land_routes
 import cooling_time
 import crack_spacing
@@ -17,6 +19,7 @@ import erosion_route
 import hot_layer
 import hot_only
 import missouri_stack
+import quick_checks
 import volcano_chain
 import jijal_heat
 import ledger
@@ -387,6 +390,39 @@ class FloodTests(unittest.TestCase):
 
     def test_scour_needs_rock_far_runnier_than_any_measured(self):
         self.assertLess(flood.scour_viscosity(475) * 1e5, 1e16)
+
+
+class CoolWetRouteTests(unittest.TestCase):
+    def test_gains_at_700_c_are_the_ones_worked_out_before(self):
+        for p, g in cool_wet_route.GAIN_AT_700.items():
+            self.assertAlmostEqual(float(cool_wet_route.gain(p, 700)), g)
+
+    def test_cooler_rock_gains_more_at_the_same_depth_but_is_slower(self):
+        self.assertGreater(cool_wet_route.gain(1.2, 600), 2 * cool_wet_route.gain(1.2, 700))
+        self.assertGreater(cool_wet_route.days(1.2, 600), cool_wet_route.days(1.2, 700))
+
+    def test_pressure_speeds_the_change_and_none_happens_without_garnet(self):
+        self.assertLess(cool_wet_route.days(1.6, 565), cool_wet_route.days(1.1, 565))
+        self.assertEqual(cool_wet_route.drop(25, 600), 0)
+
+
+class CommonPushTests(unittest.TestCase):
+    def test_no_push_starts_nothing_and_more_push_finishes_more(self):
+        self.assertEqual(common_push.run(.85, 300, 0, size=50), 0)
+        self.assertGreater(common_push.run(.85, 300, 8, size=80), common_push.run(.85, 300, 1, size=80))
+
+    def test_far_from_a_collapse_the_push_reverses(self):
+        far, _ = stress.pressure_with_surface(np.array([200e3]), 540, 500e3)
+        self.assertLess(far[0], 0)
+
+
+class QuickCheckTests(unittest.TestCase):
+    def test_dome_needs_far_more_push_than_wind_gives(self):
+        self.assertGreater(quick_checks.water_dome(400, 5e6)[1], 15 * 1.2 * quick_checks.DRAG * 2500)
+
+    def test_hot_high_ground_leaves_less_land_dry(self):
+        shape = (1.5, 3.0)
+        self.assertLess(quick_checks.dry_if_hot_is_high(1, .12, shape), quick_checks.dry_if_hot_is_high(0, .12, shape))
 
 
 class LedgerTests(unittest.TestCase):

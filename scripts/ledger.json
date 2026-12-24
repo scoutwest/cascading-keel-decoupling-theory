@@ -20,19 +20,19 @@
    "need": "A reaction that finishes within 150 days at about 575-700 C in rock with little water",
    "supply": "Own collapse heat {dT} K at 10% denser. Wet basalt powder made garnet in about 24 days at 700 C and 1.0 GPa; scaled run lengths reach 150 days at about 575 C. Crust base at least 575 / 600 / 750 C under 75 / 66 / 22% of the western and central US",
    "gap": "Jijal most likely changed right through because it melted a little (about 800 C). Only 12% of the western and central US is that hot (22% at 750 C), against 68-87% needed; the median is about 150 C short and the collapse adds about 18 C. Below that, quakes and shear do not work (Section 54). Siberia (below 400 C) fails either way",
-   "lever": "None known below about 800 C, so the claim is narrowed to hot land (owner, 2026-12-22). The experiment on crushed, low-water rock at 600-700 C could reopen it",
-   "source": "24.6, 39, 49, 51, 52, 53, 54, 55"
+   "lever": "None known below about 800 C, so the claim is narrowed to hot land (owner, 2026-12-22). The experiment on crushed, low-water rock at 600-700 C could reopen it. Wet rock under thick crust is a separate candidate (Section 69)",
+   "source": "24.6, 39, 49, 51, 52, 53, 54, 55, 69"
   },
   {
    "mode": "G",
    "item": "Trigger and cascade",
    "problem": "O4",
    "verdict": "Unresolved",
-   "need": "Blocks within about 300 MPa of each other in closeness to failure; starts about 120-160 km apart (1,000-1,750 places for hot land)",
-   "supply": "Push about 100 MPa over 72 km, 230-300 MPa over the first 20 km; sea load 0.5-1.4 MPa everywhere; aftershocks seen at 25-38 km in stable India; a third to two-thirds of the drop cracks the next block",
+   "need": "Blocks within about 300 MPa of each other in closeness to failure; starts about 120-160 km apart (1,000-1,750 places for hot land); or one push of about 5-8 MPa felt everywhere",
+   "supply": "Push about 100 MPa over 72 km, 230-300 MPa over the first 20 km; sea load 0.5-1.4 MPa everywhere; aftershocks seen at 25-38 km in stable India; a third to two-thirds of the drop cracks the next block; common pushes found are 1-2 MPa",
    "gap": "What starts the collapse in many places is unknown; how close lower-crust blocks are to failing is unknown in general; ready share unknown",
-   "lever": "A source of many starts within weeks",
-   "source": "40, 41, 49, 51, 52, 53, 60"
+   "lever": "A push of 5-8 MPa under all hot land within weeks (Section 70)",
+   "source": "40, 41, 49, 51, 52, 53, 60, 70"
   }
  ],
  "shared": [
@@ -42,10 +42,10 @@
    "problem": "O22",
    "verdict": "Unresolved",
    "need": "A cause that covers land with a crust base below about 800 C: 1.5-2.8e8 km3 of net water, or a sea floor 380-840 m higher",
-   "supply": "About 3e7 km3 of net water; sinking the hot 12% of land",
-   "gap": "60-77% of the land stays dry; sinking the hot land lowers the sea elsewhere. The 12% is a stand-in: the hot share of Pangea is not known (Section 62). Ceiling about 56-64% (lower 48 states), which still leaves 36-44% dry (Section 63)",
-   "lever": "None known. Spreading land failed (Section 59, DE-20); six other routes failed (Section 61); draining magma could help only land at 700-800 C (Section 64); erosion into the sunken hot land is the best helper (Section 66); next lead: thick, wet crust at higher pressure (Section 68.4)",
-   "source": "56, 59, 61, 62, 63, 64, 65, 66, 67, 68"
+   "supply": "About 3e7 km3 of net water; sinking the hot 12% of land. Wet lower crust near 600 C under thick crust: 230-387 m in Missouri, 0-90 m at Decatur (Section 69)",
+   "gap": "60-77% of the land stays dry if only hot land sinks; 52-65% at the very best with the wet route. Why wet rock had not already changed before the Flood is not explained. Hot share of Pangea not known; ceiling about 56-64% (Section 63)",
+   "lever": "Test the wet route: plagioclase limit at 600 C, source of free water, share of wet mafic rock (Section 69). Erosion into the sunken hot land is the best helper (Section 66)",
+   "source": "56, 59, 61, 62, 63, 64, 65, 66, 67, 68, 69, 71"
   },
   {
    "mode": "all",
@@ -66,8 +66,8 @@
    "need": "Cold cratons (up to 19% of Pangea) must have stood below about 80-110 m at best, 35-74 m if high ground sinks by isostasy",
    "supply": "13-32% of land lies that low in the height distributions tried",
    "gap": "All cratons fit only toward the upper end. Margins are answered: thin ones were already under water, thick ones convert",
-   "lever": "None; waits on O22",
-   "source": "35, 49.4, 49.6, 52.4"
+   "lever": "Cold rock is heavier, so cold land should tend to stand low (Section 71.1); otherwise waits on O22",
+   "source": "35, 49.4, 49.6, 52.4, 71"
   }
  ]
 }

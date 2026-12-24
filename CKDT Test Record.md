@@ -905,6 +905,8 @@ One web search for garnet growth in mafic rock at 550-650 °C found no figure fo
 | 1.2 GPa | 3.12 | 2.1% | 4% | 16% | 73% |
 | 1.4 GPa | 3.23 | 5.8% | 14% | 0 | 73% |
 
+*(Corrected 2026-12-23: these gains are for 700 °C. Cooler wet rock should gain more at the same depth; see Section 69.)*
+
 **This goes against the model.** Where water is plentiful, hornblende survives and little is gained. The gain the model needs comes from plagioclase and pyroxene turning to garnet, in rock with little hornblende. The upside: no melt and no freed water, so the old hot-water problem (O21) does not come back.
 
 **Natural rock, Kohistan.** Two figures, neither for one rock before and after:
@@ -1542,7 +1544,7 @@ If the top and bottom of a stack both formed near sea level, the ground dropped 
 **The simple candidate is the weight of the layers.** It needs no heat and no garnet. But the mantle must flow out of the way within 150 days. After the Ice Age that has taken thousands of years, and the mantle must have somewhere to go (compare DE-20). Section 61 found that sediment over all the land leaves its surface higher, not lower. Weight can keep a shallow basin filling; it cannot by itself flood high ground.
 
 ### 68.3 Against the model
-1. **Stromatolites.** The report describes mounds up to 1 ft (30 cm) high. Living ones at Shark Bay grow 0.5 mm a year or less, so 30 cm takes about 600 years. **They do not fit inside a Flood year** unless they grew hundreds of times faster or are not what they seem. This is a problem for any one-year Flood that laid these layers. Tracked as part of P5's evidence; not solved.
+1. **Stromatolites.** The report describes mounds up to 1 ft (30 cm) high. Living ones at Shark Bay grow 0.5 mm a year or less, so 30 cm takes about 600 years. *(Faster living examples are in Section 71.2; the gap is much smaller.)* **They do not fit inside a Flood year** unless they grew hundreds of times faster or are not what they seem. This is a problem for any one-year Flood that laid these layers. Tracked as part of P5's evidence; not solved.
 2. **No sign of a collapsed root under the Ozarks.** One study finds the crust of the Ozark Uplift normal (search summary).
 
 ### 68.4 For the model: Illinois
@@ -1556,6 +1558,141 @@ If the top and bottom of a stack both formed near sea level, the ground dropped 
 **Limits.** The thicknesses are from one area. Shallow water at the top rests on a search summary. The 123 m sea rise assumes the hills were also lowered; without that it is less, and the gap is bigger. No layer ages are used.
 
 **Sources.** USGS WRI 2000-4037. Jamtveit et al. 1990, *Contributions to Mineralogy and Petrology*. Yang et al. 2017, *JGR Solid Earth* 122:6323. Treworgy et al. 1989, 1992, AAPG abstracts. Chivas et al. 1990; Collins & Jahnert 2014 (Shark Bay growth). Abstracts or search summaries unless stated.
+
+---
+
+## 69. Wet rock where the crust is cool: a candidate for part of the cooler land (O22, O20) (2026-12-23, FIRST PASS)
+
+**The fresh look.** Section 52.2 found that wet rock gains only 1-2% in density at 1.0-1.2 GPa, and that was held against the cooler route. But that figure is for **700 °C**. The same laboratory chart (Section 52.1) has plagioclase, the light mineral, gone by about 1.3 GPa at 700 °C and **about 1.1 GPa at 600 °C**. So cooler wet rock gets its full gain at a shallower depth. Script: `scripts/cool_wet_route.py`.
+
+### 69.1 More gain, and pressure buys speed
+| Pressure (depth) | Gain at 700 °C | 650 °C | **600 °C** |
+|---|---|---|---|
+| 1.0 GPa (36 km) | 1.2% | 1.5% | 1.9% |
+| 1.1 GPa (40 km) | 1.7% | 2.0% | **4.0%** |
+| 1.2 GPa (44 km) | 2.1% | 3.9% | **5.8%** |
+| 1.4 GPa (51 km) | 5.8% | 5.8% | 5.8% |
+
+Deeper rock is also pushed harder toward the change. Scaled days needed (kinder to stricter reading):
+| | 530 °C | 565 °C | 600 °C | 650 °C |
+|---|---|---|---|---|
+| 1.1 GPa | 110-260 | 67-158 | 43-101 | 25-58 |
+| 1.6 GPa | 56-131 | 32-76 | 19-46 | 10-24 |
+
+This route makes **no melt**, and hornblende stays at about 70% of the rock, so little water is freed. Neither the heat problem nor the hot-water problem returns.
+
+### 69.2 How far the land would drop
+The lowest 11.2 km all wet mafic rock, 12 °C cooler per km upward, and only rock quick enough for 150 days counted:
+| Crust | 530 °C at the base | 565 °C | 600 °C | 635 °C |
+|---|---|---|---|---|
+| 40 km | 0-61 m | 0-184 | 63-178 | 70-128 |
+| 45 km | 0-138 m | 61-261 | 184-368 | 276-448 |
+| 50 km | 0-184 m | 107-307 | 246-445 | 368-568 |
+| 62 km | 46-246 m | 200-399 | 338-537 | 476-614 |
+
+**The three test places (Section 66.2),** with their own crust thickness from CRUST1.0:
+| Place | Drop this gives | Needed | Result |
+|---|---|---|---|
+| Ozarks, Missouri (44 km, 635 °C) | 230-387 m | 334 m | **In range** |
+| Pike County, Illinois (39 km, 565 °C) | 0-148 m | 124 m | Only on the kinder reading |
+| Decatur, Illinois (41 km, 530 °C) | 0-90 m | 189-433 m | **Fails** (46-246 m if the crust is 62 km thick there) |
+
+**Over the whole mapped region,** with the hot land sinking 540 m as before:
+| Share of the lower crust that is wet mafic rock | Land left dry |
+|---|---|
+| none (as before) | 68-78% |
+| 25% | 62-74% |
+| 50% | 58-70% |
+| **100% (best case)** | **52-65%** |
+
+So this does not close O22. It is the first thing found that lowers cool land at all, and it works best under thick crust.
+
+### 69.3 What could kill it
+1. **Why had it not already changed?** This is the most serious. If this rock can change in 20-150 days, it had 1,656 years to do so before the Flood. Quick wet rock should not still be out of balance. The answer would have to be that its water was locked in hornblende and none was free until quakes cracked it. Then the laboratory speeds, which had free water present, apply only after water arrives, and **where that water comes from is O17 again.** The same objection applies to any cool wet route.
+2. **The 600 °C line is weak.** It is a reading of a graph, and the experimenters' own 600 and 650 °C runs were at 2 GPa or more. If plagioclase lasts 0.1 GPa longer at 600 °C, Missouri drops only 134-201 m, which is not enough. At 0.2 GPa it is 96-151 m.
+3. **Solid rock.** Fiordland, at 1.2-1.4 GPa and 650-750 °C, changed only beside its cracks (Section 53.3). That rock was poor in water, so it is not the same case, but no wet solid rock has been shown to change this fast.
+4. **The right rock.** Best cases need nearly all of the lower crust to be wet and mafic.
+
+**A test.** Hold solid, coarse amphibolite at 600 °C and 1.2 GPa, with and without a little free water, for 30-150 days. **Fails if** plagioclase is still there, or if the dry-pored sample changes just as fast (then objection 1 is fatal).
+
+### 69.4 Verdict
+**The full gain in wet rock at 600 °C and about 1.2 GPa: Unresolved,** laboratory-based but extrapolated. **O22: Unresolved, with a partial candidate** where there was none. It corrects Section 52.2, whose 1-2% holds only near 700 °C.
+
+**Limits.** The gains are placed at other temperatures by how far the rock lies between the garnet and plagioclase lines, and the lines are extended below 600 °C. The effect of pressure on speed is a standard rate rule with round values, not a measurement. Run lengths were chosen by the experimenters, on seeded powder with 4% water. Temperatures are today's, from below the crust, about ±70 °C (Section 62). Heights are invented.
+
+**Source.** Ernst & Liu 1998 (as in Section 52).
+
+---
+
+## 70. One push instead of a thousand starts (O4) (2026-12-23, FIRST PASS)
+
+**The fresh look.** O4 asked for a cause of about 1,000-1,750 **separate** starts. But the model already assumes that blocks differ evenly, by up to 300 MPa, in how close they are to failing. Then some are always near the edge: hot land holds about 63,000 blocks of 20 km, so **about 210 of them fail for each extra 1 MPa felt everywhere.** Script: `scripts/common_push.py`.
+
+### 70.1 How big a push?
+Share of blocks finished by Day 150 with no chosen starts, for 75 / 85 / 95% ready, push arriving at once:
+| Push felt everywhere | Spread 200 MPa | Spread 300 MPa | Spread 500 MPa |
+|---|---|---|---|
+| 1 MPa | 39, 62, 84% | 11, 23, 40% | 2, 3, 5% |
+| 2 MPa | 57, 78, 93% | 22, 41, 65% | 3, 6, 11% |
+| 5 MPa | 71, 84, 95% | 42, 66, 88% | 8, 14, 26% |
+| **8 MPa** | 74, 85, 95% | **54, 77, 94%** | 11, 21, 37% |
+| 20 MPa | 75, 85, 95% | 70, 84, 95% | 28, 47, 72% |
+
+Spread over 40 days instead, 8 MPa gives 48, 70, 90% at a 300 MPa spread. **So O4 becomes one question: what adds about 5-8 MPa everywhere under the hot land?** That is 2-3% of the spread, and like 500-800 m of water.
+
+### 70.2 What could supply it?
+| Source | Push | Against 5-8 MPa |
+|---|---|---|
+| Groundwater leaving the crust (Section 61.2), which takes weight off all the land | 1.0 MPa | 5-8 times short |
+| The sea spreading over land (Section 51.2) | 0.5-1.4 MPa | 4-16 times short |
+| Shaking from an impact the size of Chicxulub (0.1-1 J/m³ through the upper 200 km; Richards et al. 2015, abstract) | 0.1-0.3 MPa; above 1.5 MPa at the far side of the Earth (Meschede et al. 2011, meeting abstract) | 5 times short at best |
+| Distant collapsed land | **Negative** past about 80-100 km: up to 3.6 MPa of relief | Wrong direction |
+
+Groundwater and sea together come to roughly 2 MPa **if they act the same way**, which is not shown. That is enough at a 200 MPa spread and 2.5-4 times short at 300. **Correction worth keeping:** a wide collapse *relaxes* rock more than about 100 km away, so collapses do not set each other off at long range.
+
+### 70.3 What could kill it
+**Why did it wait 1,656 years?** Rock this close to failing should have started by itself from ordinary slow loading. The even spread also has to run right down to zero. If the readiest block was still some way from failing, the push must cover that gap too.
+
+### 70.4 Verdict
+**O4: Unresolved, and simpler.** A thousand separate causes become one push, 2.5-8 times larger than anything found. **Limits.** Section 40's toy; 20 km blocks; every push assumed to load faults, though taking weight off helps some faults and clamps others.
+
+**Sources.** Richards et al. 2015, *GSA Bulletin*; Meschede, Myhrvold & Tromp 2011, AGU abstract P33A-1747. Search summaries.
+
+---
+
+## 71. Short checks (O22, O16, P5) (2026-12-23)
+
+Script: `scripts/quick_checks.py`.
+
+### 71.1 Hot land should be the high land
+Section 56 has two columns: hot land at any height, or (best case) hot land is the highest. The second now has a physical reason. **Hot rock is lighter, so hot land floats higher.** Across North America, once differences in crust are removed, hot provinces stand up to about 3 km above cold ones (Hasterok & Chapman 2007, abstract).
+- **Checked against the Section 51.1 map:** heat and height are linked, with a rank strength of 0.44 over 693 cells. But within the west alone it is 0.07 and in the east 0.21, so most of it is one contrast between west and east.
+- **What it saves:** at a strength of 0.3-0.5, dry land falls from 68-78% to **64-76%**. A perfect link gives 61-72%.
+- **It also helps O16.** Cold cratons *should* tend to stand low for their crust. That gives the requirement a reason, but not a proof: Section 52.4 found it clearly only for thick craton crust.
+
+**Verdict: Supported in part.** Today's land is only a stand-in (P10).
+
+### 71.2 Stromatolites: the gap is far smaller than thought
+Section 68.3 used Shark Bay, at 0.5 mm a year or less: 30 cm takes 600 years. That is one of the slow places.
+| Where | Growth | Time for 30 cm |
+|---|---|---|
+| Shark Bay | 0.5 mm a year or less | 600 years or more |
+| Stromatolites in a Yellowstone hot spring (Berelson et al. 2011, abstract) | 1-5 cm a year | 6-30 years |
+| Lime deposits at Mammoth Hot Springs (Allen 1934, in USGS Bulletin 1444) | 2.8-56.5 cm a year, average 21 | 0.5-11 years |
+| **Needed** | 73 cm a year for 150 days; 30 cm a year for the whole year | |
+
+**The gap falls from about 1,500 times to 15-73 times for true stromatolites, and to about 1.3 times for the fastest hot-spring lime.** Still open: these are hot springs, not a shallow sea; Mammoth's lime is mostly not stromatolite; and several layers of mounds stacked up would each need their own time. **Weakened, not solved.**
+
+### 71.3 Are the invented heights reasonable?
+The heights of Section 35 average about 200 m, with 13-25% of land below 80 m. Today's land under 610 m (ETOPO 2022) averages 247 m, with 19% below 80 m, and leaves 76% dry with no sinking (invented: 70-79%). **So the invented shape is realistic for ordinary land.** Truly flat land (under 50 m of relief per degree) is lower: 45% is below 80 m, and 51% would stay dry. If the old surface was as flat as the Baltic one (Section 61.3) the need shrinks, but it does not vanish. Today's land is used only as a check on the shape (P10, DE-12).
+
+### 71.4 Two new ideas that failed
+| Idea | Why it looked good | Result |
+|---|---|---|
+| **A spinning dome of water** held on the land by the Earth's rotation | No sinking needed. A dome 400 m high needs a flow of only 8-13 m/s, and Baumgardner & Barnette (1994) report currents of 40-80 m/s over flooded continents | Drag on the bottom is 20-55 times what a 50 m/s wind can supply, so it stops within about 3 hours. Their strong gyres are also cyclonic, which means a **low** centre (my inference; only the abstract was readable). **DE-24** |
+| **A mineral boundary deep in the mantle,** below the keels | At 410-660 km all rock is hot enough to change quickly, under cool land too, and the keels are untouched | The boundary must move 7-11 km, which takes 0.24-0.38 GPa or cooling by about 80-130 °C. Rock that hot is not out of balance, so nothing is waiting to be released. **DE-25** |
+
+**Sources.** Hasterok & Chapman 2007, *JGR*, parts 1 and 2 (part 2: doi 10.1029/2006JB004664). Berelson et al. 2011, *Geobiology* 9:411. USGS Bulletin 1444. Baumgardner & Barnette 1994, ICC. Abstracts or search summaries. Drag, density steps and the 3 MPa per °C are textbook values from memory.
 
 ---
 

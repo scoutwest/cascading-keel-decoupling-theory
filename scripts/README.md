@@ -19,6 +19,9 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `hot_layer.py` | Section 60.1, 60.3: drop, density gain and number of starts if only hot land sinks | none |
 | `hot_crust_thickness.py` | Section 60.2: thickness of the lower crust under hot land | CRUST1.0 and `data/moho_temperature/`; needs `h5py` |
 | `crust_conductivity.py` | Section 63: is the lower crust conductive enough to be hot mafic rock? | CRUST1.0, craton polygons, `data/conductivity/`, `data/moho_temperature/`; needs `h5py`, `pyshp`, `shapely` |
+| `cool_wet_route.py` | Section 69: density gain, speed and drop of wet mafic rock where the crust base is cool | CRUST1.0 and `data/moho_temperature/`; needs `h5py`, `scipy` |
+| `common_push.py` | Section 70: one push felt everywhere instead of many starts (about 10 s) | none |
+| `quick_checks.py` | Section 71: water dome, deep mantle boundary, hot land and height, stromatolite growth, land heights | CRUST1.0, `data/moho_temperature/`, v2's ETOPO 2022 grid; needs `h5py`, `scipy` |
 | `volcano_chain.py` | Section 67: heat of garnet growth, crack widths and magma in the cracks | none |
 | `missouri_stack.py` | Section 68: layers over the Missouri hills against the sea's rise | none (USGS thicknesses are in the script) |
 | `self_breaking.py` | Section 65: energy and load of rock that weakens as it changes | none (values from Incel et al. 2019 are in the script) |
