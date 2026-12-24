@@ -21,6 +21,7 @@ import erosion_route
 import hot_layer
 import hot_only
 import missouri_stack
+import post_flood_cooling
 import quick_checks
 import volcano_chain
 import jijal_heat
@@ -460,6 +461,12 @@ class CrackDepthTests(unittest.TestCase):
 
     def test_no_pull_opens_no_crack(self):
         self.assertEqual(crack_depth.open_depth(np.zeros(5), .36, np.arange(1., 6)), 0)
+
+
+class PostFloodCoolingTests(unittest.TestCase):
+    def test_a_cold_keel_cools_only_the_bottom_of_the_layer(self):
+        self.assertAlmostEqual(post_flood_cooling.after_contact(0), 625)
+        self.assertGreater(post_flood_cooling.after_contact(2000), 798)
 
 
 class LedgerTests(unittest.TestCase):

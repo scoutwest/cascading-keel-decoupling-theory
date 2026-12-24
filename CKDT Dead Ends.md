@@ -35,6 +35,31 @@ Ideas tried and dropped from `Cascading Keel Decoupling Theory (CKDT).md`, with 
 | DE-23 | **A chain of small volcanoes, fed by the heat of garnet growth, collapses the cold land** (O22; record Section 67) | The change warms rock about 52 °C, so the chain dies out below about 750 °C. Heat spreads only 3.6 m in 150 days. Sinking opens cracks metres wide, and about 90 Maine-sized gaps full of magma would be needed | Most of the cooler land is shown to have been within about 50 °C of 800 °C, and heat is shown to cross it in the time |
 | DE-24 | **A spinning dome of water held on the land by the Earth's rotation** (O22; record Section 71.4) | Drag on the bottom is 20-55 times what a 50 m/s wind supplies, so it stops within about 3 hours | Something is found that pushes on the water with 150-400 Pa over a continent for months |
 | DE-25 | **A mineral boundary at 410-660 km moves and lowers the land** (O22; record Section 71.4) | It must move 7-11 km, which takes 0.24-0.38 GPa or 80-130 °C of cooling. Rock that hot is already in balance | Rock out of balance is shown at that depth under most land |
+| DE-26 | **A lower crust that was hot in the Flood and cooled by about 300 °C since** (O22; details below) | No known process does it in 4,370 years. Conduction reaches about 370 m, even onto a cold keel, and surface water stops 20-30 km short. The heat, about 14 times the budget B, would have to leave through the oceans and air | Lower-crust rock is found that cooled by hundreds of degrees very quickly, **and** a way is shown for the heat to leave |
+
+### DE-26 Cooling a hot lower crust after the Flood
+**The idea (the owner's, 2026-12-23).** If the lower crust was hot nearly everywhere in the Flood and cooled afterwards, the collapse could apply to nearly all land, and today's cool crust would not count against it. One version: the hot crust collapsed, then slid sideways onto a much cooler keel, which drew the heat out. Script: `scripts/dead_ends/post_flood_cooling.py` (round values).
+
+**The job.** Take 300 °C out of a 10 km layer in 4,370 years: about 65 W/m² over the land, or 1.9×10²⁷ J (14 B) under all of Pangea. That averages 27 W/m² over the whole Earth, a strong warming that works against the ice age (P8). If the top of the keel had been hot too, it would add perhaps seven times as much.
+
+| Mechanism | Result |
+|---|---|
+| **Conduction** | Reaches about 370 m. Would need cold surfaces about every 700 m through the layer |
+| **Sliding onto a cold keel** | An 800 °C layer on a 450 °C keel is 625 °C at the contact, 716 °C at 370 m up, 790 °C at 1 km and still 800 °C at 2 km. The keel warms as the crust cools. Average slides are only 81-268 km (Section 50.3) |
+| **Upper crust slides off the hot layer onto a cold one** | Nothing has to cool, but the hot layer is then somewhere else, not gone |
+| **Circulating water** | Surface water stops 20-30 km short (record Section 77). About 6×10⁸ km³ would be needed, nearly half an ocean |
+| **Boiling water and steam** | Water stops boiling below about 2 km |
+| **Melt draining away** | About 43-75% of the layer would have to melt and leave. Little melts at 800 °C |
+| **Heat taken up by reactions** | About 30 °C at most (Section 4.2). Garnet growth gives heat back |
+| **Expansion during uplift** | About 11 °C, even from the crust base to the surface |
+| **Hot layer sinks into the mantle** | At 3.19 g/cm³ it is lighter than the mantle (3.3), and hotter rock would replace it |
+| **A change in the laws of physics** | Not allowed (P3): no real-world example |
+
+**Evidence against.** Minerals in lower-crust rock from the Slave craton had adjusted down to 500 °C or less (record Section 62). Fast cooling tends to lock in a hot reading, so this points to slow cooling.
+
+**What is worth keeping.** Sliding could make a heat map misleading, because the map reads the mantle below the crust (record Section 62). It predicts that the lower crust is **still hot today**, on a cooler keel. That may be so in places. It is not so everywhere: 36-44% of the lower crust under the lower 48 states conducts too poorly to be both that hot and the right rock (record Section 63).
+
+**Limits.** Order-of-size sums with round values. The keel figure assumes 110 km cooled by 150 °C on average. No search was made for examples of very fast cooling.
 
 ### DE-1 Keel drip and Moho peeling
 

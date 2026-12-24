@@ -1301,7 +1301,7 @@ These pieces were carried up by volcanoes, so they travelled with the crust.
 ### 62.2 What this says
 1. **For the idea: hot lower crust was once widespread, even under cold cratons.** Siberia, Kaapvaal and Finland all record about 800 °C or more.
 2. **Against it: at least some of it was already cool.** Pairs of minerals keep adjusting until the rock drops below a set temperature. In the Slave rocks they had adjusted down to 500 °C.
-3. **It cannot have cooled since the Flood by conduction** (`scripts/cooling_time.py`). The middle of a 10 km layer starting at 850 °C would still be 850 °C today. Reaching 500 °C takes about 560,000 years, even with its top and bottom held at 400 °C from the start. Only a layer under about 0.9 km thick could do it. So whether those rocks came up during the Flood or after it, a thick layer there was not hot when the Flood began. **Sliding onto a new keel does not change this.**
+3. **It cannot have cooled since the Flood by conduction** (`scripts/cooling_time.py`). The middle of a 10 km layer starting at 850 °C would still be 850 °C today. Reaching 500 °C takes about 560,000 years, even with its top and bottom held at 400 °C from the start. Only a layer under about 0.9 km thick could do it. So whether those rocks came up during the Flood or after it, a thick layer there was not hot when the Flood began. **Sliding onto a new keel does not change this** (nor does any other known way of cooling: DE-26).
 4. **Most ordinary land is not sampled.** Volcanoes that carry such rock mostly rise through hot crust, or through cratons. The land in between, which matters most, is missing.
 
 ### 62.3 A warning for O15

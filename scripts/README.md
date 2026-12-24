@@ -74,11 +74,12 @@ These serve ideas in `CKDT Dead Ends.md`. They still run, so a result can be rep
 | `province_suture_distance.py` | The Section 22 distances from continental crust to province boundaries (`python province_suture_distance.py strict` for different-type boundaries only) | Hasterok provinces (`global_gprv.shp`); needs `scipy` too |
 | `spread_route.py` | Sections 57, 58: stretch, spring-back, refilling, fault spacing and push if the land spreads outward | none |
 | `ocean_side.py` | Section 59: cost of moving the ocean floor aside, against that push | none |
+| `post_flood_cooling.py` | DE-26: ways a hot lower crust might have cooled since the Flood | none |
 | `draw_05_spreading_land.py` | `images/dead_ends/05_spreading_land` | none |
 | `draw_02_craton_vs_margin.py` | `images/dead_ends/02_craton_vs_margin` | none |
 | `draw_04_craton_moho_pressure.py` | `images/dead_ends/04_craton_moho_pressure` | CRUST1.0 and the Hasterok craton polygons |
 
-**Dead End for each:** geotherm, heat-flow, craton table and selection scripts: DE-6, DE-7. `coverage_modes.py`: DE-6. `gas_volume.py`: DE-9. `free_water_layer.py`: DE-10. `province_suture_distance.py`: DE-11. `serpentinite_volume.py`, `vent_water_heat.py`, `vent_steam.py`: DE-17. `spread_route.py`, `ocean_side.py`, `draw_05`: DE-20. `draw_02`, `draw_04`: DE-5 (images in `images/dead_ends/`). In `section_arithmetic.py`, the Arrhenius part is DE-4.
+**Dead End for each:** geotherm, heat-flow, craton table and selection scripts: DE-6, DE-7. `coverage_modes.py`: DE-6. `gas_volume.py`: DE-9. `free_water_layer.py`: DE-10. `province_suture_distance.py`: DE-11. `serpentinite_volume.py`, `vent_water_heat.py`, `vent_steam.py`: DE-17. `spread_route.py`, `ocean_side.py`, `draw_05`: DE-20. `post_flood_cooling.py`: DE-26. `draw_02`, `draw_04`: DE-5 (images in `images/dead_ends/`). In `section_arithmetic.py`, the Arrhenius part is DE-4.
 
 ## Running
 
