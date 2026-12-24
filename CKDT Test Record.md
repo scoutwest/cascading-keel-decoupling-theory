@@ -1646,9 +1646,9 @@ Spread over 40 days instead, 8 MPa gives 48, 70, 90% at a 300 MPa spread. **So O
 | Groundwater leaving the crust (Section 61.2), which takes weight off all the land | 1.0 MPa | 5-8 times short |
 | The sea spreading over land (Section 51.2) | 0.5-1.4 MPa | 4-16 times short |
 | Shaking from an impact the size of Chicxulub (0.1-1 J/m³ through the upper 200 km; Richards et al. 2015, abstract) | 0.1-0.3 MPa; above 1.5 MPa at the far side of the Earth (Meschede et al. 2011, meeting abstract) | 5 times short at best |
-| Distant collapsed land | **Negative** past about 80-100 km: up to 3.6 MPa of relief | Wrong direction |
+| Distant collapsed land | **Negative** past about 80-100 km: up to 3.6 MPa of relief | Wrong direction *(for pressure only; for faults it helps to about 100 km: Section 75)* |
 
-Groundwater and sea together come to roughly 2 MPa **if they act the same way**, which is not shown. That is enough at a 200 MPa spread and 2.5-4 times short at 300. **Correction worth keeping:** a wide collapse *relaxes* rock more than about 100 km away, so collapses do not set each other off at long range.
+*(Corrected in Section 75: they act on opposite kinds of fault, so they do not add.)* Groundwater and sea together come to roughly 2 MPa **if they act the same way**, which is not shown. That is enough at a 200 MPa spread and 2.5-4 times short at 300. **Correction worth keeping:** a wide collapse *relaxes* rock more than about 100 km away, so collapses do not set each other off at long range.
 
 ### 70.3 What could kill it
 **Why did it wait 1,656 years?** Rock this close to failing should have started by itself from ordinary slow loading. The even spread also has to run right down to zero. If the readiest block was still some way from failing, the push must cover that gap too.
@@ -1681,7 +1681,7 @@ Section 68.3 used Shark Bay, at 0.5 mm a year or less: 30 cm takes 600 years. Th
 | Lime deposits at Mammoth Hot Springs (Allen 1934, in USGS Bulletin 1444) | 2.8-56.5 cm a year, average 21 | 0.5-11 years |
 | **Needed** | 73 cm a year for 150 days; 30 cm a year for the whole year | |
 
-**The gap falls from about 1,500 times to 15-73 times for true stromatolites, and to about 1.3 times for the fastest hot-spring lime.** Still open: these are hot springs, not a shallow sea; Mammoth's lime is mostly not stromatolite; and several layers of mounds stacked up would each need their own time. **Weakened, not solved.**
+**The gap falls from about 1,500 times to 15-73 times for true stromatolites, and to about 1.3 times for the fastest hot-spring lime.** Still open: these are hot springs, not a shallow sea; Mammoth's lime is mostly not stromatolite; and several layers of mounds stacked up would each need their own time. **Weakened, not solved.** *(Weakened further by sea-floor stromatolites: Section 76.)*
 
 ### 71.3 Are the invented heights reasonable?
 The heights of Section 35 average about 200 m, with 13-25% of land below 80 m. Today's land under 610 m (ETOPO 2022) averages 247 m, with 19% below 80 m, and leaves 76% dry with no sinking (invented: 70-79%). **So the invented shape is realistic for ordinary land.** Truly flat land (under 50 m of relief per degree) is lower: 45% is below 80 m, and 51% would stay dry. If the old surface was as flat as the Baltic one (Section 61.3) the need shrinks, but it does not vanish. Today's land is used only as a check on the shape (P10, DE-12).
@@ -1693,6 +1693,144 @@ The heights of Section 35 average about 200 m, with 13-25% of land below 80 m. T
 | **A mineral boundary deep in the mantle,** below the keels | At 410-660 km all rock is hot enough to change quickly, under cool land too, and the keels are untouched | The boundary must move 7-11 km, which takes 0.24-0.38 GPa or cooling by about 80-130 °C. Rock that hot is not out of balance, so nothing is waiting to be released. **DE-25** |
 
 **Sources.** Hasterok & Chapman 2007, *JGR*, parts 1 and 2 (part 2: doi 10.1029/2006JB004664). Berelson et al. 2011, *Geobiology* 9:411. USGS Bulletin 1444. Baumgardner & Barnette 1994, ICC. Abstracts or search summaries. Drag, density steps and the 3 MPa per °C are textbook values from memory.
+
+---
+
+## 72. Water is the clock: why the rock could wait, and what Fiordland really shows (O20, O22) (2026-12-23, FIRST PASS)
+
+Script for Sections 72-75: `scripts/chip_blockers.py`.
+
+**Two objections looked at again.** (a) If the rock can change in weeks, why had it not changed in the 1,656 years before the Flood (Section 69.3)? (b) At 650-750 °C in Fiordland, solid rock changed only within about 18 mm of cracks (Section 53.3).
+
+### 72.1 Dry rock is slow by a factor of about a million
+Building garnet means moving aluminium along the edges of the grains. At 600 °C that is nearly 10⁷ times faster in water-soaked rock than in nearly dry rock. Damp rock with no free water lies between, about 10⁴ times slower than soaked (Carlson 2010, 2011). A separate laboratory study finds a jump of 10⁴-10⁵ when a little water is added (Gardés et al. 2012; another mineral, 1,000 °C).
+
+Waiting 1,656 years instead of 150 days takes a slow-down of about 4,000 times; instead of 20 days, 30,000 times.
+| Rock before the Flood | Time for the full change (rock that takes 20 / 50 / 150 days when soaked) | Already done before the Flood |
+|---|---|---|
+| Damp, no free water | 550 / 1,370 / 4,110 years | 100 / 100 / 64%: **the objection stands** |
+| **Nearly dry** | 0.2-1.6 million years | **9 / 6 / 3%: the objection is answered** |
+
+So rock can sit out of balance for 1,656 years and still change within weeks once wet. **It works for nearly dry rock, not for damp rock.** The wet route (Section 69) uses hornblende-rich rock, which is more likely damp, so there the objection is weaker but not gone.
+
+### 72.2 Where could the first water come from?
+The dry-looking minerals hold some. Lower-crust granulite from Nushan, China, held 150-950 parts per million of water inside ordinary pyroxene and plagioclase (Xia et al. 2006). When plagioclase breaks down, its water is set free. If only 1% of the rock's water is freed, it coats every grain edge with a film 1.5-9.5 nm thick (1 mm grains). So the change might feed itself once cracking starts it. **Not shown:** that so little water is enough, or that hornblende would not soak it up. This is something today's rocks and a laboratory can check, not an assumed starting state.
+
+### 72.3 Fiordland: the rock changed where water was drawn OUT
+The team that mapped it says melt in the cracks "scavenged water from surrounding rocks and induced the limited recrystallization to garnet granulite" (Clarke et al. 2001). The unchanged rock still held its hornblende and its water. On that reading **the 18 mm is how far water was drawn out, not how far the change can creep in 150 days.**
+- **What this weakens:** Fiordland is no longer good evidence that rock already poor in water is too slow at 650-750 °C. Cracks every 7-36 mm are then a need of hornblende-bearing rock only.
+- **What it does not do:** show that such rock *does* change quickly below 800 °C. Nothing found shows that.
+- **It also cuts against the model:** hornblende holds the dense minerals back until its water leaves. That fits Section 52.2.
+- Bradshaw (1989) prefers a fluid rich in carbon dioxide coming in. That also lowers the water, so the reading is much the same.
+
+### 72.4 Verdict
+**"It should already have changed": answered in principle for nearly dry rock,** Unresolved for damp rock. **O20 below 800 °C: still Unresolved,** with its main field evidence against it weakened.
+
+**Limits.** Abstracts only. Carlson's figures come partly from natural rocks whose heating times were modelled, so they are a guide under P1; the laboratory jump does not have that problem. Aluminium movement is assumed to set the pace, with growth slowing as the square root of time.
+
+**Sources.** Carlson 2010, *J. Metamorphic Geology* 28:735; Carlson 2011, GSA abstract 53-7. Gardés et al. 2012, *Contrib. Mineral. Petrol.*, doi 10.1007/s00410-012-0721-0. Xia et al. 2006, *JGR*, doi 10.1029/2006JB004296. Clarke, Daczko, Klepeis & Stevenson 2001, GSA abstract, session 89.
+
+---
+
+## 73. How much of the right rock is there, and how much is needed? (O15, O22) (2026-12-23, FIRST PASS)
+
+### 73.1 A map to set against the Mojave sample
+Section 62.3 warned that only about 25% of the Mojave pieces are mafic. Sui et al. (2022) mapped the silica in the crust under the lower 48 states from two kinds of earthquake wave. Basalt is about 45-52% silica.
+| Lower crust (5 km above the Moho) | Silica | Reads as |
+|---|---|---|
+| Western states (mostly the hot land) | about 54% average | between basalt and andesite: partly the right rock |
+| **Central and eastern states (cool land), Missouri and Illinois included** | about 47-51% (my reading of their Figure 9) | **mafic nearly everywhere** |
+
+- **It helps the cool land most.** The wet route needs mafic lower crust under cool land, and that is what the map shows.
+- **It helps the hot land a little.** An average of 54% is far better than "25% mafic", but the Basin and Range and southern Rio Grande Rift are richer in silica.
+- **It does not show water.** Whether that rock is wet is still unknown. Garnet also raises wave speed, but the authors find mafic rock the better fit in the central states.
+
+### 73.2 "Nearly all of it" is needed only under the highest hills
+Section 60.2 asked that nearly all of a 10 km lower crust be the right rock. That was for ground at 610 m. Most land is lower.
+| Share that is the right rock | Hot land covered, hot land at any height | Hot land is the highest land |
+|---|---|---|
+| 25% | **63-66%** | 0% |
+| 50% | **85-93%** | 0-46% |
+| 75% | 97-100% | 82-98% |
+| 90% | 100% | 100% |
+
+**So O15 is a slope, not a cliff.** A shortage leaves the highest hot hills dry instead of sinking the whole idea. But if hot land stood high (Section 71.1), about 75-90% is still needed.
+
+### 73.3 Verdict
+**O15, extent: Unresolved, weakened.** The need falls from "nearly all" to 50-90%, and the first wide map leans mafic. **Rock type under the cool land: Supported** for the lower 48 states; its water is unknown.
+
+**One result against.** With no free water, basalt-like rock at 900 °C kept some plagioclase up to 1.75 GPa, and garnet appeared over the last 0.7 GPa or so before that (Nair & Chacko 2004). So water-poor rock of that kind may gain little at 1.1 GPa. Jijal did gain 6.0% there, but its rock is not the same.
+
+**Limits.** One country, today (P10). Silica error is about 3% in the east and more in the west. The layer is taken as 10 km everywhere.
+
+**Sources.** Sui, Shen, Mahan & Schulte-Pelkum 2022, *GSA Bulletin*, doi 10.1130/B36229.1 (relevant parts read). Nair & Chacko 2004, GSA abstract 195-8.
+
+---
+
+## 74. The wet route put under strain (O22) (2026-12-23)
+
+### 74.1 The weak line on the chart, checked at its source
+The chart is Figure 1 of Ernst & Liu (1998), and it was read correctly: the line where plagioclase disappears is drawn down to about 1.1 GPa at 600 °C. **But no run was made near that line at 600 °C.** The nearest is at 700 °C, where it lies between 1.2 and 1.4 GPa. So step 1(a) is **not settled**: no published run that tests it was found. What if the line is too low?
+| Plagioclase at 600 °C lasts | Land left dry, best case (all lower crust wet and mafic) |
+|---|---|
+| to 1.1 GPa (as drawn) | 52-65% |
+| 0.1 GPa more | 55-66% |
+| 0.2 GPa more | 57-68% |
+| 0.3 GPa more | 58-69% |
+| *hot land only, for comparison* | *68-78%* |
+
+**The doubt costs 1-7 points, not the whole route,** because much of the help comes from thick crust, well past the line. It does still remove Missouri as a success: 0.1 GPa more leaves it 134-201 m of drop against 334 m needed (Section 69.3).
+
+### 74.2 High ground should sink more
+Section 69 gave out the drops at random. But high ground stands on thicker crust (Section 49.6), and thicker crust sinks more on this route.
+| Link between height and drop | Land left dry (best case) | Rock left to cut |
+|---|---|---|
+| none | 52-65% | 1.4-1.7×10⁷ km³ |
+| **half** | **45-62%** | **1.0-1.3×10⁷ km³** |
+| *hot land only, no link* | *68-78%* | *1.8-2.0×10⁷ km³* |
+
+**Today's link is weak:** 0.12-0.28 between height and crust thickness (0.16 for land under 610 m). So "half" is hopeful, and the true gain is probably a few points.
+
+### 74.3 Two helpers together
+If the wet route sinks what it can, erosion (Section 66) has **about 15-45% less rock to cut**. Neither covers the cooler land alone. Together the gap is smaller, but tall hills over cool crust at Decatur are still unexplained.
+
+**Verdict. O22: Unresolved, weakened.** The partial candidate survives a doubt that could have ended it, and its rock type is supported (Section 73). Its water, and why it had not already changed, are the open points.
+
+---
+
+## 75. Which faults does a collapse push? A correction (O4) (2026-12-23, FIRST PASS)
+
+**The question.** Sections 41, 52.3 and 70.2 used added **pressure**. But pressure squeezes a fault shut as well as loading it. What matters for a quake is the push along the fault less the extra squeeze.
+
+Push toward slip in MPa beside a collapsed strip (540 m drop, 72-500 km wide, friction 0.1-0.6). Minus means held shut.
+| Distance from the edge | 10 km | 20 km | 40 km | 60 km | 80 km | 100 km | 150 km |
+|---|---|---|---|---|---|---|---|
+| **15 km deep,** faults where the crust pulls apart | **77 to 109** | 68 to 98 | 25 to 56 | 17 to 43 | 13 to 32 | **9 to 23** | 4 to 10 |
+| 38 km deep, same faults | -288 to -54 | -157 to -50 | -79 to -45 | -40 to -28 | -17 to -13 | -6 to -3 | 0 to 3 |
+| 38 km deep, faults where the crust is squeezed | -250 to -21 | -79 to 20 | **12 to 37** | 22 to 26 | 13 to 16 | **6 to 9** | 0 to 1 |
+
+1. **For the model: the push reaches farther.** Section 70.2 said distant collapsed land pushes the "wrong direction" past 80-100 km. That is true of pressure, not of faults. **A wide collapse gives 5 MPa or more out to about 100 km,** the size Section 70 asks for.
+2. **Against the model: close in, at the depth of the layer, most faults are held shut.** The "230-300 MPa over the first 20 km" (Section 52.3) is mostly squeeze. The cracking beside a collapse should happen **above** the layer, and must work its way down. How it would do that is not shown. The cascade tables of Sections 49.5, 53.2 and 70.1 use the older figure and need redoing.
+3. **Against the model: the common pushes shrink.** Groundwater leaving gives at most +0.4 to +0.6 MPa, and only on squeezed faults. The sea coming in gives +0.05 to +0.4, and only on pulled-apart ones. They work on **opposite** kinds of fault, so they do not add up to the "roughly 2 MPa" of Section 70.2.
+
+**Verdict. O4: Unresolved.** One objection is removed (no reach beyond 100 km) and one figure is taken back (2 MPa of common push). On balance it is **no easier**, but better posed: how do cracks above the layer reach down into it?
+
+**Limits.** Elastic rock, a long straight strip (square blocks would reach less far), faults at the best angle. Aftershocks at 25-38 km at Bhuj (Section 52.3) show that deep faults do slip after a quake above them.
+
+---
+
+## 76. Stromatolites again: the gap is about two times (P5) (2026-12-23)
+
+Section 71.2 left a gap of 15-73 times between hot-spring stromatolites and the Flood's need. Those were hot springs. **Living stromatolites on the sea floor at Bermuda, 1-8 m down, add one full layer a day** (Gebelein 1969, abstract). A later paper gives their growth as 36.5 cm a year, or 1 mm a day (a creationist conference paper of 2018, citing Gebelein; the original was not readable).
+
+| Time allowed | Needed for a 30 cm mound | At 1 mm a day |
+|---|---|---|
+| 150 days | 73 cm a year | **2 times too slow** |
+| the whole Flood year | 30 cm a year | **fits** |
+
+**Still open.** Several levels of mounds, one above another, each need their own time. The Bermuda ones need day and night, shallow water and a moderate current (1-11 cm a second), which is calm for a Flood. Mounds taller than 30 cm would need more time. The daily rate was disputed at the time (a 1970 reply is on record). **Weakened a great deal, not solved.**
+
+**Source.** Gebelein 1969, *J. Sedimentary Petrology* 39:49-69. *Proceedings of the International Conference on Creationism*, vol. 8 (2018), article 391 (search summary).
 
 ---
 

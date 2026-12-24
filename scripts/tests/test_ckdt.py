@@ -7,6 +7,7 @@ import numpy as np
 
 sys.path.insert(1, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dead_ends"))
 
+import chip_blockers
 import common_push
 import cool_route
 import cool_wet_route
@@ -423,6 +424,28 @@ class QuickCheckTests(unittest.TestCase):
     def test_hot_high_ground_leaves_less_land_dry(self):
         shape = (1.5, 3.0)
         self.assertLess(quick_checks.dry_if_hot_is_high(1, .12, shape), quick_checks.dry_if_hot_is_high(0, .12, shape))
+
+
+class ChipBlockerTests(unittest.TestCase):
+    def test_dry_rock_waits_and_damp_rock_does_not(self):
+        self.assertLess(chip_blockers.part_done(20, chip_blockers.SLOWER["nearly dry"]), .1)
+        self.assertGreater(chip_blockers.part_done(150, chip_blockers.SLOWER["damp, no free water"]), .5)
+
+    def test_half_the_right_rock_still_covers_most_hot_land(self):
+        self.assertGreater(chip_blockers.hot_covered(.5, (1.5, 3.0))[0], .8)
+
+    def test_collapse_loads_faults_above_the_layer_and_clamps_those_beside_it(self):
+        self.assertGreater(chip_blockers.fault_push(10, 500, 15, .4)[0][0], 50)
+        self.assertLess(chip_blockers.fault_push(10, 500, 38, .4)[0][0], 0)
+        self.assertGreater(chip_blockers.fault_push(100, 500, 15, .4)[0][0], 5)
+
+    def test_groundwater_and_sea_act_on_opposite_faults(self):
+        out, sea = chip_blockers.common_load(-1, .4), chip_blockers.common_load(1, .4)
+        self.assertTrue(out[0] < 0 < out[1] and sea[1] < 0 < sea[0])
+
+    def test_linking_height_and_drop_leaves_less_to_cut(self):
+        d, w = np.array([0., 540.]), np.array([.88, .12])
+        self.assertLess(chip_blockers.linked_dry(d, w, (1.5, 3.), 1)[1], chip_blockers.linked_dry(d, w, (1.5, 3.), 0)[1])
 
 
 class LedgerTests(unittest.TestCase):
