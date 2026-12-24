@@ -13,6 +13,7 @@ import cool_route
 import cool_wet_route
 import cooler_land_routes
 import cooling_time
+import crack_depth
 import crack_spacing
 import crust_conductivity
 import draining
@@ -446,6 +447,19 @@ class ChipBlockerTests(unittest.TestCase):
     def test_linking_height_and_drop_leaves_less_to_cut(self):
         d, w = np.array([0., 540.]), np.array([.88, .12])
         self.assertLess(chip_blockers.linked_dry(d, w, (1.5, 3.), 1)[1], chip_blockers.linked_dry(d, w, (1.5, 3.), 0)[1])
+
+
+class CrackDepthTests(unittest.TestCase):
+    def test_breaks_go_much_deeper_than_surface_water(self):
+        deep, water, _ = crack_depth.soft_edge(5, 500, .6, 20)
+        self.assertGreater(deep, 25)
+        self.assertLess(water, 10)
+
+    def test_fast_bending_breaks_deeper_rock(self):
+        self.assertGreater(crack_depth.break_depth(800, 2e-9, "wet"), crack_depth.break_depth(800, 1e-15, "wet"))
+
+    def test_no_pull_opens_no_crack(self):
+        self.assertEqual(crack_depth.open_depth(np.zeros(5), .36, np.arange(1., 6)), 0)
 
 
 class LedgerTests(unittest.TestCase):

@@ -23,6 +23,7 @@ Scripts that produce the images and the numbers quoted in `Cascading Keel Decoup
 | `common_push.py` | Section 70: one push felt everywhere instead of many starts (about 10 s) | none |
 | `quick_checks.py` | Section 71: water dome, deep mantle boundary, hot land and height, stromatolite growth, land heights | CRUST1.0, `data/moho_temperature/`, v2's ETOPO 2022 grid; needs `h5py`, `scipy` |
 | `chip_blockers.py` | Sections 72-75: water as the clock, how much right rock is needed, the wet route under strain, and which faults a collapse pushes (about 30 s) | CRUST1.0 and `data/moho_temperature/`; needs `h5py`, `scipy` |
+| `crack_depth.py` | Section 77: how deep cracks beside a sinking block go, and whether water can follow (about 15 s) | none |
 | `volcano_chain.py` | Section 67: heat of garnet growth, crack widths and magma in the cracks | none |
 | `missouri_stack.py` | Section 68: layers over the Missouri hills against the sea's rise | none (USGS thicknesses are in the script) |
 | `self_breaking.py` | Section 65: energy and load of rock that weakens as it changes | none (values from Incel et al. 2019 are in the script) |

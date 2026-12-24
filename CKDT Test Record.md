@@ -1810,7 +1810,7 @@ Push toward slip in MPa beside a collapsed strip (540 m drop, 72-500 km wide, fr
 | 38 km deep, faults where the crust is squeezed | -250 to -21 | -79 to 20 | **12 to 37** | 22 to 26 | 13 to 16 | **6 to 9** | 0 to 1 |
 
 1. **For the model: the push reaches farther.** Section 70.2 said distant collapsed land pushes the "wrong direction" past 80-100 km. That is true of pressure, not of faults. **A wide collapse gives 5 MPa or more out to about 100 km,** the size Section 70 asks for.
-2. **Against the model: close in, at the depth of the layer, most faults are held shut.** The "230-300 MPa over the first 20 km" (Section 52.3) is mostly squeeze. The cracking beside a collapse should happen **above** the layer, and must work its way down. How it would do that is not shown. The cascade tables of Sections 49.5, 53.2 and 70.1 use the older figure and need redoing.
+2. **Against the model: close in, at the depth of the layer, most faults are held shut.** The "230-300 MPa over the first 20 km" (Section 52.3) is mostly squeeze. The cracking beside a collapse should happen **above** the layer, and must work its way down. How it would do that is not shown *(tested in Section 77: it can get to about 27-36 km)*. The cascade tables of Sections 49.5, 53.2 and 70.1 use the older figure and need redoing.
 3. **Against the model: the common pushes shrink.** Groundwater leaving gives at most +0.4 to +0.6 MPa, and only on squeezed faults. The sea coming in gives +0.05 to +0.4, and only on pulled-apart ones. They work on **opposite** kinds of fault, so they do not add up to the "roughly 2 MPa" of Section 70.2.
 
 **Verdict. O4: Unresolved.** One objection is removed (no reach beyond 100 km) and one figure is taken back (2 MPa of common push). On balance it is **no easier**, but better posed: how do cracks above the layer reach down into it?
@@ -1831,6 +1831,55 @@ Section 71.2 left a gap of 15-73 times between hot-spring stromatolites and the 
 **Still open.** Several levels of mounds, one above another, each need their own time. The Bermuda ones need day and night, shallow water and a moderate current (1-11 cm a second), which is calm for a Flood. Mounds taller than 30 cm would need more time. The daily rate was disputed at the time (a 1970 reply is on record). **Weakened a great deal, not solved.**
 
 **Source.** Gebelein 1969, *J. Sedimentary Petrology* 39:49-69. *Proceedings of the International Conference on Creationism*, vol. 8 (2018), article 391 (search summary).
+
+---
+
+## 77. How deep can cracks beside a sinking block go, and can water follow? (O4, O20, O22) (2026-12-23, FIRST PASS)
+
+**The owner's idea.** As land sinks, it drags on the rock beside it, like a long thin rock pulled down at one end until it shatters. Could that crack nearby rock enough for water to circulate? Section 75 left the matching question: can cracks that start above the layer reach down to it? Script: `scripts/crack_depth.py`.
+
+### 77.1 Breaking: nearly to the layer
+The collapsing layer is put at 38 km, with a 540 m drop.
+| Distance from the edge | 1 km | 5 km | 10 km | 20 km | 40 km |
+|---|---|---|---|---|---|
+| **Faults pushed toward slip down to** | 30-36 km | **27-33 km** | 25-30 km | 22-24 km | 22-24 km |
+
+(500 km strip, friction 0.6; the range is for a drop that fades out over 5 to 40 km. A perfectly sharp edge gives 35 km at 5 km and 32 km at 10.)
+
+**Would rock that deep and hot break, or flow?** It depends on how fast it is bent. This is the depth to which plagioclase rock breaks first, in crust 40 km thick:
+| Speed | Base at 635 °C, wet | Base at 800 °C, wet | Dry, 635 / 800 °C |
+|---|---|---|---|
+| Ordinary slow movement | 28 km | 23 km | 40 / 34 km |
+| **Bent in 150 days** | **40 km** | **34 km** | 40 / 40 km |
+
+So a collapse this fast would make the deep crust brittle. Nature shows the effect on a smaller scale: after four large earthquakes in California and Baja California, aftershocks reached up to 5 km deeper than usual, then rose again over years (Cheng & Ben-Zion 2019). At Bhuj most aftershocks were at 15-37 km (Kayal et al. 2002).
+
+**This eases the cost found in Section 75.** Cracks can come down to about 27-36 km within 5 km of the edge, near the top of a layer about 10 km thick. The last few kilometres are still squeezed.
+
+### 77.2 Water: it does not follow
+| Water in the crack | Cracks stay open down to |
+|---|---|
+| Open to the surface | **3-8 km** |
+| Trapped, at 90% of the rock's weight | 5-32 km |
+| Trapped, at the rock's full weight | 20-33 km |
+
+- **Surface water stops far short.** Below about 8 km the rock's weight shuts the crack. In nature, surface water is reported down to about 5-18 km, along faults, and how it gets below the brittle zone is debated.
+- **Only trapped deep water could hold cracks open near the layer,** and it is lighter than rock, so it tends to rise. A source for it is not shown. Bhuj may be an example: one team reads its 20-30 km zone as rock full of fluid, but an electrical survey finds only about 0.02% pore space and disagrees.
+
+### 77.3 Shattering: near the edges only
+Rock breaks where it bends, and each break eases the strain around it. The deep reach is within about 10 km of an edge. If the hot land lay in 30 round patches, that is about 0.5% of the cooler land; in 1,000 patches, about 3%.
+
+### 77.4 Verdict
+| Use | Verdict |
+|---|---|
+| **Passing the collapse to the next hot block (O4)** | **Unresolved, eased.** Cracks reach near the top of the layer. It is not shown that they cross the last few kilometres, or that the rock was near enough to breaking |
+| **Bringing surface water to the layer (O20, O22)** | **Unsupported.** It stops about 20-30 km short |
+| **Cooling a hot crust base by circulating water** | **Unsupported.** Same reason. It would also have to remove about 1.9×10²⁷ J, 14 times the heat budget B |
+| **Shattering the cooler land** | **Contradicted** as a general cause: at most a few percent of it lies near an edge |
+
+**Limits.** Elastic rock, a long straight strip, faults at the best angle, heat rising evenly with depth, one kind of rock with 1 mm grains. "Pushed toward slip" is not "breaks": that depends on the load already there, which is unknown. The heat figure is for cooling 10 km of rock by 300 °C under all of Pangea.
+
+**Sources.** Cheng & Ben-Zion 2019, *GRL*. Kayal et al. 2002, *GRL*, doi 10.1029/2002GL015177. Bhuj electrical survey: *Geologica Acta*. Surface-water depths: several studies, including the Alpine Fault (more than 6-8 km) and the Cordillera Blanca (9-11 km). All as search summaries. Flow strength: Rybacki & Dresen 2000 (Section 54).
 
 ---
 
